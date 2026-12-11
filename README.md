@@ -5,7 +5,7 @@
 An institutional-grade, zero-cost, transparent Indian Stock Market Corporate News & Event Intelligence Platform for **MITS 360°**, powered by official public exchange/regulator disclosures, deterministic Python rule-based analysis, automated GitHub Actions publishing, and a standalone WordPress-compatible frontend.
 
 **Public Repository:** `https://github.com/ganistock-ops/MITS-EVENTS`  
-**Live Status:** **Phase 1–3 Complete & Operational** (`DAILY 18:30 IST / 13:00 UTC` via GitHub Actions)
+**Live Status:** **Phase 1–3 Complete & Operational** (Twice Daily: `18:30 IST / 13:00 UTC` & `00:00 IST / 18:30 UTC` via GitHub Actions)
 
 ---
 

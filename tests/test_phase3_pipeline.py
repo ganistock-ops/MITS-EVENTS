@@ -1,7 +1,11 @@
 """Phase 3 tests: eligibility filter, atomic publishing, failure & protection scenarios."""
 
+from datetime import datetime, timezone
 from pathlib import Path
+from zoneinfo import ZoneInfo
+import importlib.util
 import json
+import re
 import sys
 import tempfile
 import unittest
@@ -136,6 +140,33 @@ class TestPhase3Pipeline(unittest.TestCase):
         self.assertEqual(enriched["current_run_status"], "FAILED")
         self.assertEqual(enriched["last_successful_fetch"], "2026-12-10T18:30:00+05:30")
         self.assertEqual(enriched["latest_publication_detected"], "2026-12-10T18:20:00")
+
+    def test_workflow_dual_schedule_yaml_and_ist_conversion(self):
+        wf_path = ROOT / ".github" / "workflows" / "mits-events-daily.yml"
+        self.assertTrue(wf_path.exists())
+        text = wf_path.read_text(encoding="utf-8")
+
+        if importlib.util.find_spec("yaml"):
+            import yaml
+
+            doc = yaml.safe_load(text)
+            on_block = doc.get("on") or doc.get(True)
+            crons = [item["cron"] for item in on_block["schedule"]]
+            self.assertEqual(doc["concurrency"]["cancel-in-progress"], False)
+            self.assertEqual(doc["permissions"]["contents"], "write")
+            self.assertIn("workflow_dispatch", on_block)
+        else:
+            crons = re.findall(r'cron:\s*"([^"]+)"', text)
+            self.assertIn("cancel-in-progress: false", text)
+            self.assertIn("contents: write", text)
+            self.assertIn("workflow_dispatch:", text)
+
+        self.assertEqual(crons, ["0 13 * * *", "30 18 * * *"])
+        ist = ZoneInfo("Asia/Kolkata")
+        dt1 = datetime(2026, 12, 11, 13, 0, tzinfo=timezone.utc).astimezone(ist)
+        dt2 = datetime(2026, 12, 11, 18, 30, tzinfo=timezone.utc).astimezone(ist)
+        self.assertEqual(dt1.strftime("%Y-%m-%d %H:%M"), "2026-12-11 18:30")
+        self.assertEqual(dt2.strftime("%Y-%m-%d %H:%M"), "2026-12-12 00:00")
 
 
 if __name__ == "__main__":
