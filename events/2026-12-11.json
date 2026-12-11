@@ -2,10 +2,102 @@
   "schema_version": "1.0.0",
   "dataset_mode": "LIVE",
   "notice": "LIVE PRODUCTION DATASET — Collected from verified official exchange/regulator feeds. Rule-based classifications are informational only and NOT investment advice.",
-  "generated_at": "2026-12-11T09:40:16+05:30",
-  "last_data_refresh_at": "2026-12-11T09:40:16+05:30",
+  "generated_at": "2026-12-11T09:51:05+05:30",
+  "last_data_refresh_at": "2026-12-11T09:51:05+05:30",
   "active_reference_date": "2026-12-11",
   "events": [
+    {
+      "event_id": "MITS-EVT-20261211-EDELWEISS-B6895D09",
+      "is_demo": false,
+      "company_name": "Edelweiss Financial Services Limited",
+      "symbol": "EDELWEISS",
+      "bse_code": "532922",
+      "isin": "INE532F01054",
+      "mapping_status": "VERIFIED_NSE_MASTER",
+      "exchange": "NSE & BSE",
+      "sector": "Others",
+      "company_profile": {
+        "industry": "Company Update",
+        "market_cap_tier": "DATA NOT VERIFIED",
+        "listing_exchange": "NSE & BSE"
+      },
+      "headline": "Acquisition of Shares by Mr. Rashesh Shah, Promoter of the Company",
+      "original_announcement": "Edelweiss Financial Services Ltd - 532922 - Acquisition Of Shares By Mr. Rashesh Shah, Promoter Of The Company | Acquisition of Shares by Mr. Rashesh Shah, Promoter of the Company",
+      "summary": "Edelweiss Financial Services Limited — Acquisition disclosure collected from BSE Corporate Announcements.",
+      "event_category": "Acquisition",
+      "classification_confidence": "HIGH",
+      "needs_review": false,
+      "priority": "HIGH ATTENTION",
+      "priority_score": 76,
+      "impact_classification": "MIXED IMPACT",
+      "event_date": "2026-12-11",
+      "published_at": "2026-12-11T09:40:23+05:30",
+      "collected_at": "2026-12-11T09:51:02+05:30",
+      "source_name": "BSE Corporate Announcements",
+      "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/92212fd3-5c93-4dd5-925b-241198f1870f.pdf",
+      "alternate_sources": [
+        {
+          "exchange": "BSE",
+          "source_name": "BSE Corporate Announcements",
+          "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/92212fd3-5c93-4dd5-925b-241198f1870f.pdf",
+          "published_at": "2026-12-11T09:40:23+05:30"
+        },
+        {
+          "exchange": "NSE",
+          "source_name": "NSE RSS Feeds",
+          "source_url": "https://nsearchives.nseindia.in/corporate/EDELWEISS_11122026094336_EFSL_-_Exchange_Intimation_RS_trade_v1.pdf",
+          "published_at": "2026-12-11T09:44:00+05:30"
+        }
+      ],
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "DATA NOT VERIFIED",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "DATA NOT VERIFIED",
+        "promoter_holding_change": "DATA NOT VERIFIED",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "DATA NOT VERIFIED",
+        "counterparty": "DATA NOT VERIFIED",
+        "extracted_points": [
+          "Source: BSE Corporate Announcements (NSE & BSE)",
+          "Original disclosure category: Company Update / General"
+        ]
+      },
+      "high_priority_rationale": [
+        "Corporate restructuring / strategic transaction classified under Acquisition."
+      ],
+      "interpretation": {
+        "methodology": "M&A & Strategic Transaction Analysis v1.0",
+        "rule_inputs": [
+          {
+            "label": "Deal Consideration",
+            "value": "DATA NOT VERIFIED",
+            "status": "UNVERIFIED"
+          },
+          {
+            "label": "Ownership %",
+            "value": "DATA NOT VERIFIED",
+            "status": "UNVERIFIED"
+          }
+        ],
+        "rule_notes": "Corporate restructuring / strategic transaction classified under Acquisition.",
+        "what_to_monitor": [
+          "Definitive agreement conditions, regulatory approvals, and financial closure."
+        ]
+      },
+      "positive_factors": [
+        "Formal exchange/regulator transparency preserved with direct source link."
+      ],
+      "risk_factors": [
+        "Binding consideration, margin contribution, and timeline require full PDF verification."
+      ],
+      "unverified_fields": [
+        "Verified company-to-sector classification"
+      ],
+      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
+      "duplicate_group_id": "DUP-20261211-B6895D09",
+      "last_updated": "2026-12-11T09:51:05+05:30"
+    },
     {
       "event_id": "MITS-EVT-20261211-INDPRUD-46EDFCE6",
       "is_demo": false,
@@ -32,7 +124,7 @@
       "impact_classification": "INFORMATIONAL",
       "event_date": "2026-12-11",
       "published_at": "2026-12-11T09:39:15+05:30",
-      "collected_at": "2026-12-11T09:40:13+05:30",
+      "collected_at": "2026-12-11T09:51:02+05:30",
       "source_name": "BSE Corporate Announcements",
       "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/91cc3217-96b2-4b2b-bbea-62737a087a80.pdf",
       "alternate_sources": [
@@ -85,7 +177,7 @@
       ],
       "data_verification_status": "VERIFIED_EXCHANGE_FILING",
       "duplicate_group_id": "DUP-20261211-46EDFCE6",
-      "last_updated": "2026-12-11T09:40:16+05:30"
+      "last_updated": "2026-12-11T09:51:05+05:30"
     },
     {
       "event_id": "MITS-EVT-20261211-PATELENG-45FC1215",
@@ -113,7 +205,7 @@
       "impact_classification": "INFORMATIONAL",
       "event_date": "2026-12-11",
       "published_at": "2026-12-11T09:29:58+05:30",
-      "collected_at": "2026-12-11T09:35:55+05:30",
+      "collected_at": "2026-12-11T09:51:03+05:30",
       "source_name": "NSE RSS Feeds",
       "source_url": "https://nsearchives.nseindia.in/corporate/PATELENG_11122026092917_nsesigned.pdf",
       "alternate_sources": [
@@ -166,7 +258,7 @@
       ],
       "data_verification_status": "VERIFIED_EXCHANGE_FILING",
       "duplicate_group_id": "DUP-20261211-45FC1215",
-      "last_updated": "2026-12-11T09:40:16+05:30"
+      "last_updated": "2026-12-11T09:51:05+05:30"
     },
     {
       "event_id": "MITS-EVT-20261211-PATELENG-F89D291E",
@@ -194,7 +286,7 @@
       "impact_classification": "INFORMATIONAL",
       "event_date": "2026-12-11",
       "published_at": "2026-12-11T09:29:27+05:30",
-      "collected_at": "2026-12-11T09:35:54+05:30",
+      "collected_at": "2026-12-11T09:51:02+05:30",
       "source_name": "BSE Corporate Announcements",
       "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/52652081-18c8-474b-ae86-e73b667bc400.pdf",
       "alternate_sources": [
@@ -247,7 +339,7 @@
       ],
       "data_verification_status": "VERIFIED_EXCHANGE_FILING",
       "duplicate_group_id": "DUP-20261211-F89D291E",
-      "last_updated": "2026-12-11T09:40:16+05:30"
+      "last_updated": "2026-12-11T09:51:05+05:30"
     },
     {
       "event_id": "MITS-EVT-20261211-PATELENG-6B6A1D46",
@@ -275,7 +367,7 @@
       "impact_classification": "INFORMATIONAL",
       "event_date": "2026-12-11",
       "published_at": "2026-12-11T09:26:40+05:30",
-      "collected_at": "2026-12-11T09:35:54+05:30",
+      "collected_at": "2026-12-11T09:51:02+05:30",
       "source_name": "BSE Corporate Announcements",
       "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/fa90f7ef-4438-416b-880b-a00ed9a8eb9c.pdf",
       "alternate_sources": [
@@ -328,7 +420,7 @@
       ],
       "data_verification_status": "VERIFIED_EXCHANGE_FILING",
       "duplicate_group_id": "DUP-20261211-6B6A1D46",
-      "last_updated": "2026-12-11T09:40:16+05:30"
+      "last_updated": "2026-12-11T09:51:05+05:30"
     },
     {
       "event_id": "MITS-EVT-20261211-PATELENG-13839309",
@@ -356,7 +448,7 @@
       "impact_classification": "INFORMATIONAL",
       "event_date": "2026-12-11",
       "published_at": "2026-12-11T09:26:19+05:30",
-      "collected_at": "2026-12-11T09:35:55+05:30",
+      "collected_at": "2026-12-11T09:51:03+05:30",
       "source_name": "NSE RSS Feeds",
       "source_url": "https://nsearchives.nseindia.in/corporate/PATELENG_11122026092332_nsesigned.pdf",
       "alternate_sources": [
@@ -409,7 +501,7 @@
       ],
       "data_verification_status": "VERIFIED_EXCHANGE_FILING",
       "duplicate_group_id": "DUP-20261211-13839309",
-      "last_updated": "2026-12-11T09:40:16+05:30"
+      "last_updated": "2026-12-11T09:51:05+05:30"
     },
     {
       "event_id": "MITS-EVT-20261211-ZAGGLE-FE7ED74B",
@@ -437,7 +529,7 @@
       "impact_classification": "INFORMATIONAL",
       "event_date": "2026-12-11",
       "published_at": "2026-12-11T09:26:03+05:30",
-      "collected_at": "2026-12-11T09:35:54+05:30",
+      "collected_at": "2026-12-11T09:51:02+05:30",
       "source_name": "BSE Corporate Announcements",
       "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/d27560d1-f552-4940-bb6e-cba9c128a2b8.pdf",
       "alternate_sources": [
@@ -496,7 +588,7 @@
       ],
       "data_verification_status": "VERIFIED_EXCHANGE_FILING",
       "duplicate_group_id": "DUP-20261211-FE7ED74B",
-      "last_updated": "2026-12-11T09:40:16+05:30"
+      "last_updated": "2026-12-11T09:51:05+05:30"
     },
     {
       "event_id": "MITS-EVT-20261211-DIGISPICE-11924209",
@@ -524,7 +616,7 @@
       "impact_classification": "INFORMATIONAL",
       "event_date": "2026-12-11",
       "published_at": "2026-12-11T09:07:55+05:30",
-      "collected_at": "2026-12-11T09:09:36+05:30",
+      "collected_at": "2026-12-11T09:51:02+05:30",
       "source_name": "BSE Corporate Announcements",
       "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/4e01b0a9-2a78-401e-9fd9-c0ea084eb370.pdf",
       "alternate_sources": [
@@ -588,7 +680,7 @@
       ],
       "data_verification_status": "VERIFIED_EXCHANGE_FILING",
       "duplicate_group_id": "DUP-20261211-11924209",
-      "last_updated": "2026-12-11T09:40:16+05:30"
+      "last_updated": "2026-12-11T09:51:05+05:30"
     },
     {
       "event_id": "MITS-EVT-20261211-ARIS-BFC3ECED",
@@ -616,7 +708,7 @@
       "impact_classification": "INFORMATIONAL",
       "event_date": "2026-12-11",
       "published_at": "2026-12-11T08:47:41+05:30",
-      "collected_at": "2026-12-11T09:09:36+05:30",
+      "collected_at": "2026-12-11T09:51:02+05:30",
       "source_name": "BSE Corporate Announcements",
       "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/6ca7f058-5796-4c3c-973b-39af12fad393.pdf",
       "alternate_sources": [
@@ -673,7 +765,7 @@
       "unverified_fields": [],
       "data_verification_status": "VERIFIED_EXCHANGE_FILING",
       "duplicate_group_id": "DUP-20261211-BFC3ECED",
-      "last_updated": "2026-12-11T09:40:16+05:30"
+      "last_updated": "2026-12-11T09:51:05+05:30"
     },
     {
       "event_id": "MITS-EVT-20261211-501261-37D9C536",
@@ -701,7 +793,7 @@
       "impact_classification": "INFORMATIONAL",
       "event_date": "2026-12-11",
       "published_at": "2026-12-11T08:45:33+05:30",
-      "collected_at": "2026-12-11T09:09:36+05:30",
+      "collected_at": "2026-12-11T09:51:02+05:30",
       "source_name": "BSE Corporate Announcements",
       "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/c11ee411-6346-44e5-a1fa-2603c9e9b96a.pdf",
       "alternate_sources": [
@@ -760,7 +852,7 @@
       ],
       "data_verification_status": "PARTIAL_DATA_NOT_VERIFIED",
       "duplicate_group_id": "DUP-20261211-37D9C536",
-      "last_updated": "2026-12-11T09:40:16+05:30"
+      "last_updated": "2026-12-11T09:51:05+05:30"
     },
     {
       "event_id": "MITS-EVT-20261211-544611-40623B93",
@@ -788,7 +880,7 @@
       "impact_classification": "INFORMATIONAL",
       "event_date": "2026-12-11",
       "published_at": "2026-12-11T08:31:37+05:30",
-      "collected_at": "2026-12-11T09:09:36+05:30",
+      "collected_at": "2026-12-11T09:51:02+05:30",
       "source_name": "BSE Corporate Announcements",
       "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/85e2a4b4-2f07-489d-9c49-ea0467c71756.pdf",
       "alternate_sources": [
@@ -847,7 +939,7 @@
       ],
       "data_verification_status": "PARTIAL_DATA_NOT_VERIFIED",
       "duplicate_group_id": "DUP-20261211-40623B93",
-      "last_updated": "2026-12-11T09:40:16+05:30"
+      "last_updated": "2026-12-11T09:51:05+05:30"
     },
     {
       "event_id": "MITS-EVT-20261211-TIERAMET-AE545096",
@@ -875,7 +967,7 @@
       "impact_classification": "INFORMATIONAL",
       "event_date": "2026-12-11",
       "published_at": "2026-12-11T07:49:54+05:30",
-      "collected_at": "2026-12-11T09:09:36+05:30",
+      "collected_at": "2026-12-11T09:51:02+05:30",
       "source_name": "BSE Corporate Announcements",
       "source_url": "https://www.bseindia.com/stock-share-price/tieramet-ltd/tieramet/544968/",
       "alternate_sources": [
@@ -928,7 +1020,7 @@
       ],
       "data_verification_status": "VERIFIED_EXCHANGE_FILING",
       "duplicate_group_id": "DUP-20261211-AE545096",
-      "last_updated": "2026-12-11T09:40:16+05:30"
+      "last_updated": "2026-12-11T09:51:05+05:30"
     },
     {
       "event_id": "MITS-EVT-20261211-TRAVELPLUS-EE5D4BB9",
@@ -956,7 +1048,7 @@
       "impact_classification": "INFORMATIONAL",
       "event_date": "2026-12-11",
       "published_at": "2026-12-11T07:49:37+05:30",
-      "collected_at": "2026-12-11T09:09:36+05:30",
+      "collected_at": "2026-12-11T09:51:02+05:30",
       "source_name": "BSE Corporate Announcements",
       "source_url": "https://www.bseindia.com/stock-share-price/travelstack-tech-ltd/travelplus/545051/",
       "alternate_sources": [
@@ -1009,7 +1101,7 @@
       ],
       "data_verification_status": "VERIFIED_EXCHANGE_FILING",
       "duplicate_group_id": "DUP-20261211-EE5D4BB9",
-      "last_updated": "2026-12-11T09:40:16+05:30"
+      "last_updated": "2026-12-11T09:51:05+05:30"
     },
     {
       "event_id": "MITS-EVT-20261211-INTEGRIS-831E9198",
@@ -1037,7 +1129,7 @@
       "impact_classification": "INFORMATIONAL",
       "event_date": "2026-12-11",
       "published_at": "2026-12-11T07:49:21+05:30",
-      "collected_at": "2026-12-11T09:09:36+05:30",
+      "collected_at": "2026-12-11T09:51:02+05:30",
       "source_name": "BSE Corporate Announcements",
       "source_url": "https://www.bseindia.com/stock-share-price/integris-medtech-ltd/integris/545050/",
       "alternate_sources": [
@@ -1090,7 +1182,7 @@
       ],
       "data_verification_status": "VERIFIED_EXCHANGE_FILING",
       "duplicate_group_id": "DUP-20261211-831E9198",
-      "last_updated": "2026-12-11T09:40:16+05:30"
+      "last_updated": "2026-12-11T09:51:05+05:30"
     },
     {
       "event_id": "MITS-EVT-20261211-TMCINDIA-7D3539C1",
@@ -1118,7 +1210,7 @@
       "impact_classification": "INFORMATIONAL",
       "event_date": "2026-12-11",
       "published_at": "2026-12-11T07:49:03+05:30",
-      "collected_at": "2026-12-11T09:09:36+05:30",
+      "collected_at": "2026-12-11T09:51:02+05:30",
       "source_name": "BSE Corporate Announcements",
       "source_url": "https://www.bseindia.com/stock-share-price/tmc-transformers-(india)-ltd/tmcindia/545049/",
       "alternate_sources": [
@@ -1171,7 +1263,7 @@
       ],
       "data_verification_status": "VERIFIED_EXCHANGE_FILING",
       "duplicate_group_id": "DUP-20261211-7D3539C1",
-      "last_updated": "2026-12-11T09:40:16+05:30"
+      "last_updated": "2026-12-11T09:51:05+05:30"
     },
     {
       "event_id": "MITS-EVT-20261211-530979-B0478212",
@@ -1199,7 +1291,7 @@
       "impact_classification": "INFORMATIONAL",
       "event_date": "2026-12-11",
       "published_at": "2026-12-11T01:16:29+05:30",
-      "collected_at": "2026-12-11T09:09:36+05:30",
+      "collected_at": "2026-12-11T09:51:02+05:30",
       "source_name": "BSE Corporate Announcements",
       "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/d024b614-9087-4043-9211-bb0eb37e3528.pdf",
       "alternate_sources": [
@@ -1258,7 +1350,7 @@
       ],
       "data_verification_status": "PARTIAL_DATA_NOT_VERIFIED",
       "duplicate_group_id": "DUP-20261211-B0478212",
-      "last_updated": "2026-12-11T09:40:16+05:30"
+      "last_updated": "2026-12-11T09:51:05+05:30"
     },
     {
       "event_id": "MITS-EVT-20261211-TITAN-936DAC8B",
@@ -1286,7 +1378,7 @@
       "impact_classification": "INFORMATIONAL",
       "event_date": "2026-12-11",
       "published_at": "2026-12-11T00:00:07+05:30",
-      "collected_at": "2026-12-11T09:09:39+05:30",
+      "collected_at": "2026-12-11T09:51:03+05:30",
       "source_name": "NSE RSS Feeds",
       "source_url": "https://nsearchives.nseindia.in/corporate/TITAN_10122026235956_SECPRedemption10122026.pdf",
       "alternate_sources": [
@@ -1337,7 +1429,7 @@
       "unverified_fields": [],
       "data_verification_status": "VERIFIED_EXCHANGE_FILING",
       "duplicate_group_id": "DUP-20261211-936DAC8B",
-      "last_updated": "2026-12-11T09:40:16+05:30"
+      "last_updated": "2026-12-11T09:51:05+05:30"
     }
   ]
 }
