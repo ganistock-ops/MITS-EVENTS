@@ -1,81 +1,99 @@
 {
   "schema_version": "1.0.0",
   "dataset_mode": "LIVE",
-  "last_updated": "2026-12-11T09:51:05+05:30",
+  "last_updated": "2026-12-11T21:45:05+05:30",
   "active_reference_date": "2026-12-11",
   "rolling_window_totals": {
-    "total_events": 19,
-    "high_attention": 1,
-    "important": 1,
+    "total_events": 250,
+    "high_attention": 15,
+    "important": 20,
     "positive_candidates": 0,
-    "negative_risks": 1,
-    "dilution_checks": 0,
+    "negative_risks": 9,
+    "dilution_checks": 14,
     "governance_alerts": 0,
-    "shareholder_events": 0,
+    "shareholder_events": 6,
     "by_priority": {
-      "HIGH ATTENTION": 1,
-      "LOW PRIORITY": 9,
-      "MODERATE": 8,
-      "IMPORTANT": 1
+      "LOW PRIORITY": 180,
+      "MODERATE": 35,
+      "IMPORTANT": 20,
+      "HIGH ATTENTION": 15
     },
     "by_impact": {
-      "MIXED IMPACT": 1,
-      "INFORMATIONAL": 17,
-      "NEGATIVE RISK": 1
+      "INFORMATIONAL": 211,
+      "DILUTION CHECK": 14,
+      "MIXED IMPACT": 10,
+      "NEGATIVE RISK": 9,
+      "SHAREHOLDER EVENT": 6
     },
     "by_sector": {
-      "Others": 17,
-      "Infrastructure": 1,
-      "FMCG": 1
+      "Others": 235,
+      "Chemicals": 7,
+      "IT": 3,
+      "Pharmaceuticals": 2,
+      "Metals": 2,
+      "Energy": 1
     },
     "top_important_event_ids": [
-      "MITS-EVT-20261211-EDELWEISS-B6895D09",
-      "MITS-EVT-20261210-ORIENTALTL-CDF3398D",
-      "MITS-EVT-20261211-501261-37D9C536",
-      "MITS-EVT-20261211-544611-40623B93",
-      "MITS-EVT-20261211-530979-B0478212",
-      "MITS-EVT-20261211-PATELENG-6B6A1D46",
-      "MITS-EVT-20261211-PATELENG-13839309",
-      "MITS-EVT-20261211-DIGISPICE-11924209",
-      "MITS-EVT-20261211-ARIS-BFC3ECED",
-      "MITS-EVT-20261210-ORIENTALTL-2FA7E918"
+      "MITS-EVT-20261211-OSIAHYPER-1F06CD45",
+      "MITS-EVT-20261211-SRGHFL-8A9ACC4E",
+      "MITS-EVT-20261211-TVVISION-5D0919B7",
+      "MITS-EVT-20261211-TVVISION-3C56DFF6",
+      "MITS-EVT-20261211-TVVISION-5BDA84FF",
+      "MITS-EVT-20261211-BGRENERGY-7693238F",
+      "MITS-EVT-20261211-ENTERO-87BBC15F",
+      "MITS-EVT-20261211-517423-6A72F3AF",
+      "MITS-EVT-20261211-543444-9F6D7C64",
+      "MITS-EVT-20261211-KAPSTON-0D6BD508"
     ]
   },
   "summaries_by_date": {
     "2026-12-11": {
-      "total_events": 17,
-      "high_attention": 1,
-      "important": 0,
+      "total_events": 775,
+      "high_attention": 39,
+      "important": 51,
       "positive_candidates": 0,
-      "negative_risks": 0,
-      "dilution_checks": 0,
-      "governance_alerts": 0,
-      "shareholder_events": 0,
+      "negative_risks": 23,
+      "dilution_checks": 28,
+      "governance_alerts": 3,
+      "shareholder_events": 20,
       "by_priority": {
-        "HIGH ATTENTION": 1,
-        "LOW PRIORITY": 9,
-        "MODERATE": 7
+        "LOW PRIORITY": 546,
+        "MODERATE": 139,
+        "IMPORTANT": 51,
+        "HIGH ATTENTION": 39
       },
       "by_impact": {
-        "MIXED IMPACT": 1,
-        "INFORMATIONAL": 16
+        "INFORMATIONAL": 669,
+        "DILUTION CHECK": 28,
+        "MIXED IMPACT": 32,
+        "NEGATIVE RISK": 23,
+        "SHAREHOLDER EVENT": 20,
+        "GOVERNANCE ALERT": 3
       },
       "by_sector": {
-        "Others": 15,
-        "Infrastructure": 1,
-        "FMCG": 1
+        "Others": 728,
+        "Chemicals": 10,
+        "IT": 7,
+        "Pharmaceuticals": 2,
+        "Metals": 3,
+        "Energy": 7,
+        "FMCG": 3,
+        "Auto": 4,
+        "Realty": 2,
+        "Banking": 7,
+        "Infrastructure": 2
       },
       "top_important_event_ids": [
-        "MITS-EVT-20261211-EDELWEISS-B6895D09",
-        "MITS-EVT-20261211-501261-37D9C536",
-        "MITS-EVT-20261211-544611-40623B93",
-        "MITS-EVT-20261211-530979-B0478212",
-        "MITS-EVT-20261211-PATELENG-6B6A1D46",
-        "MITS-EVT-20261211-PATELENG-13839309",
-        "MITS-EVT-20261211-DIGISPICE-11924209",
-        "MITS-EVT-20261211-ARIS-BFC3ECED",
-        "MITS-EVT-20261211-INDPRUD-46EDFCE6",
-        "MITS-EVT-20261211-PATELENG-45FC1215"
+        "MITS-EVT-20261211-TEMBO-D0A9C537",
+        "MITS-EVT-20261211-OSIAHYPER-1F06CD45",
+        "MITS-EVT-20261211-SRGHFL-8A9ACC4E",
+        "MITS-EVT-20261211-TVVISION-5D0919B7",
+        "MITS-EVT-20261211-TVVISION-3C56DFF6",
+        "MITS-EVT-20261211-TVVISION-5BDA84FF",
+        "MITS-EVT-20261211-BGRENERGY-7693238F",
+        "MITS-EVT-20261211-532678-A12C971C",
+        "MITS-EVT-20261211-ENTERO-87BBC15F",
+        "MITS-EVT-20261211-517423-6A72F3AF"
       ]
     },
     "2026-12-10": {
