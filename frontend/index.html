@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MITS Corporate Intelligence — MITS 360°</title>
+  <link rel="icon" type="image/svg+xml" href="assets/images/mits-logo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <div id="mits-events-app" class="mits-terminal">
+    <!-- Demo / Data Mode Notice Banner -->
+    <div id="mits-mode-banner" class="mits-banner mits-banner--demo" role="status" aria-live="polite">
+      <div class="mits-container mits-banner__inner">
+        <div class="mits-banner__left">
+          <span class="mits-pill mits-pill--demo" id="mits-mode-pill">DEMO DATA</span>
+          <span class="mits-banner__text" id="mits-mode-text">
+            Phase 1 Schema &amp; UI Preview — Illustrative sample records only. Not real-time exchange filings or investment advice.
+          </span>
+        </div>
+        <span class="mits-banner__tag">IST (+05:30)</span>
+      </div>
+    </div>
+
+    <!-- Institutional Header -->
+    <header class="mits-header">
+      <div class="mits-container">
+        <div class="mits-header__top">
+          <div class="mits-brand">
+            <img src="assets/images/mits-logo.svg" alt="MITS 360°" class="mits-brand__logo" width="40" height="40" />
+            <div class="mits-brand__titles">
+              <div class="mits-brand__eyebrow">
+                <span class="mits-brand__org">MITS 360°</span>
+                <span class="mits-brand__sep">•</span>
+                <span class="mits-brand__tagline">Decode. Decide. Dominate.</span>
+              </div>
+              <h1 class="mits-brand__title">MITS CORPORATE INTELLIGENCE</h1>
+            </div>
+          </div>
+
+          <div class="mits-header__telemetry">
+            <div class="mits-telemetry-chip">
+              <span class="mits-status-dot" id="mits-status-dot"></span>
+              <span class="mits-telemetry-chip__label">Feed Status:</span>
+              <strong id="mits-data-status-label">DEMO MODE</strong>
+            </div>
+            <button type="button" id="mits-refresh-btn" class="mits-btn mits-btn--ghost" aria-label="Refresh intelligence dataset">
+              <span class="mits-refresh-icon" id="mits-refresh-icon" aria-hidden="true">↻</span>
+              <span id="mits-refresh-text">Refresh</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Explicit IST Timestamp Separation Strip -->
+        <div class="mits-timestamps" aria-label="IST Timestamp Reference">
+          <div class="mits-ts-item">
+            <span class="mits-ts-item__label">Event Date (Filter):</span>
+            <strong class="mits-mono" id="mits-ts-event-date">—</strong>
+          </div>
+          <div class="mits-ts-item">
+            <span class="mits-ts-item__label">Latest Exchange Publication:</span>
+            <strong class="mits-mono" id="mits-ts-published">—</strong>
+          </div>
+          <div class="mits-ts-item">
+            <span class="mits-ts-item__label">Last Data Refresh:</span>
+            <strong class="mits-mono" id="mits-ts-refresh">—</strong>
+          </div>
+        </div>
+
+        <!-- Global Quick Controls + Navigation -->
+        <div class="mits-header__controls">
+          <nav class="mits-nav" aria-label="Primary Terminal Views">
+            <button type="button" class="mits-nav__tab is-active" data-view="dashboard">Dashboard</button>
+            <button type="button" class="mits-nav__tab" data-view="events">All Corporate Events</button>
+            <button type="button" class="mits-nav__tab" data-view="high-impact">High Impact Events</button>
+            <button type="button" class="mits-nav__tab" data-view="sectors">Sector Intelligence</button>
+            <button type="button" class="mits-nav__tab" data-view="sources">Source Monitoring</button>
+          </nav>
+
+          <div class="mits-quick-filters" aria-label="Global Search and Quick Filters">
+            <div class="mits-input-wrap mits-input-wrap--search">
+              <label for="mits-global-search" class="mits-sr-only">Search company, symbol, or headline</label>
+              <input type="search" id="mits-global-search" class="mits-input" placeholder="Search symbol, company, headline..." autocomplete="off" />
+            </div>
+            <div class="mits-input-wrap">
+              <label for="mits-global-date" class="mits-sr-only">Filter by event date</label>
+              <select id="mits-global-date" class="mits-select" aria-label="Event Date Filter">
+                <option value="ALL">All Dates</option>
+              </select>
+            </div>
+            <div class="mits-input-wrap">
+              <label for="mits-global-category" class="mits-sr-only">Filter by event category</label>
+              <select id="mits-global-category" class="mits-select" aria-label="Event Category Filter">
+                <option value="ALL">All Categories</option>
+              </select>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Dynamic Workspace -->
+    <main class="mits-main">
+      <div class="mits-container">
+        <!-- Loading State -->
+        <section id="mits-state-loading" class="mits-state-panel" hidden>
+          <div class="mits-spinner" aria-hidden="true"></div>
+          <h2>Loading Corporate Intelligence Feed…</h2>
+          <p>Validating schema, normalizing IST timestamps, and computing rule-based classifications.</p>
+        </section>
+
+        <!-- Error State -->
+        <section id="mits-state-error" class="mits-state-panel mits-state-panel--error" hidden>
+          <h2>Data Feed Unavailable</h2>
+          <p id="mits-error-message">Unable to load the configured JSON endpoint.</p>
+          <button type="button" id="mits-retry-btn" class="mits-btn mits-btn--primary">Retry Load</button>
+        </section>
+
+        <!-- Active View Container -->
+        <div id="mits-view-root"></div>
+      </div>
+    </main>
+
+    <!-- Institutional Footer -->
+    <footer class="mits-footer">
+      <div class="mits-container mits-footer__inner">
+        <p>
+          <strong>MITS Corporate Intelligence</strong> • MITS 360° • Zero-cost rule-based disclosure tracking.
+          Priority &amp; impact labels represent internal deterministic classification, <strong>not</strong> guaranteed stock-price direction or BUY/SELL advice.
+        </p>
+        <p class="mits-mono mits-footer__meta" id="mits-footer-meta">Schema v1.0.0 • Phase 1 Demo Mode</p>
+      </div>
+    </footer>
+
+    <!-- Event Detail Modal / Slide-over Drawer -->
+    <div id="mits-modal-backdrop" class="mits-modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="mits-modal-title">
+      <div class="mits-modal">
+        <div class="mits-modal__header">
+          <div>
+            <div class="mits-modal__badges" id="mits-modal-badges"></div>
+            <h2 id="mits-modal-title" class="mits-modal__title">Event Details</h2>
+            <p id="mits-modal-subtitle" class="mits-modal__subtitle"></p>
+          </div>
+          <button type="button" id="mits-modal-close" class="mits-modal__close" aria-label="Close event details">✕</button>
+        </div>
+        <div id="mits-modal-body" class="mits-modal__body"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/data-service.js"></script>
+  <script src="assets/js/engine-utils.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,58 @@
+{
+  "schema_version": "1.0.0",
+  "disclaimer": "Deterministic rule-based priority and classification engine. Signals reflect internal disclosure materiality scoring, NOT guaranteed stock-price direction or investment advice.",
+  "priority_bands": [
+    { "label": "HIGH ATTENTION", "min_score": 75, "max_score": 100, "description": "Material quantitative or governance disclosure backed by verifiable filing evidence." },
+    { "label": "IMPORTANT", "min_score": 55, "max_score": 74, "description": "Notable corporate action or operational development warranting monitoring." },
+    { "label": "MODERATE", "min_score": 35, "max_score": 54, "description": "Standard material disclosure with moderate or incomplete quantitative context." },
+    { "label": "LOW PRIORITY", "min_score": 0, "max_score": 34, "description": "Routine or informational exchange disclosure." }
+  ],
+  "impact_classifications": [
+    "POSITIVE CANDIDATE",
+    "NEGATIVE RISK",
+    "MIXED IMPACT",
+    "DILUTION CHECK",
+    "GOVERNANCE ALERT",
+    "SHAREHOLDER EVENT",
+    "INFORMATIONAL"
+  ],
+  "analyzers": {
+    "order_win_analysis": {
+      "inputs": ["order_value", "verified_annual_revenue", "order_to_revenue_ratio", "geography", "customer_type", "execution_timeline"],
+      "rules": [
+        "If order_to_revenue_ratio >= 0.15 (15% of verified TTM/FY revenue), escalate priority toward HIGH ATTENTION (+35 pts).",
+        "If order_to_revenue_ratio is between 0.05 and 0.15, classify as IMPORTANT (+22 pts).",
+        "If verified revenue is unavailable, mark revenue_comparison = DATA NOT VERIFIED and cap quantitative confidence boost."
+      ]
+    },
+    "fund_raising_analysis": {
+      "inputs": ["fundraising_amount", "method", "instrument_type", "estimated_dilution_pct", "existing_share_count", "use_of_proceeds"],
+      "rules": [
+        "Equity-linked issues (QIP, Preferential Allotment, Rights Issue) default to DILUTION CHECK unless dilution < 2% or paired with accretive debt reduction.",
+        "If estimated_dilution_pct >= 5%, elevate priority score by +25 pts and flag dilution impact.",
+        "If share count or issue price is missing, mark estimated_dilution_pct = DATA NOT VERIFIED."
+      ]
+    },
+    "promoter_transaction_analysis": {
+      "inputs": ["shares_transacted", "shareholding_change_pct", "pledge_created_or_released", "transaction_type", "historical_context"],
+      "rules": [
+        "Open-market promoter stake sale >= 0.5% or new pledge creation >= 2.0% of promoter holding triggers NEGATIVE RISK or GOVERNANCE ALERT.",
+        "Promoter open-market purchase or material pledge release triggers POSITIVE CANDIDATE or MIXED IMPACT depending on remaining pledge load."
+      ]
+    },
+    "merger_and_acquisition_analysis": {
+      "inputs": ["acquirer", "target_company", "deal_value", "ownership_pct", "strategic_purpose", "transaction_status"],
+      "rules": [
+        "Binding acquisitions/mergers with disclosed consideration >= ₹250 Cr or >= 51% controlling stake score HIGH ATTENTION.",
+        "Non-binding MoUs or undisclosed consideration default to MIXED IMPACT / INFORMATIONAL with DATA NOT VERIFIED markers."
+      ]
+    },
+    "governance_and_regulatory_analysis": {
+      "inputs": ["event_subtype", "financial_exposure", "regulator_authority", "continuity_risk"],
+      "rules": [
+        "Unexplained auditor resignation, CFO/CEO sudden exit, or severe SEBI/USFDA/NCLT adverse action defaults to GOVERNANCE ALERT or NEGATIVE RISK with HIGH ATTENTION.",
+        "Routine statutory appointments without adverse remarks classify as INFORMATIONAL."
+      ]
+    }
+  }
+}

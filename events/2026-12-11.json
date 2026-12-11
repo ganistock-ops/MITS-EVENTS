@@ -1,0 +1,1343 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_mode": "LIVE",
+  "notice": "LIVE PRODUCTION DATASET — Collected from verified official exchange/regulator feeds. Rule-based classifications are informational only and NOT investment advice.",
+  "generated_at": "2026-12-11T09:40:16+05:30",
+  "last_data_refresh_at": "2026-12-11T09:40:16+05:30",
+  "active_reference_date": "2026-12-11",
+  "events": [
+    {
+      "event_id": "MITS-EVT-20261211-INDPRUD-46EDFCE6",
+      "is_demo": false,
+      "company_name": "Industrial & Prudential Investment Company Limited",
+      "symbol": "INDPRUD",
+      "bse_code": "501298",
+      "isin": "INE620D01011",
+      "mapping_status": "VERIFIED_NSE_MASTER",
+      "exchange": "BSE",
+      "sector": "Others",
+      "company_profile": {
+        "industry": "Company Update",
+        "market_cap_tier": "DATA NOT VERIFIED",
+        "listing_exchange": "BSE"
+      },
+      "headline": "Intimation regarding the newspaper publication made for the purpose of informing the shareholders regarding the proposed transfer of shares to Investor Education and Protection Fund (IEPF), ....",
+      "original_announcement": "Industrial & Prudential Investment Company Ltd - 501298 - Announcement under Regulation 30 (LODR)-Newspaper Publication | Intimation regarding the newspaper publication made for the purpose of informing the shareholders regarding the proposed transfer of shares to Investor Education and Protection Fund (IEPF), .... | Intimation regarding the newspaper publication made for the purpose of informing the shareholders regarding the proposed transfer of shares to Investor Education and Protection Fund (IEPF), in accordance with the applicable provisions of the Companies Act, 2013.",
+      "summary": "Industrial & Prudential Investment Company Limited — Other Important Announcements disclosure collected from BSE Corporate Announcements.",
+      "event_category": "Other Important Announcements",
+      "classification_confidence": "NEEDS_REVIEW",
+      "needs_review": true,
+      "priority": "LOW PRIORITY",
+      "priority_score": 28,
+      "impact_classification": "INFORMATIONAL",
+      "event_date": "2026-12-11",
+      "published_at": "2026-12-11T09:39:15+05:30",
+      "collected_at": "2026-12-11T09:40:13+05:30",
+      "source_name": "BSE Corporate Announcements",
+      "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/91cc3217-96b2-4b2b-bbea-62737a087a80.pdf",
+      "alternate_sources": [
+        {
+          "exchange": "BSE",
+          "source_name": "BSE Corporate Announcements",
+          "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/91cc3217-96b2-4b2b-bbea-62737a087a80.pdf",
+          "published_at": "2026-12-11T09:39:15+05:30"
+        }
+      ],
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "DATA NOT VERIFIED",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "DATA NOT VERIFIED",
+        "promoter_holding_change": "DATA NOT VERIFIED",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "DATA NOT VERIFIED",
+        "counterparty": "DATA NOT VERIFIED",
+        "extracted_points": [
+          "Source: BSE Corporate Announcements (BSE)",
+          "Original disclosure category: Company Update / Newspaper Publication"
+        ]
+      },
+      "high_priority_rationale": [
+        "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns."
+      ],
+      "interpretation": {
+        "methodology": "General Materiality Screen v1.0",
+        "rule_inputs": [
+          {
+            "label": "Classification Confidence",
+            "value": "NEEDS_REVIEW",
+            "status": "VERIFIED"
+          }
+        ],
+        "rule_notes": "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns.",
+        "what_to_monitor": [
+          "Verify attached filing PDF if further operational details are required."
+        ]
+      },
+      "positive_factors": [
+        "Formal exchange/regulator transparency preserved with direct source link."
+      ],
+      "risk_factors": [
+        "Full quantitative context should be verified directly in the attached source PDF."
+      ],
+      "unverified_fields": [
+        "Verified company-to-sector classification"
+      ],
+      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
+      "duplicate_group_id": "DUP-20261211-46EDFCE6",
+      "last_updated": "2026-12-11T09:40:16+05:30"
+    },
+    {
+      "event_id": "MITS-EVT-20261211-PATELENG-45FC1215",
+      "is_demo": false,
+      "company_name": "Patel Engineering Limited",
+      "symbol": "PATELENG",
+      "bse_code": null,
+      "isin": "INE244B01030",
+      "mapping_status": "VERIFIED_NSE_MASTER",
+      "exchange": "NSE",
+      "sector": "Others",
+      "company_profile": {
+        "industry": "NSE RSS Disclosure",
+        "market_cap_tier": "DATA NOT VERIFIED",
+        "listing_exchange": "NSE"
+      },
+      "headline": "About Bagging/Receiving of orders/contracts",
+      "original_announcement": "Patel Engineering Limited has informed the Exchange about Bagging/Receiving of orders/contracts |SUBJECT: Bagging/Receiving of orders/contracts",
+      "summary": "Patel Engineering Limited — Other Important Announcements disclosure collected from NSE RSS Feeds.",
+      "event_category": "Other Important Announcements",
+      "classification_confidence": "NEEDS_REVIEW",
+      "needs_review": true,
+      "priority": "LOW PRIORITY",
+      "priority_score": 28,
+      "impact_classification": "INFORMATIONAL",
+      "event_date": "2026-12-11",
+      "published_at": "2026-12-11T09:29:58+05:30",
+      "collected_at": "2026-12-11T09:35:55+05:30",
+      "source_name": "NSE RSS Feeds",
+      "source_url": "https://nsearchives.nseindia.in/corporate/PATELENG_11122026092917_nsesigned.pdf",
+      "alternate_sources": [
+        {
+          "exchange": "NSE",
+          "source_name": "NSE RSS Feeds",
+          "source_url": "https://nsearchives.nseindia.in/corporate/PATELENG_11122026092917_nsesigned.pdf",
+          "published_at": "2026-12-11T09:29:58+05:30"
+        }
+      ],
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "DATA NOT VERIFIED",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "DATA NOT VERIFIED",
+        "promoter_holding_change": "DATA NOT VERIFIED",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "DATA NOT VERIFIED",
+        "counterparty": "DATA NOT VERIFIED",
+        "extracted_points": [
+          "Source: NSE RSS Feeds (NSE)",
+          "Original disclosure category: NSE RSS Disclosure / Online Announcements"
+        ]
+      },
+      "high_priority_rationale": [
+        "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns."
+      ],
+      "interpretation": {
+        "methodology": "General Materiality Screen v1.0",
+        "rule_inputs": [
+          {
+            "label": "Classification Confidence",
+            "value": "NEEDS_REVIEW",
+            "status": "VERIFIED"
+          }
+        ],
+        "rule_notes": "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns.",
+        "what_to_monitor": [
+          "Verify attached filing PDF if further operational details are required."
+        ]
+      },
+      "positive_factors": [
+        "Formal exchange/regulator transparency preserved with direct source link."
+      ],
+      "risk_factors": [
+        "Full quantitative context should be verified directly in the attached source PDF."
+      ],
+      "unverified_fields": [
+        "Verified company-to-sector classification"
+      ],
+      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
+      "duplicate_group_id": "DUP-20261211-45FC1215",
+      "last_updated": "2026-12-11T09:40:16+05:30"
+    },
+    {
+      "event_id": "MITS-EVT-20261211-PATELENG-F89D291E",
+      "is_demo": false,
+      "company_name": "Patel Engineering Limited",
+      "symbol": "PATELENG",
+      "bse_code": "531120",
+      "isin": "INE244B01030",
+      "mapping_status": "VERIFIED_NSE_MASTER",
+      "exchange": "BSE",
+      "sector": "Others",
+      "company_profile": {
+        "industry": "Others",
+        "market_cap_tier": "DATA NOT VERIFIED",
+        "listing_exchange": "BSE"
+      },
+      "headline": "Announcement under Regulation 30 (LODR)-Bagging/receiving of order(s)/contract(s)",
+      "original_announcement": "Patel Engineering Ltd-$ - 531120 - Announcement under Regulation 30 (LODR) - Bagging/receiving of order(s) or contract(s) | Announcement under Regulation 30 (LODR)-Bagging/receiving of order(s)/contract(s)",
+      "summary": "Patel Engineering Limited — Other Important Announcements disclosure collected from BSE Corporate Announcements.",
+      "event_category": "Other Important Announcements",
+      "classification_confidence": "NEEDS_REVIEW",
+      "needs_review": true,
+      "priority": "LOW PRIORITY",
+      "priority_score": 28,
+      "impact_classification": "INFORMATIONAL",
+      "event_date": "2026-12-11",
+      "published_at": "2026-12-11T09:29:27+05:30",
+      "collected_at": "2026-12-11T09:35:54+05:30",
+      "source_name": "BSE Corporate Announcements",
+      "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/52652081-18c8-474b-ae86-e73b667bc400.pdf",
+      "alternate_sources": [
+        {
+          "exchange": "BSE",
+          "source_name": "BSE Corporate Announcements",
+          "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/52652081-18c8-474b-ae86-e73b667bc400.pdf",
+          "published_at": "2026-12-11T09:29:27+05:30"
+        }
+      ],
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "DATA NOT VERIFIED",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "DATA NOT VERIFIED",
+        "promoter_holding_change": "DATA NOT VERIFIED",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "DATA NOT VERIFIED",
+        "counterparty": "DATA NOT VERIFIED",
+        "extracted_points": [
+          "Source: BSE Corporate Announcements (BSE)",
+          "Original disclosure category: Others / General"
+        ]
+      },
+      "high_priority_rationale": [
+        "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns."
+      ],
+      "interpretation": {
+        "methodology": "General Materiality Screen v1.0",
+        "rule_inputs": [
+          {
+            "label": "Classification Confidence",
+            "value": "NEEDS_REVIEW",
+            "status": "VERIFIED"
+          }
+        ],
+        "rule_notes": "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns.",
+        "what_to_monitor": [
+          "Verify attached filing PDF if further operational details are required."
+        ]
+      },
+      "positive_factors": [
+        "Formal exchange/regulator transparency preserved with direct source link."
+      ],
+      "risk_factors": [
+        "Full quantitative context should be verified directly in the attached source PDF."
+      ],
+      "unverified_fields": [
+        "Verified company-to-sector classification"
+      ],
+      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
+      "duplicate_group_id": "DUP-20261211-F89D291E",
+      "last_updated": "2026-12-11T09:40:16+05:30"
+    },
+    {
+      "event_id": "MITS-EVT-20261211-PATELENG-6B6A1D46",
+      "is_demo": false,
+      "company_name": "Patel Engineering Limited",
+      "symbol": "PATELENG",
+      "bse_code": "531120",
+      "isin": "INE244B01030",
+      "mapping_status": "VERIFIED_NSE_MASTER",
+      "exchange": "BSE",
+      "sector": "Others",
+      "company_profile": {
+        "industry": "Company Update",
+        "market_cap_tier": "DATA NOT VERIFIED",
+        "listing_exchange": "BSE"
+      },
+      "headline": "Announcement under Regulation 30 (LODR)- Press Release/Media Release",
+      "original_announcement": "Patel Engineering Ltd-$ - 531120 - Announcement under Regulation 30 (LODR)-Press Release / Media Release | Announcement under Regulation 30 (LODR)- Press Release/Media Release",
+      "summary": "Patel Engineering Limited — Major Business Developments disclosure collected from BSE Corporate Announcements.",
+      "event_category": "Major Business Developments",
+      "classification_confidence": "HIGH",
+      "needs_review": false,
+      "priority": "MODERATE",
+      "priority_score": 42,
+      "impact_classification": "INFORMATIONAL",
+      "event_date": "2026-12-11",
+      "published_at": "2026-12-11T09:26:40+05:30",
+      "collected_at": "2026-12-11T09:35:54+05:30",
+      "source_name": "BSE Corporate Announcements",
+      "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/fa90f7ef-4438-416b-880b-a00ed9a8eb9c.pdf",
+      "alternate_sources": [
+        {
+          "exchange": "BSE",
+          "source_name": "BSE Corporate Announcements",
+          "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/fa90f7ef-4438-416b-880b-a00ed9a8eb9c.pdf",
+          "published_at": "2026-12-11T09:26:40+05:30"
+        }
+      ],
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "DATA NOT VERIFIED",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "DATA NOT VERIFIED",
+        "promoter_holding_change": "DATA NOT VERIFIED",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "DATA NOT VERIFIED",
+        "counterparty": "DATA NOT VERIFIED",
+        "extracted_points": [
+          "Source: BSE Corporate Announcements (BSE)",
+          "Original disclosure category: Company Update / Press Release / Media Release"
+        ]
+      },
+      "high_priority_rationale": [
+        "Routine or non-quantified corporate disclosure retained for completeness."
+      ],
+      "interpretation": {
+        "methodology": "General Materiality Screen v1.0",
+        "rule_inputs": [
+          {
+            "label": "Classification Confidence",
+            "value": "HIGH",
+            "status": "VERIFIED"
+          }
+        ],
+        "rule_notes": "Routine or non-quantified corporate disclosure retained for completeness.",
+        "what_to_monitor": [
+          "Verify attached filing PDF if further operational details are required."
+        ]
+      },
+      "positive_factors": [
+        "Formal exchange/regulator transparency preserved with direct source link."
+      ],
+      "risk_factors": [
+        "Full quantitative context should be verified directly in the attached source PDF."
+      ],
+      "unverified_fields": [
+        "Verified company-to-sector classification"
+      ],
+      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
+      "duplicate_group_id": "DUP-20261211-6B6A1D46",
+      "last_updated": "2026-12-11T09:40:16+05:30"
+    },
+    {
+      "event_id": "MITS-EVT-20261211-PATELENG-13839309",
+      "is_demo": false,
+      "company_name": "Patel Engineering Limited",
+      "symbol": "PATELENG",
+      "bse_code": null,
+      "isin": "INE244B01030",
+      "mapping_status": "VERIFIED_NSE_MASTER",
+      "exchange": "NSE",
+      "sector": "Others",
+      "company_profile": {
+        "industry": "NSE RSS Disclosure",
+        "market_cap_tier": "DATA NOT VERIFIED",
+        "listing_exchange": "NSE"
+      },
+      "headline": "Regarding a press release dated December 11, 2026, titled \"Patel Engineering has been declared Lowest Bidder (L1) by Dorjilung Hydro Power Limited (DHPL) for three Civil Package...",
+      "original_announcement": "Patel Engineering Limited has informed the Exchange regarding a press release dated December 11, 2026, titled \"Patel Engineering has been declared Lowest Bidder (L1) by Dorjilung Hydro Power Limited (DHPL) for three Civil Packages of 1,125 MW Dorjilung Hydropower Project in Bhutan, aggregating Nu/INR ₹ 4,534 Crore. \". |SUBJECT: Press Release",
+      "summary": "Patel Engineering Limited — Major Business Developments disclosure collected from NSE RSS Feeds.",
+      "event_category": "Major Business Developments",
+      "classification_confidence": "HIGH",
+      "needs_review": false,
+      "priority": "MODERATE",
+      "priority_score": 42,
+      "impact_classification": "INFORMATIONAL",
+      "event_date": "2026-12-11",
+      "published_at": "2026-12-11T09:26:19+05:30",
+      "collected_at": "2026-12-11T09:35:55+05:30",
+      "source_name": "NSE RSS Feeds",
+      "source_url": "https://nsearchives.nseindia.in/corporate/PATELENG_11122026092332_nsesigned.pdf",
+      "alternate_sources": [
+        {
+          "exchange": "NSE",
+          "source_name": "NSE RSS Feeds",
+          "source_url": "https://nsearchives.nseindia.in/corporate/PATELENG_11122026092332_nsesigned.pdf",
+          "published_at": "2026-12-11T09:26:19+05:30"
+        }
+      ],
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "DATA NOT VERIFIED",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "DATA NOT VERIFIED",
+        "promoter_holding_change": "DATA NOT VERIFIED",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "DATA NOT VERIFIED",
+        "counterparty": "DATA NOT VERIFIED",
+        "extracted_points": [
+          "Source: NSE RSS Feeds (NSE)",
+          "Original disclosure category: NSE RSS Disclosure / Online Announcements"
+        ]
+      },
+      "high_priority_rationale": [
+        "Routine or non-quantified corporate disclosure retained for completeness."
+      ],
+      "interpretation": {
+        "methodology": "General Materiality Screen v1.0",
+        "rule_inputs": [
+          {
+            "label": "Classification Confidence",
+            "value": "HIGH",
+            "status": "VERIFIED"
+          }
+        ],
+        "rule_notes": "Routine or non-quantified corporate disclosure retained for completeness.",
+        "what_to_monitor": [
+          "Verify attached filing PDF if further operational details are required."
+        ]
+      },
+      "positive_factors": [
+        "Formal exchange/regulator transparency preserved with direct source link."
+      ],
+      "risk_factors": [
+        "Full quantitative context should be verified directly in the attached source PDF."
+      ],
+      "unverified_fields": [
+        "Verified company-to-sector classification"
+      ],
+      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
+      "duplicate_group_id": "DUP-20261211-13839309",
+      "last_updated": "2026-12-11T09:40:16+05:30"
+    },
+    {
+      "event_id": "MITS-EVT-20261211-ZAGGLE-FE7ED74B",
+      "is_demo": false,
+      "company_name": "Zaggle Prepaid Ocean Services Limited",
+      "symbol": "ZAGGLE",
+      "bse_code": "543985",
+      "isin": "INE07K301024",
+      "mapping_status": "VERIFIED_NSE_MASTER",
+      "exchange": "NSE & BSE",
+      "sector": "Others",
+      "company_profile": {
+        "industry": "Company Update",
+        "market_cap_tier": "DATA NOT VERIFIED",
+        "listing_exchange": "NSE & BSE"
+      },
+      "headline": "Investor Presentation",
+      "original_announcement": "Zaggle Prepaid Ocean Services Ltd - 543985 - Announcement under Regulation 30 (LODR)-Investor Presentation | Investor Presentation",
+      "summary": "Zaggle Prepaid Ocean Services Limited — Other Important Announcements disclosure collected from BSE Corporate Announcements.",
+      "event_category": "Other Important Announcements",
+      "classification_confidence": "NEEDS_REVIEW",
+      "needs_review": true,
+      "priority": "LOW PRIORITY",
+      "priority_score": 28,
+      "impact_classification": "INFORMATIONAL",
+      "event_date": "2026-12-11",
+      "published_at": "2026-12-11T09:26:03+05:30",
+      "collected_at": "2026-12-11T09:35:54+05:30",
+      "source_name": "BSE Corporate Announcements",
+      "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/d27560d1-f552-4940-bb6e-cba9c128a2b8.pdf",
+      "alternate_sources": [
+        {
+          "exchange": "BSE",
+          "source_name": "BSE Corporate Announcements",
+          "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/d27560d1-f552-4940-bb6e-cba9c128a2b8.pdf",
+          "published_at": "2026-12-11T09:26:03+05:30"
+        },
+        {
+          "exchange": "NSE",
+          "source_name": "NSE RSS Feeds",
+          "source_url": "https://nsearchives.nseindia.in/corporate/ZAGGLE_11122026092955_Investor_Day_Presentation_and_reports_signed.pdf",
+          "published_at": "2026-12-11T09:30:03+05:30"
+        }
+      ],
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "DATA NOT VERIFIED",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "DATA NOT VERIFIED",
+        "promoter_holding_change": "DATA NOT VERIFIED",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "DATA NOT VERIFIED",
+        "counterparty": "DATA NOT VERIFIED",
+        "extracted_points": [
+          "Source: BSE Corporate Announcements (NSE & BSE)",
+          "Original disclosure category: Company Update / Investor Presentation"
+        ]
+      },
+      "high_priority_rationale": [
+        "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns."
+      ],
+      "interpretation": {
+        "methodology": "General Materiality Screen v1.0",
+        "rule_inputs": [
+          {
+            "label": "Classification Confidence",
+            "value": "NEEDS_REVIEW",
+            "status": "VERIFIED"
+          }
+        ],
+        "rule_notes": "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns.",
+        "what_to_monitor": [
+          "Verify attached filing PDF if further operational details are required."
+        ]
+      },
+      "positive_factors": [
+        "Formal exchange/regulator transparency preserved with direct source link."
+      ],
+      "risk_factors": [
+        "Full quantitative context should be verified directly in the attached source PDF."
+      ],
+      "unverified_fields": [
+        "Verified company-to-sector classification"
+      ],
+      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
+      "duplicate_group_id": "DUP-20261211-FE7ED74B",
+      "last_updated": "2026-12-11T09:40:16+05:30"
+    },
+    {
+      "event_id": "MITS-EVT-20261211-DIGISPICE-11924209",
+      "is_demo": false,
+      "company_name": "DiGiSPICE Technologies Limited",
+      "symbol": "DIGISPICE",
+      "bse_code": "517214",
+      "isin": "INE927C01020",
+      "mapping_status": "VERIFIED_NSE_MASTER",
+      "exchange": "NSE & BSE",
+      "sector": "Others",
+      "company_profile": {
+        "industry": "Company Update",
+        "market_cap_tier": "DATA NOT VERIFIED",
+        "listing_exchange": "NSE & BSE"
+      },
+      "headline": "Reservation of order for proposed scheme by Hon\"ble National Company Law Tribunal",
+      "original_announcement": "Digispice Technologies Ltd-$ - 517214 - Announcement under Regulation 30 (LODR)-Scheme of Arrangement | Reservation of order for proposed scheme by Hon\"ble National Company Law Tribunal",
+      "summary": "DiGiSPICE Technologies Limited — Court and Legal Developments disclosure collected from BSE Corporate Announcements.",
+      "event_category": "Court and Legal Developments",
+      "classification_confidence": "HIGH",
+      "needs_review": false,
+      "priority": "MODERATE",
+      "priority_score": 42,
+      "impact_classification": "INFORMATIONAL",
+      "event_date": "2026-12-11",
+      "published_at": "2026-12-11T09:07:55+05:30",
+      "collected_at": "2026-12-11T09:09:36+05:30",
+      "source_name": "BSE Corporate Announcements",
+      "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/4e01b0a9-2a78-401e-9fd9-c0ea084eb370.pdf",
+      "alternate_sources": [
+        {
+          "exchange": "BSE",
+          "source_name": "BSE Corporate Announcements",
+          "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/4e01b0a9-2a78-401e-9fd9-c0ea084eb370.pdf",
+          "published_at": "2026-12-11T09:07:55+05:30"
+        },
+        {
+          "exchange": "NSE",
+          "source_name": "NSE RSS Feeds",
+          "source_url": "https://nsearchives.nseindia.in/corporate/DIGISPICE_11122026090556_STX_Intimationoforderofreservation.pdf",
+          "published_at": "2026-12-11T09:10:08+05:30"
+        }
+      ],
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "DATA NOT VERIFIED",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "DATA NOT VERIFIED",
+        "promoter_holding_change": "DATA NOT VERIFIED",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "DATA NOT VERIFIED",
+        "counterparty": "DATA NOT VERIFIED",
+        "extracted_points": [
+          "Source: BSE Corporate Announcements (NSE & BSE)",
+          "Original disclosure category: Company Update / Scheme of Arrangement"
+        ]
+      },
+      "high_priority_rationale": [
+        "Governance/regulatory disclosure logged under Court and Legal Developments."
+      ],
+      "interpretation": {
+        "methodology": "Governance & Regulatory Analysis v1.0",
+        "rule_inputs": [
+          {
+            "label": "Financial Exposure",
+            "value": "DATA NOT VERIFIED",
+            "status": "UNVERIFIED"
+          },
+          {
+            "label": "Regulatory / Legal Signal",
+            "value": "INFORMATIONAL",
+            "status": "VERIFIED"
+          }
+        ],
+        "rule_notes": "Governance/regulatory disclosure logged under Court and Legal Developments.",
+        "what_to_monitor": [
+          "Full exchange PDF attachment, statutory annexures, and management response."
+        ]
+      },
+      "positive_factors": [
+        "Formal exchange/regulator transparency preserved with direct source link."
+      ],
+      "risk_factors": [
+        "Full quantitative context should be verified directly in the attached source PDF."
+      ],
+      "unverified_fields": [
+        "Verified company-to-sector classification"
+      ],
+      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
+      "duplicate_group_id": "DUP-20261211-11924209",
+      "last_updated": "2026-12-11T09:40:16+05:30"
+    },
+    {
+      "event_id": "MITS-EVT-20261211-ARIS-BFC3ECED",
+      "is_demo": false,
+      "company_name": "Arisinfra Solutions Limited",
+      "symbol": "ARIS",
+      "bse_code": "544419",
+      "isin": "INE0H9P01028",
+      "mapping_status": "VERIFIED_NSE_MASTER",
+      "exchange": "NSE & BSE",
+      "sector": "Infrastructure",
+      "company_profile": {
+        "industry": "Company Update",
+        "market_cap_tier": "DATA NOT VERIFIED",
+        "listing_exchange": "NSE & BSE"
+      },
+      "headline": "Arisinfra Solutions Limited has informed the Stock exchange regarding Press Release titled \"ARIS to partner with Thalia Group, targeting over Rs. 500 in annual steel distribution revenue.\"",
+      "original_announcement": "ArisInfra Solutions Ltd - 544419 - Announcement under Regulation 30 (LODR)-Press Release / Media Release | Arisinfra Solutions Limited has informed the Stock exchange regarding Press Release titled \"ARIS to partner with Thalia Group, targeting over Rs. 500 in annual steel distribution revenue.\"",
+      "summary": "Arisinfra Solutions Limited — Major Business Developments disclosure collected from BSE Corporate Announcements.",
+      "event_category": "Major Business Developments",
+      "classification_confidence": "HIGH",
+      "needs_review": false,
+      "priority": "MODERATE",
+      "priority_score": 42,
+      "impact_classification": "INFORMATIONAL",
+      "event_date": "2026-12-11",
+      "published_at": "2026-12-11T08:47:41+05:30",
+      "collected_at": "2026-12-11T09:09:36+05:30",
+      "source_name": "BSE Corporate Announcements",
+      "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/6ca7f058-5796-4c3c-973b-39af12fad393.pdf",
+      "alternate_sources": [
+        {
+          "exchange": "BSE",
+          "source_name": "BSE Corporate Announcements",
+          "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/6ca7f058-5796-4c3c-973b-39af12fad393.pdf",
+          "published_at": "2026-12-11T08:47:41+05:30"
+        },
+        {
+          "exchange": "NSE",
+          "source_name": "NSE RSS Feeds",
+          "source_url": "https://nsearchives.nseindia.in/corporate/ARISINFRA2024_11122026084015_PR.pdf",
+          "published_at": "2026-12-11T08:41:27+05:30"
+        }
+      ],
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "DATA NOT VERIFIED",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "DATA NOT VERIFIED",
+        "promoter_holding_change": "DATA NOT VERIFIED",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "DATA NOT VERIFIED",
+        "counterparty": "DATA NOT VERIFIED",
+        "extracted_points": [
+          "Source: BSE Corporate Announcements (NSE & BSE)",
+          "Original disclosure category: Company Update / Press Release / Media Release"
+        ]
+      },
+      "high_priority_rationale": [
+        "Routine or non-quantified corporate disclosure retained for completeness."
+      ],
+      "interpretation": {
+        "methodology": "General Materiality Screen v1.0",
+        "rule_inputs": [
+          {
+            "label": "Classification Confidence",
+            "value": "HIGH",
+            "status": "VERIFIED"
+          }
+        ],
+        "rule_notes": "Routine or non-quantified corporate disclosure retained for completeness.",
+        "what_to_monitor": [
+          "Verify attached filing PDF if further operational details are required."
+        ]
+      },
+      "positive_factors": [
+        "Formal exchange/regulator transparency preserved with direct source link."
+      ],
+      "risk_factors": [
+        "Full quantitative context should be verified directly in the attached source PDF."
+      ],
+      "unverified_fields": [],
+      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
+      "duplicate_group_id": "DUP-20261211-BFC3ECED",
+      "last_updated": "2026-12-11T09:40:16+05:30"
+    },
+    {
+      "event_id": "MITS-EVT-20261211-501261-37D9C536",
+      "is_demo": false,
+      "company_name": "Lords Mark Industries Ltd",
+      "symbol": null,
+      "bse_code": "501261",
+      "isin": null,
+      "mapping_status": "BSE_SCRIP_ONLY",
+      "exchange": "BSE",
+      "sector": "Others",
+      "company_profile": {
+        "industry": "Company Update",
+        "market_cap_tier": "DATA NOT VERIFIED",
+        "listing_exchange": "BSE"
+      },
+      "headline": "Intimation about strengthening board with Genomics and Biotechnology experts",
+      "original_announcement": "Lords Mark Industries Ltd - 501261 - Lord'S Mark Industries Strengthens Board With Genomics And Biotechnology Experts To Shape The Next Frontier Of Medtech Innovation | Intimation about strengthening board with Genomics and Biotechnology experts",
+      "summary": "Lords Mark Industries Ltd — Management Changes disclosure collected from BSE Corporate Announcements.",
+      "event_category": "Management Changes",
+      "classification_confidence": "HIGH",
+      "needs_review": false,
+      "priority": "MODERATE",
+      "priority_score": 46,
+      "impact_classification": "INFORMATIONAL",
+      "event_date": "2026-12-11",
+      "published_at": "2026-12-11T08:45:33+05:30",
+      "collected_at": "2026-12-11T09:09:36+05:30",
+      "source_name": "BSE Corporate Announcements",
+      "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/c11ee411-6346-44e5-a1fa-2603c9e9b96a.pdf",
+      "alternate_sources": [
+        {
+          "exchange": "BSE",
+          "source_name": "BSE Corporate Announcements",
+          "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/c11ee411-6346-44e5-a1fa-2603c9e9b96a.pdf",
+          "published_at": "2026-12-11T08:45:33+05:30"
+        }
+      ],
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "DATA NOT VERIFIED",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "DATA NOT VERIFIED",
+        "promoter_holding_change": "DATA NOT VERIFIED",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "DATA NOT VERIFIED",
+        "counterparty": "DATA NOT VERIFIED",
+        "extracted_points": [
+          "Source: BSE Corporate Announcements (BSE)",
+          "Original disclosure category: Company Update / General"
+        ]
+      },
+      "high_priority_rationale": [
+        "Board or leadership appointment / strengthening disclosed."
+      ],
+      "interpretation": {
+        "methodology": "Governance & Regulatory Analysis v1.0",
+        "rule_inputs": [
+          {
+            "label": "Financial Exposure",
+            "value": "DATA NOT VERIFIED",
+            "status": "UNVERIFIED"
+          },
+          {
+            "label": "Regulatory / Legal Signal",
+            "value": "INFORMATIONAL",
+            "status": "VERIFIED"
+          }
+        ],
+        "rule_notes": "Board or leadership appointment / strengthening disclosed.",
+        "what_to_monitor": [
+          "Full exchange PDF attachment, statutory annexures, and management response."
+        ]
+      },
+      "positive_factors": [
+        "Board/leadership addition disclosed under Reg 30."
+      ],
+      "risk_factors": [
+        "Full quantitative context should be verified directly in the attached source PDF."
+      ],
+      "unverified_fields": [
+        "Verified NSE trading symbol (BSE code or unmapped entity only)",
+        "Verified company-to-sector classification"
+      ],
+      "data_verification_status": "PARTIAL_DATA_NOT_VERIFIED",
+      "duplicate_group_id": "DUP-20261211-37D9C536",
+      "last_updated": "2026-12-11T09:40:16+05:30"
+    },
+    {
+      "event_id": "MITS-EVT-20261211-544611-40623B93",
+      "is_demo": false,
+      "company_name": "Mahamaya Lifesciences Ltd",
+      "symbol": null,
+      "bse_code": "544611",
+      "isin": null,
+      "mapping_status": "BSE_SCRIP_ONLY",
+      "exchange": "BSE",
+      "sector": "Others",
+      "company_profile": {
+        "industry": "Company Update",
+        "market_cap_tier": "DATA NOT VERIFIED",
+        "listing_exchange": "BSE"
+      },
+      "headline": "Completion of Tenure of Independent Director",
+      "original_announcement": "Mahamaya Lifesciences Ltd - 544611 - Announcement under Regulation 30 (LODR)-Change in Directorate | Completion of Tenure of Independent Director",
+      "summary": "Mahamaya Lifesciences Ltd — Management Changes disclosure collected from BSE Corporate Announcements.",
+      "event_category": "Management Changes",
+      "classification_confidence": "MEDIUM",
+      "needs_review": false,
+      "priority": "MODERATE",
+      "priority_score": 46,
+      "impact_classification": "INFORMATIONAL",
+      "event_date": "2026-12-11",
+      "published_at": "2026-12-11T08:31:37+05:30",
+      "collected_at": "2026-12-11T09:09:36+05:30",
+      "source_name": "BSE Corporate Announcements",
+      "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/85e2a4b4-2f07-489d-9c49-ea0467c71756.pdf",
+      "alternate_sources": [
+        {
+          "exchange": "BSE",
+          "source_name": "BSE Corporate Announcements",
+          "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/85e2a4b4-2f07-489d-9c49-ea0467c71756.pdf",
+          "published_at": "2026-12-11T08:31:37+05:30"
+        }
+      ],
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "DATA NOT VERIFIED",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "DATA NOT VERIFIED",
+        "promoter_holding_change": "DATA NOT VERIFIED",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "DATA NOT VERIFIED",
+        "counterparty": "DATA NOT VERIFIED",
+        "extracted_points": [
+          "Source: BSE Corporate Announcements (BSE)",
+          "Original disclosure category: Company Update / Change in Directorate"
+        ]
+      },
+      "high_priority_rationale": [
+        "Board or leadership appointment / strengthening disclosed."
+      ],
+      "interpretation": {
+        "methodology": "Governance & Regulatory Analysis v1.0",
+        "rule_inputs": [
+          {
+            "label": "Financial Exposure",
+            "value": "DATA NOT VERIFIED",
+            "status": "UNVERIFIED"
+          },
+          {
+            "label": "Regulatory / Legal Signal",
+            "value": "INFORMATIONAL",
+            "status": "VERIFIED"
+          }
+        ],
+        "rule_notes": "Board or leadership appointment / strengthening disclosed.",
+        "what_to_monitor": [
+          "Full exchange PDF attachment, statutory annexures, and management response."
+        ]
+      },
+      "positive_factors": [
+        "Board/leadership addition disclosed under Reg 30."
+      ],
+      "risk_factors": [
+        "Full quantitative context should be verified directly in the attached source PDF."
+      ],
+      "unverified_fields": [
+        "Verified NSE trading symbol (BSE code or unmapped entity only)",
+        "Verified company-to-sector classification"
+      ],
+      "data_verification_status": "PARTIAL_DATA_NOT_VERIFIED",
+      "duplicate_group_id": "DUP-20261211-40623B93",
+      "last_updated": "2026-12-11T09:40:16+05:30"
+    },
+    {
+      "event_id": "MITS-EVT-20261211-TIERAMET-AE545096",
+      "is_demo": false,
+      "company_name": "Tieramet Limited",
+      "symbol": "TIERAMET",
+      "bse_code": "544968",
+      "isin": "INE2S5801018",
+      "mapping_status": "VERIFIED_NSE_MASTER",
+      "exchange": "BSE",
+      "sector": "Others",
+      "company_profile": {
+        "industry": "New Listing",
+        "market_cap_tier": "DATA NOT VERIFIED",
+        "listing_exchange": "BSE"
+      },
+      "headline": "Trading Members of the Exchange are hereby informed that effective from December 11, 2026, the Equity Shares of Tieramet Ltd (Scrip Code: 544968) are listed and admitted to dealings on ....",
+      "original_announcement": "Tieramet Ltd - 544968 - Listing of Equity Shares of Tieramet Ltd | Trading Members of the Exchange are hereby informed that effective from December 11, 2026, the Equity Shares of Tieramet Ltd (Scrip Code: 544968) are listed and admitted to dealings on .... | Trading Members of the Exchange are hereby informed that effective from December 11, 2026, the Equity Shares of Tieramet Ltd (Scrip Code: 544968) are listed and admitted to dealings on the Exchange in the list of \"T\" Group Securities. For further details please refer to the notice no. 20261209-33 dated December 09, 2026.",
+      "summary": "Tieramet Limited — Other Important Announcements disclosure collected from BSE Corporate Announcements.",
+      "event_category": "Other Important Announcements",
+      "classification_confidence": "NEEDS_REVIEW",
+      "needs_review": true,
+      "priority": "LOW PRIORITY",
+      "priority_score": 28,
+      "impact_classification": "INFORMATIONAL",
+      "event_date": "2026-12-11",
+      "published_at": "2026-12-11T07:49:54+05:30",
+      "collected_at": "2026-12-11T09:09:36+05:30",
+      "source_name": "BSE Corporate Announcements",
+      "source_url": "https://www.bseindia.com/stock-share-price/tieramet-ltd/tieramet/544968/",
+      "alternate_sources": [
+        {
+          "exchange": "BSE",
+          "source_name": "BSE Corporate Announcements",
+          "source_url": "https://www.bseindia.com/stock-share-price/tieramet-ltd/tieramet/544968/",
+          "published_at": "2026-12-11T07:49:54+05:30"
+        }
+      ],
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "DATA NOT VERIFIED",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "DATA NOT VERIFIED",
+        "promoter_holding_change": "DATA NOT VERIFIED",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "DATA NOT VERIFIED",
+        "counterparty": "DATA NOT VERIFIED",
+        "extracted_points": [
+          "Source: BSE Corporate Announcements (BSE)",
+          "Original disclosure category: New Listing / New Listing"
+        ]
+      },
+      "high_priority_rationale": [
+        "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns."
+      ],
+      "interpretation": {
+        "methodology": "General Materiality Screen v1.0",
+        "rule_inputs": [
+          {
+            "label": "Classification Confidence",
+            "value": "NEEDS_REVIEW",
+            "status": "VERIFIED"
+          }
+        ],
+        "rule_notes": "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns.",
+        "what_to_monitor": [
+          "Verify attached filing PDF if further operational details are required."
+        ]
+      },
+      "positive_factors": [
+        "Formal exchange/regulator transparency preserved with direct source link."
+      ],
+      "risk_factors": [
+        "Full quantitative context should be verified directly in the attached source PDF."
+      ],
+      "unverified_fields": [
+        "Verified company-to-sector classification"
+      ],
+      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
+      "duplicate_group_id": "DUP-20261211-AE545096",
+      "last_updated": "2026-12-11T09:40:16+05:30"
+    },
+    {
+      "event_id": "MITS-EVT-20261211-TRAVELPLUS-EE5D4BB9",
+      "is_demo": false,
+      "company_name": "Travelstack Tech Limited",
+      "symbol": "TRAVELPLUS",
+      "bse_code": "545051",
+      "isin": "INE077301021",
+      "mapping_status": "VERIFIED_NSE_MASTER",
+      "exchange": "BSE",
+      "sector": "Others",
+      "company_profile": {
+        "industry": "New Listing",
+        "market_cap_tier": "DATA NOT VERIFIED",
+        "listing_exchange": "BSE"
+      },
+      "headline": "Trading Members of the Exchange are hereby informed that effective from December 11, 2026, the Equity Shares of Travelstack Tech Ltd (Scrip Code: 545051) are listed and admitted to dealings ....",
+      "original_announcement": "Travelstack Tech Ltd - 545051 - Listing of Equity Shares of Travelstack Tech Ltd | Trading Members of the Exchange are hereby informed that effective from December 11, 2026, the Equity Shares of Travelstack Tech Ltd (Scrip Code: 545051) are listed and admitted to dealings .... | Trading Members of the Exchange are hereby informed that effective from December 11, 2026, the Equity Shares of Travelstack Tech Ltd (Scrip Code: 545051) are listed and admitted to dealings on the Exchange in the list of \"B\" Group Securities. For further details please refer to the notice no. 20261210- dated December 10, 2026.",
+      "summary": "Travelstack Tech Limited — Other Important Announcements disclosure collected from BSE Corporate Announcements.",
+      "event_category": "Other Important Announcements",
+      "classification_confidence": "NEEDS_REVIEW",
+      "needs_review": true,
+      "priority": "LOW PRIORITY",
+      "priority_score": 28,
+      "impact_classification": "INFORMATIONAL",
+      "event_date": "2026-12-11",
+      "published_at": "2026-12-11T07:49:37+05:30",
+      "collected_at": "2026-12-11T09:09:36+05:30",
+      "source_name": "BSE Corporate Announcements",
+      "source_url": "https://www.bseindia.com/stock-share-price/travelstack-tech-ltd/travelplus/545051/",
+      "alternate_sources": [
+        {
+          "exchange": "BSE",
+          "source_name": "BSE Corporate Announcements",
+          "source_url": "https://www.bseindia.com/stock-share-price/travelstack-tech-ltd/travelplus/545051/",
+          "published_at": "2026-12-11T07:49:37+05:30"
+        }
+      ],
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "DATA NOT VERIFIED",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "DATA NOT VERIFIED",
+        "promoter_holding_change": "DATA NOT VERIFIED",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "DATA NOT VERIFIED",
+        "counterparty": "DATA NOT VERIFIED",
+        "extracted_points": [
+          "Source: BSE Corporate Announcements (BSE)",
+          "Original disclosure category: New Listing / New Listing"
+        ]
+      },
+      "high_priority_rationale": [
+        "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns."
+      ],
+      "interpretation": {
+        "methodology": "General Materiality Screen v1.0",
+        "rule_inputs": [
+          {
+            "label": "Classification Confidence",
+            "value": "NEEDS_REVIEW",
+            "status": "VERIFIED"
+          }
+        ],
+        "rule_notes": "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns.",
+        "what_to_monitor": [
+          "Verify attached filing PDF if further operational details are required."
+        ]
+      },
+      "positive_factors": [
+        "Formal exchange/regulator transparency preserved with direct source link."
+      ],
+      "risk_factors": [
+        "Full quantitative context should be verified directly in the attached source PDF."
+      ],
+      "unverified_fields": [
+        "Verified company-to-sector classification"
+      ],
+      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
+      "duplicate_group_id": "DUP-20261211-EE5D4BB9",
+      "last_updated": "2026-12-11T09:40:16+05:30"
+    },
+    {
+      "event_id": "MITS-EVT-20261211-INTEGRIS-831E9198",
+      "is_demo": false,
+      "company_name": "Integris Medtech Limited",
+      "symbol": "INTEGRIS",
+      "bse_code": "545050",
+      "isin": "INE05GT01023",
+      "mapping_status": "VERIFIED_NSE_MASTER",
+      "exchange": "BSE",
+      "sector": "Others",
+      "company_profile": {
+        "industry": "New Listing",
+        "market_cap_tier": "DATA NOT VERIFIED",
+        "listing_exchange": "BSE"
+      },
+      "headline": "Trading Members of the Exchange are hereby informed that effective from December 11, 2026, the Equity Shares of Integris Medtech Ltd (Scrip Code: 545050) are listed and admitted to dealings ....",
+      "original_announcement": "Integris Medtech Ltd - 545050 - Listing of Equity Shares of Integris Medtech Ltd | Trading Members of the Exchange are hereby informed that effective from December 11, 2026, the Equity Shares of Integris Medtech Ltd (Scrip Code: 545050) are listed and admitted to dealings .... | Trading Members of the Exchange are hereby informed that effective from December 11, 2026, the Equity Shares of Integris Medtech Ltd (Scrip Code: 545050) are listed and admitted to dealings on the Exchange in the list of \"B\" Group Securities. For further details please refer to the notice no. 20261210- dated December 10, 2026.",
+      "summary": "Integris Medtech Limited — Other Important Announcements disclosure collected from BSE Corporate Announcements.",
+      "event_category": "Other Important Announcements",
+      "classification_confidence": "NEEDS_REVIEW",
+      "needs_review": true,
+      "priority": "LOW PRIORITY",
+      "priority_score": 28,
+      "impact_classification": "INFORMATIONAL",
+      "event_date": "2026-12-11",
+      "published_at": "2026-12-11T07:49:21+05:30",
+      "collected_at": "2026-12-11T09:09:36+05:30",
+      "source_name": "BSE Corporate Announcements",
+      "source_url": "https://www.bseindia.com/stock-share-price/integris-medtech-ltd/integris/545050/",
+      "alternate_sources": [
+        {
+          "exchange": "BSE",
+          "source_name": "BSE Corporate Announcements",
+          "source_url": "https://www.bseindia.com/stock-share-price/integris-medtech-ltd/integris/545050/",
+          "published_at": "2026-12-11T07:49:21+05:30"
+        }
+      ],
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "DATA NOT VERIFIED",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "DATA NOT VERIFIED",
+        "promoter_holding_change": "DATA NOT VERIFIED",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "DATA NOT VERIFIED",
+        "counterparty": "DATA NOT VERIFIED",
+        "extracted_points": [
+          "Source: BSE Corporate Announcements (BSE)",
+          "Original disclosure category: New Listing / New Listing"
+        ]
+      },
+      "high_priority_rationale": [
+        "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns."
+      ],
+      "interpretation": {
+        "methodology": "General Materiality Screen v1.0",
+        "rule_inputs": [
+          {
+            "label": "Classification Confidence",
+            "value": "NEEDS_REVIEW",
+            "status": "VERIFIED"
+          }
+        ],
+        "rule_notes": "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns.",
+        "what_to_monitor": [
+          "Verify attached filing PDF if further operational details are required."
+        ]
+      },
+      "positive_factors": [
+        "Formal exchange/regulator transparency preserved with direct source link."
+      ],
+      "risk_factors": [
+        "Full quantitative context should be verified directly in the attached source PDF."
+      ],
+      "unverified_fields": [
+        "Verified company-to-sector classification"
+      ],
+      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
+      "duplicate_group_id": "DUP-20261211-831E9198",
+      "last_updated": "2026-12-11T09:40:16+05:30"
+    },
+    {
+      "event_id": "MITS-EVT-20261211-TMCINDIA-7D3539C1",
+      "is_demo": false,
+      "company_name": "TMC Transformers (India) Limited",
+      "symbol": "TMCINDIA",
+      "bse_code": "545049",
+      "isin": "INE1EKW01013",
+      "mapping_status": "VERIFIED_NSE_MASTER",
+      "exchange": "BSE",
+      "sector": "Others",
+      "company_profile": {
+        "industry": "New Listing",
+        "market_cap_tier": "DATA NOT VERIFIED",
+        "listing_exchange": "BSE"
+      },
+      "headline": "Trading Members of the Exchange are hereby informed that effective from December 11, 2026, the Equity Shares of Tmc Transformers (India) Ltd (Scrip Code: 545049) are listed and admitted ....",
+      "original_announcement": "Tmc Transformers (India) Ltd - 545049 - Listing of Equity Shares of Tmc Transformers (India) Ltd | Trading Members of the Exchange are hereby informed that effective from December 11, 2026, the Equity Shares of Tmc Transformers (India) Ltd (Scrip Code: 545049) are listed and admitted .... | Trading Members of the Exchange are hereby informed that effective from December 11, 2026, the Equity Shares of Tmc Transformers (India) Ltd (Scrip Code: 545049) are listed and admitted to dealings on the Exchange in the list of \"B\" Group Securities. For further details please refer to the notice no. 20261210- dated December 10, 2026.",
+      "summary": "TMC Transformers (India) Limited — Other Important Announcements disclosure collected from BSE Corporate Announcements.",
+      "event_category": "Other Important Announcements",
+      "classification_confidence": "NEEDS_REVIEW",
+      "needs_review": true,
+      "priority": "LOW PRIORITY",
+      "priority_score": 28,
+      "impact_classification": "INFORMATIONAL",
+      "event_date": "2026-12-11",
+      "published_at": "2026-12-11T07:49:03+05:30",
+      "collected_at": "2026-12-11T09:09:36+05:30",
+      "source_name": "BSE Corporate Announcements",
+      "source_url": "https://www.bseindia.com/stock-share-price/tmc-transformers-(india)-ltd/tmcindia/545049/",
+      "alternate_sources": [
+        {
+          "exchange": "BSE",
+          "source_name": "BSE Corporate Announcements",
+          "source_url": "https://www.bseindia.com/stock-share-price/tmc-transformers-(india)-ltd/tmcindia/545049/",
+          "published_at": "2026-12-11T07:49:03+05:30"
+        }
+      ],
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "DATA NOT VERIFIED",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "DATA NOT VERIFIED",
+        "promoter_holding_change": "DATA NOT VERIFIED",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "DATA NOT VERIFIED",
+        "counterparty": "DATA NOT VERIFIED",
+        "extracted_points": [
+          "Source: BSE Corporate Announcements (BSE)",
+          "Original disclosure category: New Listing / New Listing"
+        ]
+      },
+      "high_priority_rationale": [
+        "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns."
+      ],
+      "interpretation": {
+        "methodology": "General Materiality Screen v1.0",
+        "rule_inputs": [
+          {
+            "label": "Classification Confidence",
+            "value": "NEEDS_REVIEW",
+            "status": "VERIFIED"
+          }
+        ],
+        "rule_notes": "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns.",
+        "what_to_monitor": [
+          "Verify attached filing PDF if further operational details are required."
+        ]
+      },
+      "positive_factors": [
+        "Formal exchange/regulator transparency preserved with direct source link."
+      ],
+      "risk_factors": [
+        "Full quantitative context should be verified directly in the attached source PDF."
+      ],
+      "unverified_fields": [
+        "Verified company-to-sector classification"
+      ],
+      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
+      "duplicate_group_id": "DUP-20261211-7D3539C1",
+      "last_updated": "2026-12-11T09:40:16+05:30"
+    },
+    {
+      "event_id": "MITS-EVT-20261211-530979-B0478212",
+      "is_demo": false,
+      "company_name": "India Home Loan Ltd",
+      "symbol": null,
+      "bse_code": "530979",
+      "isin": null,
+      "mapping_status": "BSE_SCRIP_ONLY",
+      "exchange": "BSE",
+      "sector": "Others",
+      "company_profile": {
+        "industry": "Company Update",
+        "market_cap_tier": "DATA NOT VERIFIED",
+        "listing_exchange": "BSE"
+      },
+      "headline": "We wish to inform you that Board of Directors by way of resolution passed through circulation on December 10, 2026 have appointed Mr. Sanjeev Seth as Additional Independent Director in ....",
+      "original_announcement": "India Home Loan Ltd - 530979 - Announcement under Regulation 30 (LODR)-Change in Directorate | We wish to inform you that Board of Directors by way of resolution passed through circulation on December 10, 2026 have appointed Mr. Sanjeev Seth as Additional Independent Director in .... | We wish to inform you that Board of Directors by way of resolution passed through circulation on December 10, 2026 have appointed Mr. Sanjeev Seth as Additional Independent Director in the Category of Non-Executive Director for a term of 5 years.",
+      "summary": "India Home Loan Ltd — Management Changes disclosure collected from BSE Corporate Announcements.",
+      "event_category": "Management Changes",
+      "classification_confidence": "MEDIUM",
+      "needs_review": false,
+      "priority": "MODERATE",
+      "priority_score": 46,
+      "impact_classification": "INFORMATIONAL",
+      "event_date": "2026-12-11",
+      "published_at": "2026-12-11T01:16:29+05:30",
+      "collected_at": "2026-12-11T09:09:36+05:30",
+      "source_name": "BSE Corporate Announcements",
+      "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/d024b614-9087-4043-9211-bb0eb37e3528.pdf",
+      "alternate_sources": [
+        {
+          "exchange": "BSE",
+          "source_name": "BSE Corporate Announcements",
+          "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/d024b614-9087-4043-9211-bb0eb37e3528.pdf",
+          "published_at": "2026-12-11T01:16:29+05:30"
+        }
+      ],
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "DATA NOT VERIFIED",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "DATA NOT VERIFIED",
+        "promoter_holding_change": "DATA NOT VERIFIED",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "5 years",
+        "counterparty": "DATA NOT VERIFIED",
+        "extracted_points": [
+          "Source: BSE Corporate Announcements (BSE)",
+          "Original disclosure category: Company Update / Change in Directorate"
+        ]
+      },
+      "high_priority_rationale": [
+        "Board or leadership appointment / strengthening disclosed."
+      ],
+      "interpretation": {
+        "methodology": "Governance & Regulatory Analysis v1.0",
+        "rule_inputs": [
+          {
+            "label": "Financial Exposure",
+            "value": "DATA NOT VERIFIED",
+            "status": "UNVERIFIED"
+          },
+          {
+            "label": "Regulatory / Legal Signal",
+            "value": "INFORMATIONAL",
+            "status": "VERIFIED"
+          }
+        ],
+        "rule_notes": "Board or leadership appointment / strengthening disclosed.",
+        "what_to_monitor": [
+          "Full exchange PDF attachment, statutory annexures, and management response."
+        ]
+      },
+      "positive_factors": [
+        "Board/leadership addition disclosed under Reg 30."
+      ],
+      "risk_factors": [
+        "Full quantitative context should be verified directly in the attached source PDF."
+      ],
+      "unverified_fields": [
+        "Verified NSE trading symbol (BSE code or unmapped entity only)",
+        "Verified company-to-sector classification"
+      ],
+      "data_verification_status": "PARTIAL_DATA_NOT_VERIFIED",
+      "duplicate_group_id": "DUP-20261211-B0478212",
+      "last_updated": "2026-12-11T09:40:16+05:30"
+    },
+    {
+      "event_id": "MITS-EVT-20261211-TITAN-936DAC8B",
+      "is_demo": false,
+      "company_name": "Titan Company Limited",
+      "symbol": "TITAN",
+      "bse_code": null,
+      "isin": "INE280A01028",
+      "mapping_status": "VERIFIED_NSE_MASTER",
+      "exchange": "NSE",
+      "sector": "FMCG",
+      "company_profile": {
+        "industry": "NSE RSS Disclosure",
+        "market_cap_tier": "DATA NOT VERIFIED",
+        "listing_exchange": "NSE"
+      },
+      "headline": "About Redemption of Commercial Paper",
+      "original_announcement": "Titan Company Limited has informed the Exchange about Redemption of Commercial Paper |SUBJECT: General Updates",
+      "summary": "Titan Company Limited — Other Important Announcements disclosure collected from NSE RSS Feeds.",
+      "event_category": "Other Important Announcements",
+      "classification_confidence": "NEEDS_REVIEW",
+      "needs_review": true,
+      "priority": "LOW PRIORITY",
+      "priority_score": 28,
+      "impact_classification": "INFORMATIONAL",
+      "event_date": "2026-12-11",
+      "published_at": "2026-12-11T00:00:07+05:30",
+      "collected_at": "2026-12-11T09:09:39+05:30",
+      "source_name": "NSE RSS Feeds",
+      "source_url": "https://nsearchives.nseindia.in/corporate/TITAN_10122026235956_SECPRedemption10122026.pdf",
+      "alternate_sources": [
+        {
+          "exchange": "NSE",
+          "source_name": "NSE RSS Feeds",
+          "source_url": "https://nsearchives.nseindia.in/corporate/TITAN_10122026235956_SECPRedemption10122026.pdf",
+          "published_at": "2026-12-11T00:00:07+05:30"
+        }
+      ],
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "DATA NOT VERIFIED",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "DATA NOT VERIFIED",
+        "promoter_holding_change": "DATA NOT VERIFIED",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "DATA NOT VERIFIED",
+        "counterparty": "DATA NOT VERIFIED",
+        "extracted_points": [
+          "Source: NSE RSS Feeds (NSE)",
+          "Original disclosure category: NSE RSS Disclosure / Online Announcements"
+        ]
+      },
+      "high_priority_rationale": [
+        "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns."
+      ],
+      "interpretation": {
+        "methodology": "General Materiality Screen v1.0",
+        "rule_inputs": [
+          {
+            "label": "Classification Confidence",
+            "value": "NEEDS_REVIEW",
+            "status": "VERIFIED"
+          }
+        ],
+        "rule_notes": "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns.",
+        "what_to_monitor": [
+          "Verify attached filing PDF if further operational details are required."
+        ]
+      },
+      "positive_factors": [
+        "Formal exchange/regulator transparency preserved with direct source link."
+      ],
+      "risk_factors": [
+        "Full quantitative context should be verified directly in the attached source PDF."
+      ],
+      "unverified_fields": [],
+      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
+      "duplicate_group_id": "DUP-20261211-936DAC8B",
+      "last_updated": "2026-12-11T09:40:16+05:30"
+    }
+  ]
+}

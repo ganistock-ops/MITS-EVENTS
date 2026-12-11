@@ -1,0 +1,21 @@
+# Private raw & internal processing files (NEVER publish to public GitHub repo)
+data/raw/
+data/processed/
+data/published/
+
+# Python artifacts & environments
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+.pytest_cache/
+
+# Secrets, local env, logs, OS artifacts
+.env
+.env.*
+*.log
+*.tmp
+.*.tmp
+.DS_Store
+Thumbs.db

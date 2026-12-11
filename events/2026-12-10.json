@@ -1,0 +1,184 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_mode": "LIVE",
+  "notice": "LIVE PRODUCTION DATASET — Collected from verified official exchange/regulator feeds. Rule-based classifications are informational only and NOT investment advice.",
+  "generated_at": "2026-12-11T09:40:16+05:30",
+  "last_data_refresh_at": "2026-12-11T09:40:16+05:30",
+  "active_reference_date": "2026-12-10",
+  "events": [
+    {
+      "event_id": "MITS-EVT-20261210-ORIENTALTL-CDF3398D",
+      "is_demo": false,
+      "company_name": "Oriental Trimex Limited",
+      "symbol": "ORIENTALTL",
+      "bse_code": null,
+      "isin": "INE998H01012",
+      "mapping_status": "VERIFIED_NSE_MASTER",
+      "exchange": "SEBI",
+      "sector": "Others",
+      "company_profile": {
+        "industry": "SEBI RSS",
+        "market_cap_tier": "DATA NOT VERIFIED",
+        "listing_exchange": "SEBI"
+      },
+      "headline": "Completion of Recovery Certificate No. 9219 of 2026 issued against Jitendra Surendra Gupta (PAN – AEJPG1171R) in the matter of Oriental Trimex Limited",
+      "original_announcement": "Completion of Recovery Certificate No. 9219 of 2026 issued against Jitendra Surendra Gupta (PAN – AEJPG1171R) in the matter of Oriental Trimex Limited",
+      "summary": "Oriental Trimex Limited — Regulatory Developments disclosure collected from SEBI Corporate Filings.",
+      "event_category": "Regulatory Developments",
+      "classification_confidence": "HIGH",
+      "needs_review": false,
+      "priority": "IMPORTANT",
+      "priority_score": 68,
+      "impact_classification": "NEGATIVE RISK",
+      "event_date": "2026-12-10",
+      "published_at": "2026-12-10T00:00:00+05:30",
+      "collected_at": "2026-12-11T09:09:40+05:30",
+      "source_name": "SEBI Corporate Filings",
+      "source_url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/completion-of-recovery-certificate-no-9219-of-2026-issued-against-jitendra-surendra-gupta-pan-aejpg1171r-in-the-matter-of-oriental-trimex-limited_106185.html",
+      "alternate_sources": [
+        {
+          "exchange": "SEBI",
+          "source_name": "SEBI Corporate Filings",
+          "source_url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/completion-of-recovery-certificate-no-9219-of-2026-issued-against-jitendra-surendra-gupta-pan-aejpg1171r-in-the-matter-of-oriental-trimex-limited_106185.html",
+          "published_at": "2026-12-10T00:00:00+05:30"
+        }
+      ],
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "DATA NOT VERIFIED",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "DATA NOT VERIFIED",
+        "promoter_holding_change": "DATA NOT VERIFIED",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "DATA NOT VERIFIED",
+        "counterparty": "DATA NOT VERIFIED",
+        "extracted_points": [
+          "Source: SEBI Corporate Filings (SEBI)",
+          "Original disclosure category: SEBI RSS / Regulatory / Enforcement"
+        ]
+      },
+      "high_priority_rationale": [
+        "Adverse regulatory/enforcement or legal action disclosed."
+      ],
+      "interpretation": {
+        "methodology": "Governance & Regulatory Analysis v1.0",
+        "rule_inputs": [
+          {
+            "label": "Financial Exposure",
+            "value": "DATA NOT VERIFIED",
+            "status": "UNVERIFIED"
+          },
+          {
+            "label": "Regulatory / Legal Signal",
+            "value": "NEGATIVE RISK",
+            "status": "VERIFIED"
+          }
+        ],
+        "rule_notes": "Adverse regulatory/enforcement or legal action disclosed.",
+        "what_to_monitor": [
+          "Full exchange PDF attachment, statutory annexures, and management response."
+        ]
+      },
+      "positive_factors": [
+        "Formal exchange/regulator transparency preserved with direct source link."
+      ],
+      "risk_factors": [
+        "Potential monetary liability, compliance overhang, or legal uncertainty."
+      ],
+      "unverified_fields": [
+        "Exact intraday exchange publication timestamp (date-level feed)",
+        "Verified company-to-sector classification"
+      ],
+      "data_verification_status": "PARTIAL_DATA_NOT_VERIFIED",
+      "duplicate_group_id": "DUP-20261210-CDF3398D",
+      "last_updated": "2026-12-11T09:40:16+05:30"
+    },
+    {
+      "event_id": "MITS-EVT-20261210-ORIENTALTL-2FA7E918",
+      "is_demo": false,
+      "company_name": "Oriental Trimex Limited",
+      "symbol": "ORIENTALTL",
+      "bse_code": null,
+      "isin": "INE998H01012",
+      "mapping_status": "VERIFIED_NSE_MASTER",
+      "exchange": "SEBI",
+      "sector": "Others",
+      "company_profile": {
+        "industry": "SEBI RSS",
+        "market_cap_tier": "DATA NOT VERIFIED",
+        "listing_exchange": "SEBI"
+      },
+      "headline": "Release Order dated December 10, 2026 issued under RC No. 9219 of 2026 drawn against Jitendra Surendra Gupta (PAN: AEJPG1171R) in the matter of Oriental Trimex Limited",
+      "original_announcement": "Release Order dated December 10, 2026 issued under RC No. 9219 of 2026 drawn against Jitendra Surendra Gupta (PAN: AEJPG1171R) in the matter of Oriental Trimex Limited",
+      "summary": "Oriental Trimex Limited — Regulatory Developments disclosure collected from SEBI Corporate Filings.",
+      "event_category": "Regulatory Developments",
+      "classification_confidence": "HIGH",
+      "needs_review": false,
+      "priority": "MODERATE",
+      "priority_score": 42,
+      "impact_classification": "INFORMATIONAL",
+      "event_date": "2026-12-10",
+      "published_at": "2026-12-10T00:00:00+05:30",
+      "collected_at": "2026-12-11T09:09:40+05:30",
+      "source_name": "SEBI Corporate Filings",
+      "source_url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/release-order-dated-december-10-2026-issued-under-rc-no-9219-of-2026-drawn-against-jitendra-surendra-gupta-pan-aejpg1171r-in-the-matter-of-oriental-trimex-limited_106187.html",
+      "alternate_sources": [
+        {
+          "exchange": "SEBI",
+          "source_name": "SEBI Corporate Filings",
+          "source_url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/release-order-dated-december-10-2026-issued-under-rc-no-9219-of-2026-drawn-against-jitendra-surendra-gupta-pan-aejpg1171r-in-the-matter-of-oriental-trimex-limited_106187.html",
+          "published_at": "2026-12-10T00:00:00+05:30"
+        }
+      ],
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "DATA NOT VERIFIED",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "DATA NOT VERIFIED",
+        "promoter_holding_change": "DATA NOT VERIFIED",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "DATA NOT VERIFIED",
+        "counterparty": "DATA NOT VERIFIED",
+        "extracted_points": [
+          "Source: SEBI Corporate Filings (SEBI)",
+          "Original disclosure category: SEBI RSS / Regulatory / Enforcement"
+        ]
+      },
+      "high_priority_rationale": [
+        "Governance/regulatory disclosure logged under Regulatory Developments."
+      ],
+      "interpretation": {
+        "methodology": "Governance & Regulatory Analysis v1.0",
+        "rule_inputs": [
+          {
+            "label": "Financial Exposure",
+            "value": "DATA NOT VERIFIED",
+            "status": "UNVERIFIED"
+          },
+          {
+            "label": "Regulatory / Legal Signal",
+            "value": "INFORMATIONAL",
+            "status": "VERIFIED"
+          }
+        ],
+        "rule_notes": "Governance/regulatory disclosure logged under Regulatory Developments.",
+        "what_to_monitor": [
+          "Full exchange PDF attachment, statutory annexures, and management response."
+        ]
+      },
+      "positive_factors": [
+        "Formal exchange/regulator transparency preserved with direct source link."
+      ],
+      "risk_factors": [
+        "Full quantitative context should be verified directly in the attached source PDF."
+      ],
+      "unverified_fields": [
+        "Exact intraday exchange publication timestamp (date-level feed)",
+        "Verified company-to-sector classification"
+      ],
+      "data_verification_status": "PARTIAL_DATA_NOT_VERIFIED",
+      "duplicate_group_id": "DUP-20261210-2FA7E918",
+      "last_updated": "2026-12-11T09:40:16+05:30"
+    }
+  ]
+}

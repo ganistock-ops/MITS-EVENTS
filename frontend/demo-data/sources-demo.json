@@ -1,0 +1,86 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_mode": "DEMO",
+  "last_updated": "2026-12-11T18:30:00+05:30",
+  "note": "Phase 1 Source Monitoring view. No live scraping or automated polling has been executed; all sources intentionally remain NOT CHECKED.",
+  "sources": [
+    {
+      "source_id": "nse-announcements",
+      "source_name": "NSE Corporate Announcements",
+      "source_type": "Official Exchange Filing Portal",
+      "official_url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
+      "accessibility_status": "NOT CHECKED",
+      "last_successful_fetch": null,
+      "latest_publication_detected": null,
+      "records_collected": 0,
+      "error_status": "NONE",
+      "last_error_message": null,
+      "phase2_verification_notes": "Verify public endpoint access, session headers, rate limits, and automated compliance without bypassing anti-bot protections."
+    },
+    {
+      "source_id": "nse-rss",
+      "source_name": "NSE RSS Feeds",
+      "source_type": "Official Exchange RSS Feed",
+      "official_url": "https://www.nseindia.com/rss-feed",
+      "accessibility_status": "NOT CHECKED",
+      "last_successful_fetch": null,
+      "latest_publication_detected": null,
+      "records_collected": 0,
+      "error_status": "NONE",
+      "last_error_message": null,
+      "phase2_verification_notes": "Confirm active RSS feed availability for corporate announcements, XML schema consistency, and polling cadence."
+    },
+    {
+      "source_id": "bse-announcements",
+      "source_name": "BSE Corporate Announcements",
+      "source_type": "Official Exchange Filing Portal",
+      "official_url": "https://www.bseindia.com/corporates/ann.html",
+      "accessibility_status": "NOT CHECKED",
+      "last_successful_fetch": null,
+      "latest_publication_detected": null,
+      "records_collected": 0,
+      "error_status": "NONE",
+      "last_error_message": null,
+      "phase2_verification_notes": "Verify public XBRL/announcement API or HTML listing stability, scrip-code mapping, and polite throttling."
+    },
+    {
+      "source_id": "sebi-filings",
+      "source_name": "SEBI Corporate Filings",
+      "source_type": "Regulator Disclosure Portal",
+      "official_url": "https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=1&ssid=7&smid=0",
+      "accessibility_status": "NOT CHECKED",
+      "last_successful_fetch": null,
+      "latest_publication_detected": null,
+      "records_collected": 0,
+      "error_status": "NONE",
+      "last_error_message": null,
+      "phase2_verification_notes": "Verify SAST/PIT/LODR regulatory orders and public listing accessibility under SEBI access policy."
+    },
+    {
+      "source_id": "mca-public",
+      "source_name": "MCA Public Information",
+      "source_type": "Ministry Registry (Public Info)",
+      "official_url": "https://www.mca.gov.in/content/mca/global/en/home.html",
+      "accessibility_status": "NOT CHECKED",
+      "last_successful_fetch": null,
+      "latest_publication_detected": null,
+      "records_collected": 0,
+      "error_status": "NONE",
+      "last_error_message": null,
+      "phase2_verification_notes": "Check if non-CAPTCHA public company metadata is accessible reliably; mark ACCESS RESTRICTED if gated by CAPTCHA."
+    },
+    {
+      "source_id": "company-disclosures",
+      "source_name": "Other Verified Public Company Disclosures",
+      "source_type": "Issuer Investor-Relations Filings",
+      "official_url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
+      "accessibility_status": "NOT CHECKED",
+      "last_successful_fetch": null,
+      "latest_publication_detected": null,
+      "records_collected": 0,
+      "error_status": "NONE",
+      "last_error_message": null,
+      "phase2_verification_notes": "Used only as cross-verification when directly referenced by an official NSE/BSE Reg 30 filing."
+    }
+  ]
+}

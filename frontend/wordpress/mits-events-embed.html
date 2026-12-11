@@ -1,0 +1,3191 @@
+<!-- =========================================================================
+     MITS CORPORATE INTELLIGENCE (MITS 360°) — WordPress Standalone Embed
+     Paste into a WordPress Custom HTML block (Full-Width page template).
+     Generated from frontend/ modular sources via tests/build_wp_embed.py.
+     ========================================================================= -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+
+<style>
+/* ==========================================================================
+   MITS CORPORATE INTELLIGENCE — Institutional Dark Fintech Terminal
+   Scoped under #mits-events-app for safe standalone & WordPress embedding.
+   ========================================================================== */
+
+#mits-events-app {
+  --bg-canvas: #06090f;
+  --bg-surface: #0b111c;
+  --bg-elevated: #101827;
+  --bg-hover: #162235;
+  --bg-input: #080d16;
+  --border-subtle: #1e293b;
+  --border-strong: #2d3e57;
+  --text-primary: #f1f5f9;
+  --text-secondary: #94a3b8;
+  --text-muted: #64748b;
+
+  --accent-cyan: #38bdf8;
+  --accent-emerald: #10b981;
+  --accent-amber: #f59e0b;
+  --accent-rose: #f43f5e;
+  --accent-red: #ef4444;
+  --accent-orange: #f97316;
+  --accent-violet: #a855f7;
+  --accent-teal: #06b6d4;
+  --accent-gold: #eab308;
+
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 12px;
+
+  font-family: var(--font-sans);
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  line-height: 1.5;
+  font-size: 14px;
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+  box-sizing: border-box;
+  overflow-x: hidden;
+}
+
+#mits-events-app *,
+#mits-events-app *::before,
+#mits-events-app *::after {
+  box-sizing: border-box;
+}
+
+#mits-events-app .mits-mono {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+#mits-events-app .mits-sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+#mits-events-app .mits-container {
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+/* Banner */
+#mits-events-app .mits-banner {
+  background: rgba(245, 158, 11, 0.1);
+  border-bottom: 1px solid rgba(245, 158, 11, 0.35);
+  padding: 8px 0;
+  font-size: 12px;
+}
+
+#mits-events-app .mits-banner--live {
+  background: rgba(16, 185, 129, 0.08);
+  border-bottom-color: rgba(16, 185, 129, 0.3);
+}
+
+#mits-events-app .mits-banner__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+#mits-events-app .mits-banner__left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  min-width: 0;
+}
+
+#mits-events-app .mits-banner__text {
+  color: #fde68a;
+}
+
+#mits-events-app .mits-banner--live .mits-banner__text {
+  color: #a7f3d0;
+}
+
+#mits-events-app .mits-banner__tag {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--text-secondary);
+  white-space: nowrap;
+}
+
+/* Header */
+#mits-events-app .mits-header {
+  background: var(--bg-surface);
+  border-bottom: 1px solid var(--border-subtle);
+  padding: 16px 0 0 0;
+}
+
+#mits-events-app .mits-header__top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+#mits-events-app .mits-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+
+#mits-events-app .mits-brand__logo {
+  flex-shrink: 0;
+  border-radius: 8px;
+}
+
+#mits-events-app .mits-brand__eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent-cyan);
+  font-weight: 600;
+}
+
+#mits-events-app .mits-brand__tagline {
+  color: var(--text-secondary);
+  font-weight: 500;
+}
+
+#mits-events-app .mits-brand__title {
+  margin: 2px 0 0 0;
+  font-size: 19px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  color: var(--text-primary);
+  line-height: 1.25;
+}
+
+#mits-events-app .mits-header__telemetry {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+#mits-events-app .mits-telemetry-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  padding: 6px 10px;
+  font-size: 12px;
+}
+
+#mits-events-app .mits-telemetry-chip__label {
+  color: var(--text-secondary);
+}
+
+#mits-events-app .mits-status-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--accent-amber);
+  box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.2);
+}
+
+#mits-events-app .mits-status-dot--live {
+  background: var(--accent-emerald);
+  box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.2);
+}
+
+#mits-events-app .mits-status-dot--error {
+  background: var(--accent-red);
+  box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.2);
+}
+
+/* IST Timestamp Bar */
+#mits-events-app .mits-timestamps {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 8px;
+  margin-top: 14px;
+  padding: 10px 12px;
+  background: var(--bg-input);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  font-size: 12px;
+}
+
+#mits-events-app .mits-ts-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+#mits-events-app .mits-ts-item__label {
+  color: var(--text-muted);
+}
+
+#mits-events-app .mits-ts-item strong {
+  color: var(--text-primary);
+  font-weight: 500;
+}
+
+/* Nav & Quick Filters */
+#mits-events-app .mits-header__controls {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 14px;
+}
+
+#mits-events-app .mits-nav {
+  display: flex;
+  gap: 4px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  border-bottom: 1px solid transparent;
+}
+
+#mits-events-app .mits-nav::-webkit-scrollbar {
+  display: none;
+}
+
+#mits-events-app .mits-nav__tab {
+  appearance: none;
+  background: transparent;
+  border: none;
+  border-bottom: 2px solid transparent;
+  color: var(--text-secondary);
+  font-family: var(--font-sans);
+  font-size: 13px;
+  font-weight: 600;
+  padding: 10px 14px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: color 0.15s ease, border-color 0.15s ease, background-color 0.15s ease;
+}
+
+#mits-events-app .mits-nav__tab:hover {
+  color: var(--text-primary);
+  background: rgba(255, 255, 255, 0.02);
+}
+
+#mits-events-app .mits-nav__tab.is-active {
+  color: var(--accent-cyan);
+  border-bottom-color: var(--accent-cyan);
+}
+
+#mits-events-app .mits-quick-filters {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 8px;
+  padding-bottom: 14px;
+}
+
+/* Inputs & Buttons */
+#mits-events-app .mits-input,
+#mits-events-app .mits-select {
+  width: 100%;
+  background: var(--bg-input);
+  color: var(--text-primary);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  padding: 8px 11px;
+  font-family: var(--font-sans);
+  font-size: 13px;
+  outline: none;
+  transition: border-color 0.15s ease;
+}
+
+#mits-events-app .mits-input:focus,
+#mits-events-app .mits-select:focus {
+  border-color: var(--accent-cyan);
+}
+
+#mits-events-app .mits-btn {
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 7px 12px;
+  border-radius: var(--radius-sm);
+  font-family: var(--font-sans);
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-elevated);
+  color: var(--text-primary);
+  text-decoration: none;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+  white-space: nowrap;
+}
+
+#mits-events-app .mits-btn:hover {
+  background: var(--bg-hover);
+  border-color: var(--border-strong);
+}
+
+#mits-events-app .mits-btn--primary {
+  background: rgba(56, 189, 248, 0.14);
+  border-color: rgba(56, 189, 248, 0.45);
+  color: var(--accent-cyan);
+}
+
+#mits-events-app .mits-btn--primary:hover {
+  background: rgba(56, 189, 248, 0.22);
+}
+
+#mits-events-app .mits-btn--ghost {
+  background: transparent;
+}
+
+#mits-events-app .mits-refresh-icon.is-spinning {
+  display: inline-block;
+  animation: mits-spin 0.8s linear infinite;
+}
+
+@keyframes mits-spin {
+  to { transform: rotate(360deg); }
+}
+
+/* Main Layout */
+#mits-events-app .mits-main {
+  padding: 20px 0 40px 0;
+}
+
+#mits-events-app .mits-section {
+  margin-bottom: 28px;
+}
+
+#mits-events-app .mits-section-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 14px;
+}
+
+#mits-events-app .mits-section-title {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  color: var(--text-primary);
+}
+
+#mits-events-app .mits-section-subtitle {
+  margin: 3px 0 0 0;
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+
+/* Summary KPI Grid */
+#mits-events-app .mits-kpi-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
+
+#mits-events-app .mits-kpi-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+#mits-events-app .mits-kpi-card__label {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-secondary);
+  font-weight: 600;
+}
+
+#mits-events-app .mits-kpi-card__value {
+  font-family: var(--font-mono);
+  font-size: 26px;
+  font-weight: 700;
+  color: var(--text-primary);
+  line-height: 1.1;
+}
+
+#mits-events-app .mits-kpi-card__meta {
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+#mits-events-app .mits-kpi-card--danger { border-top: 2px solid var(--accent-rose); }
+#mits-events-app .mits-kpi-card--positive { border-top: 2px solid var(--accent-emerald); }
+#mits-events-app .mits-kpi-card--warning { border-top: 2px solid var(--accent-amber); }
+#mits-events-app .mits-kpi-card--cyan { border-top: 2px solid var(--accent-cyan); }
+#mits-events-app .mits-kpi-card--teal { border-top: 2px solid var(--accent-teal); }
+#mits-events-app .mits-kpi-card--slate { border-top: 2px solid var(--border-strong); }
+
+/* Pills & Badges */
+#mits-events-app .mits-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  border: 1px solid transparent;
+}
+
+#mits-events-app .mits-pill--demo {
+  background: rgba(245, 158, 11, 0.16);
+  border-color: rgba(245, 158, 11, 0.45);
+  color: #fbbf24;
+}
+
+#mits-events-app .mits-pill--high-attention {
+  background: rgba(244, 63, 94, 0.14);
+  border-color: rgba(244, 63, 94, 0.4);
+  color: #fb7185;
+}
+
+#mits-events-app .mits-pill--important {
+  background: rgba(245, 158, 11, 0.14);
+  border-color: rgba(245, 158, 11, 0.4);
+  color: #fbbf24;
+}
+
+#mits-events-app .mits-pill--moderate {
+  background: rgba(56, 189, 248, 0.12);
+  border-color: rgba(56, 189, 248, 0.35);
+  color: #7dd3fc;
+}
+
+#mits-events-app .mits-pill--low-priority {
+  background: rgba(100, 116, 139, 0.16);
+  border-color: rgba(100, 116, 139, 0.35);
+  color: #94a3b8;
+}
+
+#mits-events-app .mits-pill--positive {
+  background: rgba(16, 185, 129, 0.14);
+  border-color: rgba(16, 185, 129, 0.4);
+  color: #34d399;
+}
+
+#mits-events-app .mits-pill--negative {
+  background: rgba(239, 68, 68, 0.14);
+  border-color: rgba(239, 68, 68, 0.4);
+  color: #f87171;
+}
+
+#mits-events-app .mits-pill--governance {
+  background: rgba(249, 115, 22, 0.14);
+  border-color: rgba(249, 115, 22, 0.4);
+  color: #fb923c;
+}
+
+#mits-events-app .mits-pill--dilution {
+  background: rgba(234, 179, 8, 0.14);
+  border-color: rgba(234, 179, 8, 0.4);
+  color: #facc15;
+}
+
+#mits-events-app .mits-pill--mixed {
+  background: rgba(168, 85, 247, 0.14);
+  border-color: rgba(168, 85, 247, 0.4);
+  color: #c084fc;
+}
+
+#mits-events-app .mits-pill--shareholder {
+  background: rgba(6, 182, 212, 0.14);
+  border-color: rgba(6, 182, 212, 0.4);
+  color: #22d3ee;
+}
+
+#mits-events-app .mits-pill--info {
+  background: rgba(148, 163, 184, 0.12);
+  border-color: rgba(148, 163, 184, 0.32);
+  color: #cbd5e1;
+}
+
+#mits-events-app .mits-pill--unverified {
+  background: rgba(245, 158, 11, 0.1);
+  border: 1px dashed rgba(245, 158, 11, 0.5);
+  color: #fcd34d;
+}
+
+#mits-events-app .mits-pill--symbol {
+  background: #17253a;
+  border-color: #283c5c;
+  color: #e2e8f0;
+  font-family: var(--font-mono);
+}
+
+#mits-events-app .mits-pill--not-checked {
+  background: rgba(148, 163, 184, 0.12);
+  border-color: rgba(148, 163, 184, 0.35);
+  color: #cbd5e1;
+}
+
+#mits-events-app .mits-pill--connected {
+  background: rgba(16, 185, 129, 0.15);
+  border-color: rgba(16, 185, 129, 0.4);
+  color: #34d399;
+}
+
+#mits-events-app .mits-pill--unavailable {
+  background: rgba(245, 158, 11, 0.15);
+  border-color: rgba(245, 158, 11, 0.4);
+  color: #fbbf24;
+}
+
+#mits-events-app .mits-pill--error {
+  background: rgba(239, 68, 68, 0.15);
+  border-color: rgba(239, 68, 68, 0.4);
+  color: #f87171;
+}
+
+/* Event Cards Grid */
+#mits-events-app .mits-cards-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 14px;
+}
+
+#mits-events-app .mits-event-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+#mits-events-app .mits-event-card:hover {
+  border-color: var(--border-strong);
+  background: #0d1523;
+}
+
+#mits-events-app .mits-event-card__top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+#mits-events-app .mits-event-card__company-block {
+  min-width: 0;
+  flex: 1 1 200px;
+}
+
+#mits-events-app .mits-event-card__company-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+#mits-events-app .mits-event-card__company {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+#mits-events-app .mits-event-card__meta-line {
+  margin-top: 4px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+
+#mits-events-app .mits-score-box {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: var(--bg-input);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  padding: 4px 8px;
+  font-size: 11px;
+  color: var(--text-secondary);
+}
+
+#mits-events-app .mits-score-box strong {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  color: var(--text-primary);
+}
+
+#mits-events-app .mits-event-card__badges {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+#mits-events-app .mits-event-card__headline {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 600;
+  color: #f8fafc;
+  line-height: 1.4;
+}
+
+#mits-events-app .mits-event-card__summary {
+  margin: 0;
+  font-size: 13px;
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+
+#mits-events-app .mits-evidence-list {
+  margin: 0;
+  padding: 10px 12px 10px 26px;
+  background: var(--bg-input);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+
+#mits-events-app .mits-evidence-list li + li {
+  margin-top: 4px;
+}
+
+#mits-events-app .mits-kv-strip {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 8px;
+  padding: 10px;
+  background: var(--bg-input);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+}
+
+#mits-events-app .mits-kv-item__k {
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-muted);
+}
+
+#mits-events-app .mits-kv-item__v {
+  font-size: 12px;
+  color: var(--text-primary);
+  margin-top: 2px;
+  word-break: break-word;
+}
+
+#mits-events-app .mits-event-card__footer {
+  margin-top: auto;
+  padding-top: 10px;
+  border-top: 1px solid var(--border-subtle);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+#mits-events-app .mits-event-card__time {
+  font-size: 11px;
+  color: var(--text-muted);
+}
+
+#mits-events-app .mits-event-card__actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+/* Legend Strip */
+#mits-events-app .mits-legend-box {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 14px 16px;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 14px;
+}
+
+#mits-events-app .mits-legend-group__title {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-muted);
+  margin: 0 0 8px 0;
+}
+
+#mits-events-app .mits-legend-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+#mits-events-app .mits-disclaimer-note {
+  margin: 10px 0 0 0;
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+/* Sector Intelligence */
+#mits-events-app .mits-sector-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
+
+#mits-events-app .mits-sector-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+#mits-events-app .mits-sector-card__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+#mits-events-app .mits-sector-card__name {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+#mits-events-app .mits-sector-card__counts {
+  display: flex;
+  gap: 8px;
+  font-size: 12px;
+  font-family: var(--font-mono);
+}
+
+#mits-events-app .mits-bar-track {
+  width: 100%;
+  height: 5px;
+  background: var(--bg-input);
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+#mits-events-app .mits-bar-fill {
+  height: 100%;
+  background: var(--accent-cyan);
+  border-radius: 3px;
+}
+
+#mits-events-app .mits-sector-card__body {
+  font-size: 12px;
+  color: var(--text-secondary);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+/* Filter Panel (All Events) */
+#mits-events-app .mits-filter-panel {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 14px;
+  margin-bottom: 16px;
+}
+
+#mits-events-app .mits-filter-panel__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+#mits-events-app .mits-filter-toggle {
+  display: inline-flex;
+}
+
+#mits-events-app .mits-filter-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+#mits-events-app .mits-filter-grid.is-collapsed {
+  display: none;
+}
+
+#mits-events-app .mits-field label {
+  display: block;
+  font-size: 11px;
+  color: var(--text-muted);
+  margin-bottom: 4px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+/* Data Table (Desktop) + Card Fallback (Mobile) */
+#mits-events-app .mits-table-wrap {
+  display: none;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  overflow-x: auto;
+}
+
+#mits-events-app .mits-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+#mits-events-app .mits-table th {
+  text-align: left;
+  padding: 11px 12px;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-muted);
+  background: var(--bg-input);
+  border-bottom: 1px solid var(--border-subtle);
+  white-space: nowrap;
+}
+
+#mits-events-app .mits-table td {
+  padding: 12px;
+  border-bottom: 1px solid var(--border-subtle);
+  vertical-align: top;
+}
+
+#mits-events-app .mits-table tbody tr:hover {
+  background: var(--bg-hover);
+}
+
+#mits-events-app .mits-mobile-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
+
+/* Source Monitoring Table/Cards */
+#mits-events-app .mits-source-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
+
+#mits-events-app .mits-source-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+#mits-events-app .mits-source-card__head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+#mits-events-app .mits-source-card__title {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+#mits-events-app .mits-source-card__type {
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+#mits-events-app .mits-source-meta {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  padding: 10px;
+  background: var(--bg-input);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  font-size: 12px;
+}
+
+/* State Panels */
+#mits-events-app .mits-state-panel {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 36px 20px;
+  text-align: center;
+  margin: 20px 0;
+}
+
+#mits-events-app .mits-state-panel--error {
+  border-color: rgba(239, 68, 68, 0.45);
+}
+
+#mits-events-app .mits-spinner {
+  width: 28px;
+  height: 28px;
+  border: 3px solid var(--border-subtle);
+  border-top-color: var(--accent-cyan);
+  border-radius: 50%;
+  margin: 0 auto 12px auto;
+  animation: mits-spin 0.8s linear infinite;
+}
+
+/* Modal / Event Detail Drawer */
+#mits-events-app .mits-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 99999;
+  background: rgba(2, 6, 13, 0.82);
+  backdrop-filter: blur(4px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px;
+}
+
+#mits-events-app .mits-modal-backdrop[hidden] {
+  display: none;
+}
+
+#mits-events-app .mits-modal {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-lg);
+  width: 100%;
+  max-width: 920px;
+  max-height: 92vh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.65);
+}
+
+#mits-events-app .mits-modal__header {
+  padding: 16px 18px;
+  border-bottom: 1px solid var(--border-subtle);
+  background: var(--bg-elevated);
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+#mits-events-app .mits-modal__badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 8px;
+}
+
+#mits-events-app .mits-modal__title {
+  margin: 0;
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--text-primary);
+  line-height: 1.35;
+}
+
+#mits-events-app .mits-modal__subtitle {
+  margin: 4px 0 0 0;
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+
+#mits-events-app .mits-modal__close {
+  appearance: none;
+  background: var(--bg-input);
+  border: 1px solid var(--border-subtle);
+  color: var(--text-primary);
+  width: 32px;
+  height: 32px;
+  border-radius: var(--radius-sm);
+  font-size: 15px;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+#mits-events-app .mits-modal__close:hover {
+  border-color: var(--accent-cyan);
+  color: var(--accent-cyan);
+}
+
+#mits-events-app .mits-modal__body {
+  padding: 18px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+#mits-events-app .mits-detail-block {
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 14px 16px;
+  background: var(--bg-input);
+}
+
+#mits-events-app .mits-detail-block--facts {
+  border-left: 3px solid var(--accent-cyan);
+}
+
+#mits-events-app .mits-detail-block--interpretation {
+  border-left: 3px solid var(--accent-violet);
+}
+
+#mits-events-app .mits-detail-block--unverified {
+  border-left: 3px solid var(--accent-amber);
+}
+
+#mits-events-app .mits-detail-block__title {
+  margin: 0 0 12px 0;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-primary);
+}
+
+#mits-events-app .mits-detail-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+}
+
+#mits-events-app .mits-detail-pair {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  padding: 9px 11px;
+}
+
+#mits-events-app .mits-detail-pair__k {
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-muted);
+}
+
+#mits-events-app .mits-detail-pair__v {
+  margin-top: 3px;
+  font-size: 13px;
+  color: var(--text-primary);
+  word-break: break-word;
+}
+
+#mits-events-app .mits-verbatim-box {
+  margin-top: 10px;
+  padding: 10px 12px;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+#mits-events-app .mits-list-clean {
+  margin: 6px 0 0 0;
+  padding-left: 18px;
+  color: var(--text-secondary);
+  font-size: 13px;
+}
+
+#mits-events-app .mits-list-clean li + li {
+  margin-top: 4px;
+}
+
+/* Footer */
+#mits-events-app .mits-footer {
+  border-top: 1px solid var(--border-subtle);
+  background: var(--bg-surface);
+  padding: 16px 0;
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+#mits-events-app .mits-footer__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+#mits-events-app .mits-footer p {
+  margin: 0;
+}
+
+/* ==========================================================================
+   Responsive Breakpoints (Mobile 360/390 -> Tablet 768 -> Desktop 1366/1920)
+   ========================================================================== */
+
+@media (min-width: 640px) {
+  #mits-events-app .mits-kpi-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  #mits-events-app .mits-quick-filters {
+    grid-template-columns: 2fr 1fr 1fr;
+  }
+
+  #mits-events-app .mits-kv-strip {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  #mits-events-app .mits-detail-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 768px) {
+  #mits-events-app .mits-container {
+    padding: 0 24px;
+  }
+
+  #mits-events-app .mits-brand__title {
+    font-size: 22px;
+  }
+
+  #mits-events-app .mits-timestamps {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  #mits-events-app .mits-ts-item {
+    justify-content: flex-start;
+  }
+
+  #mits-events-app .mits-cards-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  #mits-events-app .mits-sector-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  #mits-events-app .mits-source-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  #mits-events-app .mits-legend-box {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  #mits-events-app .mits-filter-toggle {
+    display: none;
+  }
+
+  #mits-events-app .mits-filter-grid,
+  #mits-events-app .mits-filter-grid.is-collapsed {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1024px) {
+  #mits-events-app .mits-kpi-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  #mits-events-app .mits-table-wrap {
+    display: block;
+  }
+
+  #mits-events-app .mits-mobile-list {
+    display: none;
+  }
+
+  #mits-events-app .mits-sector-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  #mits-events-app .mits-source-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1280px) {
+  #mits-events-app .mits-kpi-grid {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+  }
+
+  #mits-events-app .mits-header__controls {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  #mits-events-app .mits-quick-filters {
+    padding-bottom: 0;
+    min-width: 480px;
+  }
+
+  #mits-events-app .mits-cards-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  #mits-events-app .mits-sector-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+</style>
+
+<div id="mits-events-app" class="mits-terminal">
+    <!-- Demo / Data Mode Notice Banner -->
+    <div id="mits-mode-banner" class="mits-banner mits-banner--demo" role="status" aria-live="polite">
+      <div class="mits-container mits-banner__inner">
+        <div class="mits-banner__left">
+          <span class="mits-pill mits-pill--demo" id="mits-mode-pill">DEMO DATA</span>
+          <span class="mits-banner__text" id="mits-mode-text">
+            Phase 1 Schema &amp; UI Preview — Illustrative sample records only. Not real-time exchange filings or investment advice.
+          </span>
+        </div>
+        <span class="mits-banner__tag">IST (+05:30)</span>
+      </div>
+    </div>
+
+    <!-- Institutional Header -->
+    <header class="mits-header">
+      <div class="mits-container">
+        <div class="mits-header__top">
+          <div class="mits-brand">
+            <svg class="mits-brand__logo" width="40" height="40" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" fill="none" role="img" aria-label="MITS 360 Logo">
+  <rect x="1.5" y="1.5" width="37" height="37" rx="8" fill="#0B111C" stroke="#1E293B" stroke-width="1.5"/>
+  <path d="M9 27V13L15.5 21L22 13V27" stroke="#38BDF8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M26 14H31M28.5 14V27" stroke="#E2E8F0" stroke-width="2.2" stroke-linecap="round"/>
+  <circle cx="30.5" cy="10.5" r="2" fill="#10B981"/>
+</svg>
+            <div class="mits-brand__titles">
+              <div class="mits-brand__eyebrow">
+                <span class="mits-brand__org">MITS 360°</span>
+                <span class="mits-brand__sep">•</span>
+                <span class="mits-brand__tagline">Decode. Decide. Dominate.</span>
+              </div>
+              <h1 class="mits-brand__title">MITS CORPORATE INTELLIGENCE</h1>
+            </div>
+          </div>
+
+          <div class="mits-header__telemetry">
+            <div class="mits-telemetry-chip">
+              <span class="mits-status-dot" id="mits-status-dot"></span>
+              <span class="mits-telemetry-chip__label">Feed Status:</span>
+              <strong id="mits-data-status-label">DEMO MODE</strong>
+            </div>
+            <button type="button" id="mits-refresh-btn" class="mits-btn mits-btn--ghost" aria-label="Refresh intelligence dataset">
+              <span class="mits-refresh-icon" id="mits-refresh-icon" aria-hidden="true">↻</span>
+              <span id="mits-refresh-text">Refresh</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Explicit IST Timestamp Separation Strip -->
+        <div class="mits-timestamps" aria-label="IST Timestamp Reference">
+          <div class="mits-ts-item">
+            <span class="mits-ts-item__label">Event Date (Filter):</span>
+            <strong class="mits-mono" id="mits-ts-event-date">—</strong>
+          </div>
+          <div class="mits-ts-item">
+            <span class="mits-ts-item__label">Latest Exchange Publication:</span>
+            <strong class="mits-mono" id="mits-ts-published">—</strong>
+          </div>
+          <div class="mits-ts-item">
+            <span class="mits-ts-item__label">Last Data Refresh:</span>
+            <strong class="mits-mono" id="mits-ts-refresh">—</strong>
+          </div>
+        </div>
+
+        <!-- Global Quick Controls + Navigation -->
+        <div class="mits-header__controls">
+          <nav class="mits-nav" aria-label="Primary Terminal Views">
+            <button type="button" class="mits-nav__tab is-active" data-view="dashboard">Dashboard</button>
+            <button type="button" class="mits-nav__tab" data-view="events">All Corporate Events</button>
+            <button type="button" class="mits-nav__tab" data-view="high-impact">High Impact Events</button>
+            <button type="button" class="mits-nav__tab" data-view="sectors">Sector Intelligence</button>
+            <button type="button" class="mits-nav__tab" data-view="sources">Source Monitoring</button>
+          </nav>
+
+          <div class="mits-quick-filters" aria-label="Global Search and Quick Filters">
+            <div class="mits-input-wrap mits-input-wrap--search">
+              <label for="mits-global-search" class="mits-sr-only">Search company, symbol, or headline</label>
+              <input type="search" id="mits-global-search" class="mits-input" placeholder="Search symbol, company, headline..." autocomplete="off" />
+            </div>
+            <div class="mits-input-wrap">
+              <label for="mits-global-date" class="mits-sr-only">Filter by event date</label>
+              <select id="mits-global-date" class="mits-select" aria-label="Event Date Filter">
+                <option value="ALL">All Dates</option>
+              </select>
+            </div>
+            <div class="mits-input-wrap">
+              <label for="mits-global-category" class="mits-sr-only">Filter by event category</label>
+              <select id="mits-global-category" class="mits-select" aria-label="Event Category Filter">
+                <option value="ALL">All Categories</option>
+              </select>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Dynamic Workspace -->
+    <main class="mits-main">
+      <div class="mits-container">
+        <!-- Loading State -->
+        <section id="mits-state-loading" class="mits-state-panel" hidden>
+          <div class="mits-spinner" aria-hidden="true"></div>
+          <h2>Loading Corporate Intelligence Feed…</h2>
+          <p>Validating schema, normalizing IST timestamps, and computing rule-based classifications.</p>
+        </section>
+
+        <!-- Error State -->
+        <section id="mits-state-error" class="mits-state-panel mits-state-panel--error" hidden>
+          <h2>Data Feed Unavailable</h2>
+          <p id="mits-error-message">Unable to load the configured JSON endpoint.</p>
+          <button type="button" id="mits-retry-btn" class="mits-btn mits-btn--primary">Retry Load</button>
+        </section>
+
+        <!-- Active View Container -->
+        <div id="mits-view-root"></div>
+      </div>
+    </main>
+
+    <!-- Institutional Footer -->
+    <footer class="mits-footer">
+      <div class="mits-container mits-footer__inner">
+        <p>
+          <strong>MITS Corporate Intelligence</strong> • MITS 360° • Zero-cost rule-based disclosure tracking.
+          Priority &amp; impact labels represent internal deterministic classification, <strong>not</strong> guaranteed stock-price direction or BUY/SELL advice.
+        </p>
+        <p class="mits-mono mits-footer__meta" id="mits-footer-meta">Schema v1.0.0 • Phase 1 Demo Mode</p>
+      </div>
+    </footer>
+
+    <!-- Event Detail Modal / Slide-over Drawer -->
+    <div id="mits-modal-backdrop" class="mits-modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="mits-modal-title">
+      <div class="mits-modal">
+        <div class="mits-modal__header">
+          <div>
+            <div class="mits-modal__badges" id="mits-modal-badges"></div>
+            <h2 id="mits-modal-title" class="mits-modal__title">Event Details</h2>
+            <p id="mits-modal-subtitle" class="mits-modal__subtitle"></p>
+          </div>
+          <button type="button" id="mits-modal-close" class="mits-modal__close" aria-label="Close event details">✕</button>
+        </div>
+        <div id="mits-modal-body" class="mits-modal__body"></div>
+      </div>
+    </div>
+  </div>
+
+<script>
+/* Production GitHub JSON Configuration (ganistock-ops/MITS-EVENTS)
+   FALLBACK_TO_DEMO_ON_ERROR is false so live outages display an explicit error
+   instead of silently rendering demo records. */
+window.MITS_EVENTS_CONFIG = Object.assign({}, window.MITS_EVENTS_CONFIG || {}, {
+  DATA_MODE: "GITHUB_JSON",
+  GITHUB_BASE_URL: "https://raw.githubusercontent.com/ganistock-ops/MITS-EVENTS/main",
+  FALLBACK_TO_DEMO_ON_ERROR: false
+});
+
+/* Embedded DEMO DATA (only used when DATA_MODE is explicitly set to "DEMO" or ?mode=demo) */
+window.MITS_EMBEDDED_DEMO_DATA = {"eventsPayload": {"schema_version": "1.0.0", "dataset_mode": "DEMO", "notice": "PHASE 1 DEMO DATASET ONLY — Illustrative schema sample records for UI demonstration. Not real-time or historical exchange filings. Do not use for trading or investment decisions.", "generated_at": "2026-12-11T18:30:00+05:30", "last_data_refresh_at": "2026-12-11T18:30:00+05:30", "active_reference_date": "2026-12-11", "events": [{"event_id": "DEMO-EVT-20261211-LT-001", "is_demo": true, "company_name": "Larsen & Toubro Limited", "symbol": "LT", "bse_code": "500510", "isin": "INE018A01030", "exchange": "NSE & BSE", "sector": "Capital Goods", "company_profile": {"industry": "Engineering, Procurement & Construction", "market_cap_tier": "Large Cap", "listing_exchange": "NSE / BSE"}, "headline": "[DEMO] EPC Power Transmission Order Intake Disclosed Under Reg 30", "original_announcement": "[DEMO SCHEMA SAMPLE — NOT A LIVE FILING] Illustrative Regulation 30 disclosure template: Company reports award of domestic & overseas grid transmission EPC packages aggregated within the 'Large' order classification band (illustrative sample value: ₹3,250 Cr) scheduled for execution over 30 months.", "summary": "Illustrative sample showing how a high-value EPC order win with verified order-to-revenue context is scored under the MITS Order Win Analysis rules.", "event_category": "Large Order Wins", "priority": "HIGH ATTENTION", "priority_score": 88, "impact_classification": "POSITIVE CANDIDATE", "event_date": "2026-12-11", "published_at": "2026-12-11T16:42:00+05:30", "collected_at": "2026-12-11T18:30:00+05:30", "source_name": "NSE Corporate Announcements", "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements", "facts": {"deal_value": "DATA NOT VERIFIED", "order_value": "₹3,250 Cr (Illustrative Demo Value)", "revenue_comparison": "1.47% of illustrative consolidated annual revenue baseline (₹2,21,113 Cr)", "equity_dilution_pct": "Not Applicable", "promoter_holding_change": "Not Applicable", "financial_exposure": "Working capital & performance guarantee terms as per EPC contract", "execution_timeline": "30 Months (Illustrative Demo)", "counterparty": "Domestic & Middle East Power Grid Utilities (Demo)", "extracted_points": ["Disclosed under SEBI LODR Regulation 30 material order framework.", "Order involves 765kV/400kV substation and transmission corridor packages.", "Execution timeline spans 30 months with milestone-linked billing."]}, "high_priority_rationale": ["Disclosed order value (₹3,250 Cr demo sample) crosses the ₹2,500 Cr absolute large-cap materiality band.", "Execution visibility extends across 10 quarters with cross-geography diversification.", "Cross-exchange disclosure consistency verified across NSE & BSE."], "interpretation": {"methodology": "Order Win Analysis Engine v1.0 — evaluates disclosed order value, revenue scale, geography, and execution window.", "rule_inputs": [{"label": "Order Value (Demo)", "value": "₹3,250 Cr", "status": "VERIFIED_DEMO"}, {"label": "Order-to-Revenue Ratio", "value": "1.47%", "status": "VERIFIED_DEMO"}, {"label": "Margin Profile", "value": "DATA NOT VERIFIED", "status": "UNVERIFIED"}, {"label": "Repeat vs New Client", "value": "Repeat Utility Client (Demo)", "status": "VERIFIED_DEMO"}], "rule_notes": "Large absolute ticket size strengthens order-book visibility; however, single-order revenue contribution remains under 2% for a large-cap EPC major, keeping margin impact dependent on commodity hedging.", "what_to_monitor": ["Quarterly segment margin trajectory in Power T&D disclosures.", "Working capital cycle and overseas receivable collection milestones.", "Confirmation of financial closure and notice-to-proceed."]}, "positive_factors": ["Adds multi-year revenue visibility across domestic and international grid capex.", "Zero equity dilution required for commercial contract execution."], "risk_factors": ["Fixed-price commodity exposure if copper/steel costs spike during 30-month execution.", "Segment EBITDA margin for the specific package is DATA NOT VERIFIED."], "unverified_fields": ["Contract-level EBITDA margin assumption", "Advance mobilization percentage"], "data_verification_status": "DEMO_SCHEMA_SAMPLE", "duplicate_group_id": "DUP-DEMO-20261211-001", "last_updated": "2026-12-11T18:30:00+05:30"}, {"event_id": "DEMO-EVT-20261211-DIXON-002", "is_demo": true, "company_name": "Dixon Technologies (India) Limited", "symbol": "DIXON", "bse_code": "540699", "isin": "INE935N01020", "exchange": "NSE", "sector": "Capital Goods", "company_profile": {"industry": "Electronics Manufacturing Services", "market_cap_tier": "Large Cap", "listing_exchange": "NSE / BSE"}, "headline": "[DEMO] Board Approval for Qualified Institutions Placement (QIP) Equity Issue", "original_announcement": "[DEMO SCHEMA SAMPLE — NOT A LIVE FILING] Illustrative filing template: Board approves raising funds up to ₹1,800 Cr via Qualified Institutions Placement (QIP) of equity shares to fund PCB/component capex and working capital.", "summary": "Illustrative sample demonstrating Fund Raising & Equity Dilution rule evaluation when exact floor price and final share count are not yet fixed.", "event_category": "QIP", "priority": "HIGH ATTENTION", "priority_score": 84, "impact_classification": "DILUTION CHECK", "event_date": "2026-12-11", "published_at": "2026-12-11T17:15:00+05:30", "collected_at": "2026-12-11T18:30:00+05:30", "source_name": "NSE Corporate Announcements", "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements", "facts": {"deal_value": "Up to ₹1,800 Cr (Illustrative Demo Value)", "order_value": "Not Applicable", "revenue_comparison": "DATA NOT VERIFIED", "equity_dilution_pct": "DATA NOT VERIFIED (Pending SEBI ICDR QIP floor price)", "promoter_holding_change": "Expected marginal dilution post-QIP; exact % DATA NOT VERIFIED", "financial_exposure": "₹1,800 Cr capital raise ceiling", "execution_timeline": "Subject to shareholder approval & QIP committee pricing", "counterparty": "Qualified Institutional Buyers (QIBs)", "extracted_points": ["Raising capital via QIP mode under SEBI ICDR Regulations.", "Stated proceeds: backward integration component capex & debt reduction.", "Issue price and exact dilution percentage pending placement opening."]}, "high_priority_rationale": ["Capital raise ceiling of ₹1,800 Cr (demo sample) represents a material equity capital event.", "Triggers mandatory Dilution Check until SEBI ICDR floor price and final allotment size are disclosed."], "interpretation": {"methodology": "Fund Raising Analysis Engine v1.0 — flags equity issuance method, stated use of proceeds, and dilution verifiability.", "rule_inputs": [{"label": "Proposed Issue Size (Demo)", "value": "₹1,800 Cr", "status": "VERIFIED_DEMO"}, {"label": "Instrument Type", "value": "Equity (QIP)", "status": "VERIFIED_DEMO"}, {"label": "Estimated Dilution %", "value": "DATA NOT VERIFIED", "status": "UNVERIFIED"}, {"label": "Proceeds Allocation Split", "value": "DATA NOT VERIFIED", "status": "UNVERIFIED"}], "rule_notes": "Classified under DILUTION CHECK rather than purely positive or negative: growth capex QIPs can be ROE-accretive over time if capital deployment matches PLI targets, but immediate EPS dilution depends on final issue pricing.", "what_to_monitor": ["QIP Committee announcement of SEBI ICDR floor price and discount.", "Final placement document detailing capex vs debt-repayment allocation.", "Post-issue promoter shareholding percentage."]}, "positive_factors": ["Growth equity strengthens balance sheet for electronics component backward integration."], "risk_factors": ["Immediate equity dilution cannot be calculated until floor price is disclosed.", "Near-term supply overhang during institutional book-building window."], "unverified_fields": ["QIP floor price and discount", "Exact post-issue share count & dilution %", "Capex vs working capital rupee split"], "data_verification_status": "PARTIAL_DATA_NOT_VERIFIED", "duplicate_group_id": "DUP-DEMO-20261211-002", "last_updated": "2026-12-11T18:30:00+05:30"}, {"event_id": "DEMO-EVT-20261211-SUNPHARMA-003", "is_demo": true, "company_name": "Sun Pharmaceutical Industries Limited", "symbol": "SUNPHARMA", "bse_code": "524715", "isin": "INE044A01036", "exchange": "BSE", "sector": "Pharmaceuticals", "company_profile": {"industry": "Pharmaceuticals & Specialty Formulations", "market_cap_tier": "Large Cap", "listing_exchange": "NSE / BSE"}, "headline": "[DEMO] USFDA Inspection Observation Classification Update on Manufacturing Facility", "original_announcement": "[DEMO SCHEMA SAMPLE — NOT A LIVE FILING] Illustrative regulatory disclosure template: Company informs exchanges that USFDA issued Form 483 observations following cGMP inspection at an export formulation plant; Company is preparing corrective CAPA response within stipulated timelines.", "summary": "Illustrative regulatory risk disclosure demonstrating how regulatory inspections without disclosed revenue-at-risk figures are handled.", "event_category": "Regulatory Developments", "priority": "HIGH ATTENTION", "priority_score": 82, "impact_classification": "NEGATIVE RISK", "event_date": "2026-12-11", "published_at": "2026-12-11T15:54:00+05:30", "collected_at": "2026-12-11T18:30:00+05:30", "source_name": "BSE Corporate Announcements", "source_url": "https://www.bseindia.com/corporates/ann.html", "facts": {"deal_value": "Not Applicable", "order_value": "Not Applicable", "revenue_comparison": "DATA NOT VERIFIED (Plant-specific US export revenue share not disclosed in filing)", "equity_dilution_pct": "Not Applicable", "promoter_holding_change": "Not Applicable", "financial_exposure": "DATA NOT VERIFIED", "execution_timeline": "15-business-day CAPA response window", "counterparty": "U.S. Food and Drug Administration (USFDA)", "extracted_points": ["Inspection concluded with procedural Form 483 observations (illustrative).", "Company intends to submit remediation response within statutory timeline.", "Filing does not quantify plant-level revenue contribution or pending ANDAs."]}, "high_priority_rationale": ["Regulatory observation from primary export regulator (USFDA) carries potential ANDA approval delay risk.", "Plant-level revenue exposure is currently DATA NOT VERIFIED, elevating monitoring priority."], "interpretation": {"methodology": "Governance & Regulatory Analysis Engine v1.0 — scores regulator authority, continuity risk, and pending financial exposure.", "rule_inputs": [{"label": "Regulator", "value": "USFDA", "status": "VERIFIED_DEMO"}, {"label": "Plant Revenue Exposure", "value": "DATA NOT VERIFIED", "status": "UNVERIFIED"}, {"label": "Pending ANDAs Linked", "value": "DATA NOT VERIFIED", "status": "UNVERIFIED"}], "rule_notes": "Form 483 observations are preliminary inspectional findings rather than an import alert, but escalation risk to OAI (Official Action Indicated) warrants high-attention tracking.", "what_to_monitor": ["Official USFDA classification status (VAI vs OAI) after CAPA review.", "Management commentary on affected facility's % share of US sales.", "Any impact on near-term specialty or generic product launch timelines."]}, "positive_factors": ["Company committed to timely remediation response within 15 business days."], "risk_factors": ["Potential escalation to Warning Letter / OAI if remediation is deemed insufficient.", "Facility-level export revenue and ANDA pipeline exposure are DATA NOT VERIFIED."], "unverified_fields": ["Number and severity of specific Form 483 observations", "Facility share of consolidated revenue", "Number of pending ANDA filings at the site"], "data_verification_status": "PARTIAL_DATA_NOT_VERIFIED", "duplicate_group_id": "DUP-DEMO-20261211-003", "last_updated": "2026-12-11T18:30:00+05:30"}, {"event_id": "DEMO-EVT-20261211-INDUSINDBK-004", "is_demo": true, "company_name": "IndusInd Bank Limited", "symbol": "INDUSINDBK", "bse_code": "532187", "isin": "INE095A01012", "exchange": "NSE & BSE", "sector": "Banking", "company_profile": {"industry": "Private Sector Banking", "market_cap_tier": "Large Cap", "listing_exchange": "NSE / BSE"}, "headline": "[DEMO] Statutory Joint Auditor Resignation Prior to Tenure Completion", "original_announcement": "[DEMO SCHEMA SAMPLE — NOT A LIVE FILING] Illustrative governance template: Statutory joint auditor tenders resignation citing audit scope disagreements / resource constraints prior to expiry of approved term; Audit Committee reviewing transition and replacement filing.", "summary": "Illustrative governance alert demonstrating how mid-term auditor resignation filings trigger immediate HIGH ATTENTION classification.", "event_category": "Auditor Resignation or Appointment", "priority": "HIGH ATTENTION", "priority_score": 91, "impact_classification": "GOVERNANCE ALERT", "event_date": "2026-12-11", "published_at": "2026-12-11T18:05:00+05:30", "collected_at": "2026-12-11T18:30:00+05:30", "source_name": "NSE Corporate Announcements", "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements", "facts": {"deal_value": "Not Applicable", "order_value": "Not Applicable", "revenue_comparison": "Not Applicable", "equity_dilution_pct": "Not Applicable", "promoter_holding_change": "Not Applicable", "financial_exposure": "DATA NOT VERIFIED", "execution_timeline": "SEBI Annexure-A disclosure & RBI replacement approval window", "counterparty": "Outgoing Statutory Auditor (Demo)", "extracted_points": ["Mid-tenure statutory auditor exit disclosed under SEBI LODR Reg 30.", "Audit Committee & RBI regulatory approval required for replacement appointment.", "Detailed Annexure-A resignation letter awaited / under review (Demo)."]}, "high_priority_rationale": ["Mid-term statutory auditor resignation in a regulated banking entity is a top-tier governance sensitivity event.", "Triggers mandatory SEBI CIR/CFD/CMD1/114/2019 disclosure scrutiny."], "interpretation": {"methodology": "Governance & Regulatory Analysis Engine v1.0 — flags mid-term auditor/KMP exits and regulator-dependent continuity.", "rule_inputs": [{"label": "Event Subtype", "value": "Mid-Term Auditor Resignation", "status": "VERIFIED_DEMO"}, {"label": "SEBI Annexure-A Attached", "value": "DATA NOT VERIFIED", "status": "UNVERIFIED"}, {"label": "Financial Restatement Flagged", "value": "None Disclosed", "status": "VERIFIED_DEMO"}], "rule_notes": "Classified as GOVERNANCE ALERT due to mid-term exit timing. Investors should verify whether the full SEBI-mandated Annexure-A statement contains any reservations on internal controls or accounting estimates.", "what_to_monitor": ["Verbatim contents of auditor resignation letter (Annexure-A).", "Audit Committee response and timeline for RBI-approved replacement.", "Any qualifications in upcoming quarterly limited review."]}, "positive_factors": ["Remaining joint statutory auditor continuity provides transitional audit oversight (if applicable)."], "risk_factors": ["Potential governance overhang until detailed reasons and replacement are confirmed.", "Financial impact or control observations, if any, are DATA NOT VERIFIED."], "unverified_fields": ["Full verbatim Annexure-A resignation statement", "Specific internal control or fee dispute details"], "data_verification_status": "DEMO_SCHEMA_SAMPLE", "duplicate_group_id": "DUP-DEMO-20261211-004", "last_updated": "2026-12-11T18:30:00+05:30"}, {"event_id": "DEMO-EVT-20261211-TATAMOTORS-005", "is_demo": true, "company_name": "Tata Motors Limited", "symbol": "TATAMOTORS", "bse_code": "500570", "isin": "INE155A01022", "exchange": "NSE & BSE", "sector": "Auto", "company_profile": {"industry": "Automobiles & Commercial Vehicles", "market_cap_tier": "Large Cap", "listing_exchange": "NSE / BSE"}, "headline": "[DEMO] NCLT Sanction Hearing Milestone for Commercial & Passenger Vehicle Demerger", "original_announcement": "[DEMO SCHEMA SAMPLE — NOT A LIVE FILING] Illustrative restructuring disclosure template: Company provides update on scheme of arrangement for vertical demerger into two separate listed entities, noting creditor/shareholder meeting milestone and pending final NCLT order.", "summary": "Illustrative demerger milestone update showing how structural corporate reorganizations are tracked without premature valuation claims.", "event_category": "Demerger", "priority": "HIGH ATTENTION", "priority_score": 79, "impact_classification": "MIXED IMPACT", "event_date": "2026-12-11", "published_at": "2026-12-11T14:20:00+05:30", "collected_at": "2026-12-11T18:30:00+05:30", "source_name": "NSE Corporate Announcements", "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements", "facts": {"deal_value": "Mirror-image vertical demerger (No cash consideration)", "order_value": "Not Applicable", "revenue_comparison": "DATA NOT VERIFIED", "equity_dilution_pct": "0% (Mirror shareholding entitlement)", "promoter_holding_change": "Unchanged across mirror entities", "financial_exposure": "Stamp duty & legal restructuring costs DATA NOT VERIFIED", "execution_timeline": "Subject to final NCLT sanction & RoC filing", "counterparty": "Resulting Listed Entities (CV & PV/JLR)", "extracted_points": ["Vertical demerger maintains mirror 1:1 shareholder ownership structure.", "Awaiting final NCLT bench order and appointed/effective date notification.", "Separate capital allocation profiles for CV and PV businesses."]}, "high_priority_rationale": ["Major structural reorganization affecting two core operating verticals and index constituents.", "Clear statutory milestone toward record date determination."], "interpretation": {"methodology": "M&A and Restructuring Analysis Engine v1.0 — evaluates ownership continuity, consideration, and statutory status.", "rule_inputs": [{"label": "Structure", "value": "Mirror Vertical Demerger", "status": "VERIFIED_DEMO"}, {"label": "Equity Dilution", "value": "0%", "status": "VERIFIED_DEMO"}, {"label": "Final Record Date", "value": "DATA NOT VERIFIED", "status": "UNVERIFIED"}], "rule_notes": "Classified as MIXED IMPACT because mirror demergers eliminate conglomerate overlap over time, while near-term transition involves tax/stamp costs and temporary index rebalancing adjustments.", "what_to_monitor": ["Final NCLT order copy and effective date.", "Record date announcement for share entitlement.", "Debt allocation schedule between resulting entities."]}, "positive_factors": ["Independent capital allocation and pure-play business visibility.", "Zero dilution to existing minority shareholders."], "risk_factors": ["Listing lag between record date and relisting of resulting entity.", "Exact debt/cost split not yet verified in this milestone update."], "unverified_fields": ["Final NCLT effective date & record date", "Final debt and shared-service cost allocation"], "data_verification_status": "DEMO_SCHEMA_SAMPLE", "duplicate_group_id": "DUP-DEMO-20261211-005", "last_updated": "2026-12-11T18:30:00+05:30"}, {"event_id": "DEMO-EVT-20261211-INFY-006", "is_demo": true, "company_name": "Infosys Limited", "symbol": "INFY", "bse_code": "500209", "isin": "INE009A01021", "exchange": "NSE & BSE", "sector": "IT", "company_profile": {"industry": "IT Consulting & Digital Services", "market_cap_tier": "Large Cap", "listing_exchange": "NSE / BSE"}, "headline": "[DEMO] Tender Offer Share Buyback Record Date & Tax-Adjusted Entitlement Update", "original_announcement": "[DEMO SCHEMA SAMPLE — NOT A LIVE FILING] Illustrative shareholder action template: Board/Buyback Committee notifies record date for ₹9,300 Cr equity buyback via tender offer route at ₹1,850 per share (illustrative demo figures).", "summary": "Illustrative shareholder capital return disclosure classified cleanly under SHAREHOLDER EVENT.", "event_category": "Buyback", "priority": "IMPORTANT", "priority_score": 71, "impact_classification": "SHAREHOLDER EVENT", "event_date": "2026-12-11", "published_at": "2026-12-11T13:10:00+05:30", "collected_at": "2026-12-11T18:30:00+05:30", "source_name": "NSE Corporate Announcements", "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements", "facts": {"deal_value": "₹9,300 Cr (Illustrative Demo Value)", "order_value": "Not Applicable", "revenue_comparison": "Not Applicable", "equity_dilution_pct": "Anti-dilutive (Share count reduction upon extinguishment)", "promoter_holding_change": "Depends on promoter participation; DATA NOT VERIFIED", "financial_exposure": "Cash outflow of ₹9,300 Cr from free reserves", "execution_timeline": "Record date & tender window per SEBI Buyback Regulations", "counterparty": "Eligible Public & Promoter Shareholders", "extracted_points": ["Tender offer buyback route with reserved 15% small shareholder quota.", "Buyback price and record date notified under SEBI Buyback norms.", "Note: post-Oct 2024 Indian tax rules treat buyback proceeds as deemed dividend in shareholder hands."]}, "high_priority_rationale": ["Major capital return action affecting share count and retail entitlement ratios."], "interpretation": {"methodology": "Shareholder Action Rule Set v1.0 — evaluates buyback route, capital reserve adequacy, and retail reservation.", "rule_inputs": [{"label": "Buyback Size (Demo)", "value": "₹9,300 Cr", "status": "VERIFIED_DEMO"}, {"label": "Route", "value": "Tender Offer", "status": "VERIFIED_DEMO"}, {"label": "Acceptance Ratio", "value": "DATA NOT VERIFIED", "status": "UNVERIFIED"}], "rule_notes": "Classified as SHAREHOLDER EVENT. Actual post-tax attractiveness depends on individual shareholder tax slabs and final tender acceptance ratio.", "what_to_monitor": ["Letter of Offer specifying exact entitlement ratio for small shareholders.", "Promoter group participation intention."]}, "positive_factors": ["Reduces outstanding equity base and returns surplus cash cleanly."], "risk_factors": ["Acceptance ratio remains uncertain until tendering window closes.", "Shareholder-level tax treatment affects net realization."], "unverified_fields": ["Final acceptance ratio", "Promoter participation % in tender offer"], "data_verification_status": "DEMO_SCHEMA_SAMPLE", "duplicate_group_id": "DUP-DEMO-20261211-006", "last_updated": "2026-12-11T18:30:00+05:30"}, {"event_id": "DEMO-EVT-20261211-JSWSTEEL-007", "is_demo": true, "company_name": "JSW Steel Limited", "symbol": "JSWSTEEL", "bse_code": "500228", "isin": "INE019A01038", "exchange": "BSE", "sector": "Metals", "company_profile": {"industry": "Integrated Steel & Ferrous Metals", "market_cap_tier": "Large Cap", "listing_exchange": "NSE / BSE"}, "headline": "[DEMO] Promoter Group Release of Pledged Equity Shares (SAST Reg 31)", "original_announcement": "[DEMO SCHEMA SAMPLE — NOT A LIVE FILING] Illustrative SAST Regulation 31(2) template: Promoter group entity discloses release of pledge on 1.15% of total paid-up equity following repayment of promoter-level facility.", "summary": "Illustrative promoter pledge release disclosure evaluated under Promoter Transaction Analysis rules.", "event_category": "Pledge Creation or Release", "priority": "IMPORTANT", "priority_score": 68, "impact_classification": "POSITIVE CANDIDATE", "event_date": "2026-12-11", "published_at": "2026-12-11T12:08:00+05:30", "collected_at": "2026-12-11T18:30:00+05:30", "source_name": "BSE Corporate Announcements", "source_url": "https://www.bseindia.com/corporates/ann.html", "facts": {"deal_value": "Not Applicable", "order_value": "Not Applicable", "revenue_comparison": "Not Applicable", "equity_dilution_pct": "0%", "promoter_holding_change": "Total promoter ownership unchanged; encumbered share reduced by 1.15% (Demo)", "financial_exposure": "Reduced promoter-level margin-call overhang", "execution_timeline": "Completed (T+1 SAST disclosure)", "counterparty": "Debenture Trustee / Lender Release (Demo)", "extracted_points": ["1.15% of total equity released from encumbrance (illustrative).", "Total promoter shareholding percentage remains unchanged.", "Remaining encumbered promoter stake requires verification against quarterly SHP."]}, "high_priority_rationale": ["Pledge release >1% of total company equity meaningfully lowers forced-liquidation overhang."], "interpretation": {"methodology": "Promoter Transaction Analysis Engine v1.0 — tracks net encumbrance delta vs remaining pledged shares.", "rule_inputs": [{"label": "Pledge Released (Demo)", "value": "1.15% of Equity", "status": "VERIFIED_DEMO"}, {"label": "Remaining Pledge %", "value": "DATA NOT VERIFIED", "status": "UNVERIFIED"}], "rule_notes": "Pledge release reduces governance overhang, though full assessment requires comparing against remaining total promoter encumbrance.", "what_to_monitor": ["Updated total promoter encumbrance percentage in latest SAST annexure.", "Whether further releases follow in subsequent quarters."]}, "positive_factors": ["Lowers share-pledge overhang and lender invocation risk."], "risk_factors": ["Residual pledged share count post-transaction is DATA NOT VERIFIED."], "unverified_fields": ["Post-release residual promoter pledge %"], "data_verification_status": "DEMO_SCHEMA_SAMPLE", "duplicate_group_id": "DUP-DEMO-20261211-007", "last_updated": "2026-12-11T18:30:00+05:30"}, {"event_id": "DEMO-EVT-20261211-DLF-008", "is_demo": true, "company_name": "DLF Limited", "symbol": "DLF", "bse_code": "532868", "isin": "INE271C01023", "exchange": "NSE", "sector": "Realty", "company_profile": {"industry": "Real Estate Development", "market_cap_tier": "Large Cap", "listing_exchange": "NSE / BSE"}, "headline": "[DEMO] Joint Venture Development Agreement for Commercial & Mixed-Use Land Parcel", "original_announcement": "[DEMO SCHEMA SAMPLE — NOT A LIVE FILING] Illustrative Reg 30 template: Subsidiary enters joint development agreement for NCR commercial parcel; gross development value and capex phasing not quantified in preliminary intimation.", "summary": "Illustrative JV announcement where financial projections are withheld, demonstrating conservative INFORMATIONAL classification.", "event_category": "Joint Venture", "priority": "MODERATE", "priority_score": 48, "impact_classification": "INFORMATIONAL", "event_date": "2026-12-11", "published_at": "2026-12-11T11:30:00+05:30", "collected_at": "2026-12-11T18:30:00+05:30", "source_name": "NSE Corporate Announcements", "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements", "facts": {"deal_value": "DATA NOT VERIFIED", "order_value": "Not Applicable", "revenue_comparison": "DATA NOT VERIFIED", "equity_dilution_pct": "0%", "promoter_holding_change": "Not Applicable", "financial_exposure": "DATA NOT VERIFIED", "execution_timeline": "Subject to RERA & municipal approvals", "counterparty": "Domestic Landowner Consortium (Demo)", "extracted_points": ["Preliminary JV development agreement signed via wholly-owned subsidiary.", "Developable area, revenue share, and GDV not disclosed in initial filing."]}, "high_priority_rationale": ["Classified MODERATE (not High Attention) because deal value and revenue share are DATA NOT VERIFIED."], "interpretation": {"methodology": "M&A / JV Rule Set v1.0 — caps score at MODERATE when quantitative deal metrics are absent.", "rule_inputs": [{"label": "Gross Development Value", "value": "DATA NOT VERIFIED", "status": "UNVERIFIED"}, {"label": "Revenue Share Ratio", "value": "DATA NOT VERIFIED", "status": "UNVERIFIED"}], "rule_notes": "MITS rules intentionally avoid upgrading qualitative JV announcements without verified GDV or capex commitments.", "what_to_monitor": ["Launch timeline and RERA registration filings.", "Quarterly investor presentation disclosure on expected GDV."]}, "positive_factors": ["Asset-light JV structure limits upfront land acquisition cash outflow."], "risk_factors": ["Approval delays and undisclosed commercial terms limit financial visibility."], "unverified_fields": ["Gross Development Value (GDV)", "Revenue/area sharing ratio", "Project capex requirement"], "data_verification_status": "PARTIAL_DATA_NOT_VERIFIED", "duplicate_group_id": "DUP-DEMO-20261211-008", "last_updated": "2026-12-11T18:30:00+05:30"}, {"event_id": "DEMO-EVT-20261211-BHARTIARTL-009", "is_demo": true, "company_name": "Bharti Airtel Limited", "symbol": "BHARTIARTL", "bse_code": "532454", "isin": "INE397D01024", "exchange": "NSE & BSE", "sector": "Telecom", "company_profile": {"industry": "Telecommunications Services", "market_cap_tier": "Large Cap", "listing_exchange": "NSE / BSE"}, "headline": "[DEMO] Credit Rating Outlook Revision to Positive by Domestic Rating Agency", "original_announcement": "[DEMO SCHEMA SAMPLE — NOT A LIVE FILING] Illustrative Reg 30 credit rating template: Rating agency reaffirms long-term debt rating at AA+ and revises outlook from Stable to Positive citing deleveraging trajectory.", "summary": "Illustrative credit rating outlook upgrade reflecting balance-sheet metrics without direct operational earnings surprise.", "event_category": "Credit Rating Changes", "priority": "IMPORTANT", "priority_score": 60, "impact_classification": "POSITIVE CANDIDATE", "event_date": "2026-12-11", "published_at": "2026-12-11T10:15:00+05:30", "collected_at": "2026-12-11T18:30:00+05:30", "source_name": "NSE Corporate Announcements", "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements", "facts": {"deal_value": "Not Applicable", "order_value": "Not Applicable", "revenue_comparison": "Not Applicable", "equity_dilution_pct": "0%", "promoter_holding_change": "Not Applicable", "financial_exposure": "Rated bank facilities & NCDs (Demo)", "execution_timeline": "Immediate rating action", "counterparty": "SEBI-Registered Credit Rating Agency (Demo)", "extracted_points": ["Long-term instrument rating reaffirmed; outlook revised Stable -> Positive.", "Rationale cites free cash flow generation and spectrum debt prepayment."]}, "high_priority_rationale": ["Positive credit outlook revision can incrementally lower future incremental borrowing spreads."], "interpretation": {"methodology": "Capital & Credit Rule Set v1.0 — differentiates outlook revisions from full notch upgrades/downgrades.", "rule_inputs": [{"label": "Rating Action", "value": "Outlook Revised to Positive", "status": "VERIFIED_DEMO"}, {"label": "Quantum of Debt Rated", "value": "DATA NOT VERIFIED", "status": "UNVERIFIED"}], "rule_notes": "Supportive of debt-servicing profile; equity impact remains secondary compared with ARPU and capex intensity.", "what_to_monitor": ["Potential full rating upgrade over next 2–4 quarters.", "Incremental weighted-average cost of debt."]}, "positive_factors": ["External validation of leverage reduction and cash flow trajectory."], "risk_factors": ["Outlook revision does not immediately change existing fixed-rate coupon obligations."], "unverified_fields": ["Exact aggregate rupee quantum covered in rating rationale"], "data_verification_status": "DEMO_SCHEMA_SAMPLE", "duplicate_group_id": "DUP-DEMO-20261211-009", "last_updated": "2026-12-11T18:30:00+05:30"}, {"event_id": "DEMO-EVT-20261211-POWERGRID-010", "is_demo": true, "company_name": "Power Grid Corporation of India Limited", "symbol": "POWERGRID", "bse_code": "532898", "isin": "INE752E01010", "exchange": "NSE", "sector": "Energy", "company_profile": {"industry": "Power Transmission Utility", "market_cap_tier": "Large Cap", "listing_exchange": "NSE / BSE"}, "headline": "[DEMO] Board Approval of Interim Dividend & Record Date Notification", "original_announcement": "[DEMO SCHEMA SAMPLE — NOT A LIVE FILING] Illustrative shareholder action template: Board declares interim dividend of ₹4.50 per equity share (45% on face value ₹10) with record date scheduled under Reg 42.", "summary": "Illustrative dividend declaration mapped cleanly to SHAREHOLDER EVENT and LOW/MODERATE priority.", "event_category": "Dividend", "priority": "MODERATE", "priority_score": 44, "impact_classification": "SHAREHOLDER EVENT", "event_date": "2026-12-11", "published_at": "2026-12-11T15:02:00+05:30", "collected_at": "2026-12-11T18:30:00+05:30", "source_name": "NSE Corporate Announcements", "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements", "facts": {"deal_value": "Not Applicable", "order_value": "Not Applicable", "revenue_comparison": "Not Applicable", "equity_dilution_pct": "0%", "promoter_holding_change": "Not Applicable", "financial_exposure": "Interim payout ₹4.50/share (Illustrative Demo)", "execution_timeline": "Payment within 30 days of declaration", "counterparty": "All Eligible Shareholders on Record Date", "extracted_points": ["Interim dividend ₹4.50 per ₹10 face-value share (illustrative).", "Record date notified pursuant to SEBI LODR Regulation 42."]}, "high_priority_rationale": ["Routine periodic dividend payout; classified MODERATE as standard income distribution."], "interpretation": {"methodology": "Shareholder Action Rule Set v1.0.", "rule_inputs": [{"label": "Dividend / Share (Demo)", "value": "₹4.50", "status": "VERIFIED_DEMO"}, {"label": "Prior Year Comparative", "value": "DATA NOT VERIFIED", "status": "UNVERIFIED"}], "rule_notes": "Standard cash distribution to shareholders; ex-dividend price adjustment occurs on ex-date.", "what_to_monitor": ["Ex-dividend trading date and annual payout ratio trend."]}, "positive_factors": ["Consistent cash return aligned with regulated utility cash flows."], "risk_factors": ["Routine distribution; does not indicate extraordinary operational beat."], "unverified_fields": ["YoY interim dividend comparison baseline"], "data_verification_status": "DEMO_SCHEMA_SAMPLE", "duplicate_group_id": "DUP-DEMO-20261211-010", "last_updated": "2026-12-11T18:30:00+05:30"}, {"event_id": "DEMO-EVT-20261210-PIDILITIND-011", "is_demo": true, "company_name": "Pidilite Industries Limited", "symbol": "PIDILITIND", "bse_code": "500331", "isin": "INE318A01026", "exchange": "BSE", "sector": "Chemicals", "company_profile": {"industry": "Specialty Chemicals & Adhesives", "market_cap_tier": "Large Cap", "listing_exchange": "NSE / BSE"}, "headline": "[DEMO] Bolt-On Acquisition of Industrial Sealants Formulator (100% Stake)", "original_announcement": "[DEMO SCHEMA SAMPLE — NOT A LIVE FILING] Illustrative Reg 30 acquisition template: Company executes definitive share purchase agreement to acquire 100% equity of a domestic industrial adhesives manufacturer for ₹410 Cr cash consideration (illustrative).", "summary": "Illustrative M&A acquisition from prior trading day demonstrating date-filter separation and Acquisition rule inputs.", "event_category": "Acquisition", "priority": "IMPORTANT", "priority_score": 66, "impact_classification": "POSITIVE CANDIDATE", "event_date": "2026-12-10", "published_at": "2026-12-10T17:40:00+05:30", "collected_at": "2026-12-11T18:30:00+05:30", "source_name": "BSE Corporate Announcements", "source_url": "https://www.bseindia.com/corporates/ann.html", "facts": {"deal_value": "₹410 Cr Cash Consideration (Illustrative Demo)", "order_value": "Not Applicable", "revenue_comparison": "Target FY revenue ₹165 Cr (Demo; EV/Sales ~2.48x)", "equity_dilution_pct": "0% (Internal accruals)", "promoter_holding_change": "Not Applicable", "financial_exposure": "₹410 Cr internal cash deployment", "execution_timeline": "Expected closure within 90 days", "counterparty": "Unlisted Domestic Industrial Sealants Co. (Demo)", "extracted_points": ["100% cash acquisition funded via internal accruals.", "Provides industrial B2B channel synergies without equity dilution."]}, "high_priority_rationale": ["Binding definitive agreement with disclosed valuation multiple and clear strategic adjacency."], "interpretation": {"methodology": "M&A Analysis Engine v1.0 — evaluates cash vs equity funding, valuation ratio, and control stake.", "rule_inputs": [{"label": "Deal Value (Demo)", "value": "₹410 Cr", "status": "VERIFIED_DEMO"}, {"label": "Stake Acquired", "value": "100%", "status": "VERIFIED_DEMO"}, {"label": "Target EBITDA Margin", "value": "DATA NOT VERIFIED", "status": "UNVERIFIED"}], "rule_notes": "Small bolt-on relative to acquirer balance sheet; strategic value hinges on cross-selling through existing distribution.", "what_to_monitor": ["Deal closure confirmation and integration costs over next 2 quarters."]}, "positive_factors": ["Funded from internal cash reserves with zero dilution."], "risk_factors": ["Target company EBITDA margin profile is DATA NOT VERIFIED."], "unverified_fields": ["Target entity audited EBITDA and net debt"], "data_verification_status": "DEMO_SCHEMA_SAMPLE", "duplicate_group_id": "DUP-DEMO-20261210-011", "last_updated": "2026-12-11T18:30:00+05:30"}, {"event_id": "DEMO-EVT-20261210-IRB-012", "is_demo": true, "company_name": "IRB Infrastructure Developers Limited", "symbol": "IRB", "bse_code": "532947", "isin": "INE821I01022", "exchange": "NSE", "sector": "Infrastructure", "company_profile": {"industry": "Highways & Toll Infrastructure", "market_cap_tier": "Mid Cap", "listing_exchange": "NSE / BSE"}, "headline": "[DEMO] Material Arbitration Claim & Tax Demand Notice Under Reg 30(4)", "original_announcement": "[DEMO SCHEMA SAMPLE — NOT A LIVE FILING] Illustrative litigation template: Company receives tax assessment / GST demand order totaling ₹142 Cr including penalty; Company states it is evaluating appellate remedies based on legal counsel advice.", "summary": "Illustrative material litigation disclosure from prior session showing financial exposure vs appellate defense framing.", "event_category": "Material Litigation", "priority": "IMPORTANT", "priority_score": 64, "impact_classification": "NEGATIVE RISK", "event_date": "2026-12-10", "published_at": "2026-12-10T16:18:00+05:30", "collected_at": "2026-12-11T18:30:00+05:30", "source_name": "NSE Corporate Announcements", "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements", "facts": {"deal_value": "Not Applicable", "order_value": "Not Applicable", "revenue_comparison": "DATA NOT VERIFIED", "equity_dilution_pct": "0%", "promoter_holding_change": "Not Applicable", "financial_exposure": "₹142 Cr disputed demand + penalty (Illustrative Demo)", "execution_timeline": "Statutory appeal filing window", "counterparty": "Tax Adjudicating Authority (Demo)", "extracted_points": ["Disclosed pursuant to revised SEBI Reg 30(4) materiality thresholds.", "Company expects no immediate operational disruption pending appeal."]}, "high_priority_rationale": ["Material contingent liability exceeding SEBI Reg 30 quantitative threshold."], "interpretation": {"methodology": "Governance & Regulatory Analysis Engine v1.0.", "rule_inputs": [{"label": "Disputed Amount (Demo)", "value": "₹142 Cr", "status": "VERIFIED_DEMO"}, {"label": "Pre-Deposit Requirement", "value": "DATA NOT VERIFIED", "status": "UNVERIFIED"}], "rule_notes": "Contingent tax disputes frequently face multi-year appellate timelines, though mandatory pre-deposits can temporarily tie up cash.", "what_to_monitor": ["Stay order or tribunal admission status.", "Contingent liability note in subsequent quarterly financials."]}, "positive_factors": ["Management indicates strong merits for appellate challenge."], "risk_factors": ["Adverse final adjudication or mandatory appellate pre-deposit cash outflow."], "unverified_fields": ["Mandatory cash pre-deposit percentage for appeal"], "data_verification_status": "DEMO_SCHEMA_SAMPLE", "duplicate_group_id": "DUP-DEMO-20261210-012", "last_updated": "2026-12-11T18:30:00+05:30"}, {"event_id": "DEMO-EVT-20261210-TRENT-013", "is_demo": true, "company_name": "Trent Limited", "symbol": "TRENT", "bse_code": "500251", "isin": "INE849A01020", "exchange": "NSE", "sector": "FMCG", "company_profile": {"industry": "Organized Retail & Lifestyle", "market_cap_tier": "Large Cap", "listing_exchange": "NSE / BSE"}, "headline": "[DEMO] Chief Financial Officer Transition & Interim KMP Appointment", "original_announcement": "[DEMO SCHEMA SAMPLE — NOT A LIVE FILING] Illustrative management change template: Board notes planned retirement/transition of Chief Financial Officer effective Q4 FY27 and appoints internal Deputy CFO as successor.", "summary": "Illustrative orderly KMP succession disclosure categorized as INFORMATIONAL / LOW PRIORITY.", "event_category": "Management Changes", "priority": "LOW PRIORITY", "priority_score": 30, "impact_classification": "INFORMATIONAL", "event_date": "2026-12-10", "published_at": "2026-12-10T18:02:00+05:30", "collected_at": "2026-12-11T18:30:00+05:30", "source_name": "NSE Corporate Announcements", "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements", "facts": {"deal_value": "Not Applicable", "order_value": "Not Applicable", "revenue_comparison": "Not Applicable", "equity_dilution_pct": "0%", "promoter_holding_change": "Not Applicable", "financial_exposure": "None", "execution_timeline": "Planned transition over 90 days", "counterparty": "Internal KMP Succession (Demo)", "extracted_points": ["Orderly planned transition with named internal successor.", "No governance red flags or abrupt resignation indicators."]}, "high_priority_rationale": ["Classified LOW PRIORITY because transition is planned with immediate internal continuity."], "interpretation": {"methodology": "Governance & Regulatory Analysis Engine v1.0.", "rule_inputs": [{"label": "Exit Type", "value": "Planned Transition", "status": "VERIFIED_DEMO"}, {"label": "Successor Named", "value": "Yes (Internal)", "status": "VERIFIED_DEMO"}], "rule_notes": "Orderly internal succession poses low continuity risk compared with sudden unreplaced KMP exits.", "what_to_monitor": ["Formal effective date handover filing."]}, "positive_factors": ["Named internal successor ensures continuity of financial controls."], "risk_factors": ["Minimal short-term transition risk."], "unverified_fields": [], "data_verification_status": "DEMO_SCHEMA_SAMPLE", "duplicate_group_id": "DUP-DEMO-20261210-013", "last_updated": "2026-12-11T18:30:00+05:30"}, {"event_id": "DEMO-EVT-20261210-INDIGO-014", "is_demo": true, "company_name": "InterGlobe Aviation Limited", "symbol": "INDIGO", "bse_code": "539448", "isin": "INE646L01027", "exchange": "SEBI", "sector": "Others", "company_profile": {"industry": "Aviation & Passenger Transport", "market_cap_tier": "Large Cap", "listing_exchange": "NSE / BSE"}, "headline": "[DEMO] SEBI Settlement / Adjudication Procedural Filing Reference", "original_announcement": "[DEMO SCHEMA SAMPLE — NOT A LIVE FILING] Illustrative SEBI disclosure template: Public procedural order regarding historical disclosure timing compliance; monetary settlement amount minor relative to net worth.", "summary": "Illustrative SEBI regulatory disclosure showcasing the 'Others' sector and SEBI source attribution.", "event_category": "Corporate Governance", "priority": "MODERATE", "priority_score": 41, "impact_classification": "INFORMATIONAL", "event_date": "2026-12-10", "published_at": "2026-12-10T14:55:00+05:30", "collected_at": "2026-12-11T18:30:00+05:30", "source_name": "SEBI Corporate Filings", "source_url": "https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=1&ssid=7&smid=0", "facts": {"deal_value": "Not Applicable", "order_value": "Not Applicable", "revenue_comparison": "Not Applicable", "equity_dilution_pct": "0%", "promoter_holding_change": "Not Applicable", "financial_exposure": "DATA NOT VERIFIED", "execution_timeline": "Procedural order closed", "counterparty": "Securities and Exchange Board of India (SEBI)", "extracted_points": ["Procedural compliance matter without operational restrictions.", "No business continuity impact indicated."]}, "high_priority_rationale": ["Procedural regulatory filing with limited balance-sheet materiality."], "interpretation": {"methodology": "Governance & Regulatory Analysis Engine v1.0.", "rule_inputs": [{"label": "Regulator", "value": "SEBI", "status": "VERIFIED_DEMO"}, {"label": "Operational Restriction", "value": "None", "status": "VERIFIED_DEMO"}], "rule_notes": "Informational compliance closure; does not alter operating trajectory.", "what_to_monitor": ["Compliance remediation confirmation if stipulated."]}, "positive_factors": ["Closure removes open procedural compliance uncertainty."], "risk_factors": ["Exact settlement fee figure DATA NOT VERIFIED in summary."], "unverified_fields": ["Exact settlement / adjudication fee"], "data_verification_status": "DEMO_SCHEMA_SAMPLE", "duplicate_group_id": "DUP-DEMO-20261210-014", "last_updated": "2026-12-11T18:30:00+05:30"}]}, "sourcesPayload": {"schema_version": "1.0.0", "dataset_mode": "DEMO", "last_updated": "2026-12-11T18:30:00+05:30", "note": "Phase 1 Source Monitoring view. No live scraping or automated polling has been executed; all sources intentionally remain NOT CHECKED.", "sources": [{"source_id": "nse-announcements", "source_name": "NSE Corporate Announcements", "source_type": "Official Exchange Filing Portal", "official_url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements", "accessibility_status": "NOT CHECKED", "last_successful_fetch": null, "latest_publication_detected": null, "records_collected": 0, "error_status": "NONE", "last_error_message": null, "phase2_verification_notes": "Verify public endpoint access, session headers, rate limits, and automated compliance without bypassing anti-bot protections."}, {"source_id": "nse-rss", "source_name": "NSE RSS Feeds", "source_type": "Official Exchange RSS Feed", "official_url": "https://www.nseindia.com/rss-feed", "accessibility_status": "NOT CHECKED", "last_successful_fetch": null, "latest_publication_detected": null, "records_collected": 0, "error_status": "NONE", "last_error_message": null, "phase2_verification_notes": "Confirm active RSS feed availability for corporate announcements, XML schema consistency, and polling cadence."}, {"source_id": "bse-announcements", "source_name": "BSE Corporate Announcements", "source_type": "Official Exchange Filing Portal", "official_url": "https://www.bseindia.com/corporates/ann.html", "accessibility_status": "NOT CHECKED", "last_successful_fetch": null, "latest_publication_detected": null, "records_collected": 0, "error_status": "NONE", "last_error_message": null, "phase2_verification_notes": "Verify public XBRL/announcement API or HTML listing stability, scrip-code mapping, and polite throttling."}, {"source_id": "sebi-filings", "source_name": "SEBI Corporate Filings", "source_type": "Regulator Disclosure Portal", "official_url": "https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=1&ssid=7&smid=0", "accessibility_status": "NOT CHECKED", "last_successful_fetch": null, "latest_publication_detected": null, "records_collected": 0, "error_status": "NONE", "last_error_message": null, "phase2_verification_notes": "Verify SAST/PIT/LODR regulatory orders and public listing accessibility under SEBI access policy."}, {"source_id": "mca-public", "source_name": "MCA Public Information", "source_type": "Ministry Registry (Public Info)", "official_url": "https://www.mca.gov.in/content/mca/global/en/home.html", "accessibility_status": "NOT CHECKED", "last_successful_fetch": null, "latest_publication_detected": null, "records_collected": 0, "error_status": "NONE", "last_error_message": null, "phase2_verification_notes": "Check if non-CAPTCHA public company metadata is accessible reliably; mark ACCESS RESTRICTED if gated by CAPTCHA."}, {"source_id": "company-disclosures", "source_name": "Other Verified Public Company Disclosures", "source_type": "Issuer Investor-Relations Filings", "official_url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements", "accessibility_status": "NOT CHECKED", "last_successful_fetch": null, "latest_publication_detected": null, "records_collected": 0, "error_status": "NONE", "last_error_message": null, "phase2_verification_notes": "Used only as cross-verification when directly referenced by an official NSE/BSE Reg 30 filing."}]}};
+</script>
+
+<script>
+/**
+ * MITS CORPORATE INTELLIGENCE — Frontend Configuration
+ * Phase 1 uses DEMO DATA (`demo-data/`).
+ * To switch to live GitHub JSON in Phase 2/3, set DATA_MODE = "GITHUB_JSON"
+ * and configure GITHUB_BASE_URL to your dedicated public MITS-EVENTS data repo.
+ */
+(function (global) {
+  "use strict";
+
+  var defaultConfig = {
+    PRODUCT_NAME: "MITS CORPORATE INTELLIGENCE",
+    BRAND_NAME: "MITS 360°",
+    TAGLINE: "Decode. Decide. Dominate.",
+    DATA_MODE: "DEMO", // "DEMO" | "LOCAL_PUBLISHED" | "GITHUB_JSON"
+
+    // Dedicated public GitHub repository for MITS-EVENTS (ganistock-ops/MITS-EVENTS)
+    GITHUB_BASE_URL: "https://raw.githubusercontent.com/ganistock-ops/MITS-EVENTS/main",
+    FALLBACK_TO_DEMO_ON_ERROR: false,
+
+    DEMO_ENDPOINTS: {
+      manifest: "demo-data/manifest-demo.json",
+      events: "demo-data/events-demo.json",
+      sources: "demo-data/sources-demo.json"
+    },
+
+    LOCAL_PUBLISHED_ENDPOINTS: {
+      manifest: "../manifest.json",
+      events: "../events/latest.json",
+      summary: "../summaries/daily.json",
+      sources: "../metadata/sources.json"
+    },
+
+    GITHUB_PATHS: {
+      manifest: "/manifest.json",
+      events: "/events/latest.json",
+      summary: "/summaries/daily.json",
+      sources: "/metadata/sources.json"
+    },
+
+    SECTORS: [
+      "Banking",
+      "IT",
+      "Pharmaceuticals",
+      "Auto",
+      "Capital Goods",
+      "Infrastructure",
+      "Energy",
+      "Metals",
+      "FMCG",
+      "Telecom",
+      "Chemicals",
+      "Realty",
+      "Others"
+    ],
+
+    EVENT_CATEGORIES: [
+      "Merger",
+      "Demerger",
+      "Acquisition",
+      "Takeover",
+      "Strategic Investment",
+      "Joint Venture",
+      "Fund Raising",
+      "QIP",
+      "Preferential Allotment",
+      "Rights Issue",
+      "Promoter Transactions",
+      "Pledge Creation or Release",
+      "Large Order Wins",
+      "Contract Announcements",
+      "Buyback",
+      "Bonus Issue",
+      "Stock Split",
+      "Dividend",
+      "Regulatory Developments",
+      "Court and Legal Developments",
+      "Management Changes",
+      "Auditor Resignation or Appointment",
+      "Corporate Governance",
+      "Major Business Developments",
+      "Material Litigation",
+      "Insolvency and Resolution",
+      "Credit Rating Changes",
+      "Material Financial Results",
+      "Other Important Announcements"
+    ],
+
+    PRIORITIES: [
+      "HIGH ATTENTION",
+      "IMPORTANT",
+      "MODERATE",
+      "LOW PRIORITY"
+    ],
+
+    IMPACT_CLASSIFICATIONS: [
+      "POSITIVE CANDIDATE",
+      "NEGATIVE RISK",
+      "MIXED IMPACT",
+      "DILUTION CHECK",
+      "GOVERNANCE ALERT",
+      "SHAREHOLDER EVENT",
+      "INFORMATIONAL"
+    ],
+
+    EXCHANGES: ["NSE", "BSE", "NSE & BSE", "SEBI"]
+  };
+
+  // Allow host WordPress page to override via window.MITS_EVENTS_CONFIG
+  var overrides = global.MITS_EVENTS_CONFIG || {};
+  global.MITS_EVENTS_CONFIG = Object.assign({}, defaultConfig, overrides);
+})(window);
+
+
+/**
+ * MITS CORPORATE INTELLIGENCE — Data Service, Sanitization & IST Formatting
+ */
+(function (global) {
+  "use strict";
+
+  function escapeHtml(value) {
+    if (value === null || value === undefined) return "";
+    return String(value)
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;")
+      .replace(/'/g, "&#39;");
+  }
+
+  function sanitizeExternalUrl(url) {
+    if (!url || typeof url !== "string") return null;
+    try {
+      var parsed = new URL(url.trim());
+      if (parsed.protocol === "https:" || parsed.protocol === "http:") {
+        return parsed.href;
+      }
+      return null;
+    } catch (e) {
+      return null;
+    }
+  }
+
+  function formatIstDateTime(isoString) {
+    if (!isoString) return "DATA NOT VERIFIED";
+    var date = new Date(isoString);
+    if (isNaN(date.getTime())) return escapeHtml(isoString);
+    try {
+      return (
+        new Intl.DateTimeFormat("en-IN", {
+          timeZone: "Asia/Kolkata",
+          day: "2-digit",
+          month: "short",
+          year: "numeric",
+          hour: "2-digit",
+          minute: "2-digit",
+          hour12: false
+        }).format(date) + " IST"
+      );
+    } catch (e) {
+      return escapeHtml(isoString);
+    }
+  }
+
+  function formatIstDateOnly(dateString) {
+    if (!dateString) return "ALL DATES";
+    var normalized = /^\d{4}-\d{2}-\d{2}$/.test(dateString)
+      ? dateString + "T00:00:00+05:30"
+      : dateString;
+    var date = new Date(normalized);
+    if (isNaN(date.getTime())) return escapeHtml(dateString);
+    try {
+      return new Intl.DateTimeFormat("en-IN", {
+        timeZone: "Asia/Kolkata",
+        day: "2-digit",
+        month: "short",
+        year: "numeric"
+      }).format(date);
+    } catch (e) {
+      return escapeHtml(dateString);
+    }
+  }
+
+  function fetchJson(url) {
+    return fetch(url, { cache: "no-store" }).then(function (resp) {
+      if (!resp.ok) {
+        throw new Error("HTTP " + resp.status + " fetching " + url);
+      }
+      return resp.json();
+    });
+  }
+
+  function resolveEndpoints(cfg) {
+    var params = null;
+    try {
+      params = new URLSearchParams(global.location.search || "");
+    } catch (e) {}
+    var modeOverride = params ? params.get("mode") : null;
+    var activeMode =
+      modeOverride === "live"
+        ? "LOCAL_PUBLISHED"
+        : modeOverride === "github"
+        ? "GITHUB_JSON"
+        : modeOverride === "demo"
+        ? "DEMO"
+        : cfg.DATA_MODE;
+
+    if (activeMode === "LOCAL_PUBLISHED" && cfg.LOCAL_PUBLISHED_ENDPOINTS) {
+      return {
+        mode: "LOCAL_PUBLISHED",
+        manifestUrl: cfg.LOCAL_PUBLISHED_ENDPOINTS.manifest,
+        eventsUrl: cfg.LOCAL_PUBLISHED_ENDPOINTS.events,
+        summaryUrl: cfg.LOCAL_PUBLISHED_ENDPOINTS.summary,
+        sourcesUrl: cfg.LOCAL_PUBLISHED_ENDPOINTS.sources
+      };
+    }
+
+    if (activeMode === "GITHUB_JSON") {
+      if (!cfg.GITHUB_BASE_URL || cfg.GITHUB_BASE_URL.indexOf("<YOUR_") !== -1) {
+        throw new Error(
+          "GITHUB_JSON mode enabled, but GITHUB_BASE_URL is still a placeholder."
+        );
+      }
+      var base = cfg.GITHUB_BASE_URL.replace(/\/+$/, "");
+      return {
+        mode: "GITHUB_JSON",
+        manifestUrl: base + cfg.GITHUB_PATHS.manifest,
+        eventsUrl: base + cfg.GITHUB_PATHS.events,
+        summaryUrl: base + (cfg.GITHUB_PATHS.summary || "/summaries/daily.json"),
+        sourcesUrl: base + cfg.GITHUB_PATHS.sources
+      };
+    }
+
+    return {
+      mode: "DEMO",
+      manifestUrl: cfg.DEMO_ENDPOINTS.manifest,
+      eventsUrl: cfg.DEMO_ENDPOINTS.events,
+      summaryUrl: null,
+      sourcesUrl: cfg.DEMO_ENDPOINTS.sources
+    };
+  }
+
+  function loadIntelligenceBundle(cfg) {
+    var endpoints;
+    try {
+      endpoints = resolveEndpoints(cfg);
+    } catch (err) {
+      return Promise.reject(err);
+    }
+
+    // Support embedded inline payload ONLY when explicitly in DEMO mode
+    if (endpoints.mode === "DEMO" && global.MITS_EMBEDDED_DEMO_DATA) {
+      return Promise.resolve({
+        mode: "DEMO",
+        manifestPayload: null,
+        eventsPayload: global.MITS_EMBEDDED_DEMO_DATA.eventsPayload,
+        summaryPayload: null,
+        sourcesPayload: global.MITS_EMBEDDED_DEMO_DATA.sourcesPayload
+      });
+    }
+
+    var fetches = [
+      fetchJson(endpoints.eventsUrl),
+      fetchJson(endpoints.sourcesUrl),
+      endpoints.manifestUrl ? fetchJson(endpoints.manifestUrl) : Promise.resolve(null),
+      endpoints.summaryUrl ? fetchJson(endpoints.summaryUrl) : Promise.resolve(null)
+    ];
+
+    return Promise.all(fetches).then(function (results) {
+      var eventsPayload = results[0] || {};
+      var sourcesPayload = results[1] || {};
+      var manifestPayload = results[2] || null;
+      var summaryPayload = results[3] || null;
+
+      if (!Array.isArray(eventsPayload.events)) {
+        throw new Error("Invalid events JSON schema: missing events array.");
+      }
+      if (!Array.isArray(sourcesPayload.sources)) {
+        throw new Error("Invalid sources JSON schema: missing sources array.");
+      }
+      // Never allow demo records inside LIVE/GITHUB_JSON feeds
+      if (endpoints.mode !== "DEMO") {
+        var hasDemoRecord = eventsPayload.events.some(function (ev) { return ev.is_demo === true; });
+        if (hasDemoRecord || eventsPayload.dataset_mode === "DEMO") {
+          throw new Error("Demo data detected inside LIVE feed; rejected to protect data integrity.");
+        }
+      }
+      return {
+        mode: endpoints.mode,
+        manifestPayload: manifestPayload,
+        eventsPayload: eventsPayload,
+        summaryPayload: summaryPayload,
+        sourcesPayload: sourcesPayload
+      };
+    });
+  }
+
+  global.MITSDataService = {
+    escapeHtml: escapeHtml,
+    sanitizeExternalUrl: sanitizeExternalUrl,
+    formatIstDateTime: formatIstDateTime,
+    formatIstDateOnly: formatIstDateOnly,
+    loadIntelligenceBundle: loadIntelligenceBundle
+  };
+})(window);
+
+
+/**
+ * MITS CORPORATE INTELLIGENCE — Deterministic UI Analytics & Filtering Utilities
+ */
+(function (global) {
+  "use strict";
+
+  var PRIORITY_CLASS_MAP = {
+    "HIGH ATTENTION": "mits-pill--high-attention",
+    "IMPORTANT": "mits-pill--important",
+    "MODERATE": "mits-pill--moderate",
+    "LOW PRIORITY": "mits-pill--low-priority"
+  };
+
+  var IMPACT_CLASS_MAP = {
+    "POSITIVE CANDIDATE": "mits-pill--positive",
+    "NEGATIVE RISK": "mits-pill--negative",
+    "GOVERNANCE ALERT": "mits-pill--governance",
+    "DILUTION CHECK": "mits-pill--dilution",
+    "MIXED IMPACT": "mits-pill--mixed",
+    "SHAREHOLDER EVENT": "mits-pill--shareholder",
+    "INFORMATIONAL": "mits-pill--info"
+  };
+
+  var SOURCE_STATUS_CLASS_MAP = {
+    "CONNECTED": "mits-pill--connected",
+    "NOT CHECKED": "mits-pill--not-checked",
+    "TEMPORARILY UNAVAILABLE": "mits-pill--unavailable",
+    "ACCESS RESTRICTED": "mits-pill--unavailable",
+    "ERROR": "mits-pill--error"
+  };
+
+  function getPriorityPillClass(priority) {
+    return PRIORITY_CLASS_MAP[priority] || "mits-pill--low-priority";
+  }
+
+  function getImpactPillClass(impact) {
+    return IMPACT_CLASS_MAP[impact] || "mits-pill--info";
+  }
+
+  function getSourceStatusPillClass(status) {
+    return SOURCE_STATUS_CLASS_MAP[status] || "mits-pill--not-checked";
+  }
+
+  function getUniqueDates(events) {
+    var set = {};
+    events.forEach(function (ev) {
+      if (ev.event_date) set[ev.event_date] = true;
+    });
+    return Object.keys(set).sort().reverse();
+  }
+
+  function filterEvents(events, filters) {
+    var search = (filters.search || "").trim().toLowerCase();
+    return events.filter(function (ev) {
+      if (filters.date && filters.date !== "ALL" && ev.event_date !== filters.date) {
+        return false;
+      }
+      if (filters.category && filters.category !== "ALL" && ev.event_category !== filters.category) {
+        return false;
+      }
+      if (filters.sector && filters.sector !== "ALL" && ev.sector !== filters.sector) {
+        return false;
+      }
+      if (filters.priority && filters.priority !== "ALL" && ev.priority !== filters.priority) {
+        return false;
+      }
+      if (filters.impact && filters.impact !== "ALL" && ev.impact_classification !== filters.impact) {
+        return false;
+      }
+      if (filters.exchange && filters.exchange !== "ALL" && ev.exchange !== filters.exchange) {
+        return false;
+      }
+      if (filters.company && filters.company !== "ALL") {
+        var cmp = filters.company.toLowerCase();
+        var nameMatch = (ev.company_name || "").toLowerCase().indexOf(cmp) !== -1;
+        if (!nameMatch) return false;
+      }
+      if (filters.symbol && filters.symbol.trim() !== "") {
+        var symQuery = filters.symbol.trim().toLowerCase();
+        var sym = (ev.symbol || "").toLowerCase();
+        if (sym.indexOf(symQuery) === -1) return false;
+      }
+      if (search) {
+        var haystack = [
+          ev.company_name,
+          ev.symbol,
+          ev.sector,
+          ev.event_category,
+          ev.headline,
+          ev.summary,
+          ev.impact_classification
+        ]
+          .join(" ")
+          .toLowerCase();
+        if (haystack.indexOf(search) === -1) return false;
+      }
+      return true;
+    });
+  }
+
+  function computeDashboardMetrics(displayedEvents, referenceDate) {
+    var targetDate = referenceDate;
+    if (!targetDate && displayedEvents.length > 0) {
+      var dates = getUniqueDates(displayedEvents);
+      targetDate = dates[0];
+    }
+
+    var todayEvents = targetDate
+      ? displayedEvents.filter(function (ev) { return ev.event_date === targetDate; })
+      : displayedEvents;
+
+    var highImpact = displayedEvents.filter(function (ev) {
+      return ev.priority === "HIGH ATTENTION";
+    }).length;
+
+    var positiveCandidates = displayedEvents.filter(function (ev) {
+      return ev.impact_classification === "POSITIVE CANDIDATE";
+    }).length;
+
+    var riskAlerts = displayedEvents.filter(function (ev) {
+      return (
+        ev.impact_classification === "NEGATIVE RISK" ||
+        ev.impact_classification === "GOVERNANCE ALERT" ||
+        ev.impact_classification === "DILUTION CHECK"
+      );
+    }).length;
+
+    var shareholderEvents = displayedEvents.filter(function (ev) {
+      return ev.impact_classification === "SHAREHOLDER EVENT";
+    }).length;
+
+    var activeSectors = {};
+    displayedEvents.forEach(function (ev) {
+      if (ev.sector) activeSectors[ev.sector] = true;
+    });
+
+    return {
+      referenceDate: targetDate,
+      totalEventsToday: todayEvents.length,
+      totalInView: displayedEvents.length,
+      highImpactCount: highImpact,
+      positiveCandidatesCount: positiveCandidates,
+      riskAlertsCount: riskAlerts,
+      shareholderEventsCount: shareholderEvents,
+      activeSectorsCount: Object.keys(activeSectors).length
+    };
+  }
+
+  function computeSectorIntelligence(events, sectorMasterList) {
+    var map = {};
+    sectorMasterList.forEach(function (sec) {
+      map[sec] = {
+        sector: sec,
+        totalEvents: 0,
+        highPriorityEvents: 0,
+        companies: {},
+        developments: []
+      };
+    });
+
+    events.forEach(function (ev) {
+      var sec = map[ev.sector] ? ev.sector : "Others";
+      var bucket = map[sec];
+      bucket.totalEvents += 1;
+      if (ev.priority === "HIGH ATTENTION" || ev.priority === "IMPORTANT") {
+        bucket.highPriorityEvents += 1;
+      }
+      var compLabel = ev.symbol ? ev.symbol : ev.company_name;
+      if (compLabel) {
+        bucket.companies[compLabel] = (bucket.companies[compLabel] || 0) + 1;
+      }
+      bucket.developments.push({
+        event_id: ev.event_id,
+        symbol: ev.symbol || ev.company_name,
+        category: ev.event_category,
+        priority: ev.priority,
+        score: ev.priority_score
+      });
+    });
+
+    return Object.keys(map)
+      .map(function (sec) {
+        var b = map[sec];
+        b.developments.sort(function (a, bDev) {
+          return (bDev.score || 0) - (a.score || 0);
+        });
+        return {
+          sector: b.sector,
+          totalEvents: b.totalEvents,
+          highPriorityEvents: b.highPriorityEvents,
+          relevantCompanies: Object.keys(b.companies).slice(0, 5),
+          majorDevelopments: b.developments.slice(0, 3)
+        };
+      })
+      .sort(function (a, b) {
+        if (b.totalEvents !== a.totalEvents) return b.totalEvents - a.totalEvents;
+        return b.highPriorityEvents - a.highPriorityEvents;
+      });
+  }
+
+  function getLatestPublishedTimestamp(events) {
+    var latest = null;
+    events.forEach(function (ev) {
+      if (!ev.published_at) return;
+      var t = new Date(ev.published_at).getTime();
+      if (!isNaN(t) && (!latest || t > latest.ts)) {
+        latest = { ts: t, iso: ev.published_at };
+      }
+    });
+    return latest ? latest.iso : null;
+  }
+
+  global.MITSEngineUtils = {
+    getPriorityPillClass: getPriorityPillClass,
+    getImpactPillClass: getImpactPillClass,
+    getSourceStatusPillClass: getSourceStatusPillClass,
+    getUniqueDates: getUniqueDates,
+    filterEvents: filterEvents,
+    computeDashboardMetrics: computeDashboardMetrics,
+    computeSectorIntelligence: computeSectorIntelligence,
+    getLatestPublishedTimestamp: getLatestPublishedTimestamp
+  };
+})(window);
+
+
+/**
+ * MITS CORPORATE INTELLIGENCE — Terminal Application Controller
+ */
+(function (global) {
+  "use strict";
+
+  var cfg = global.MITS_EVENTS_CONFIG;
+  var ds = global.MITSDataService;
+  var eng = global.MITSEngineUtils;
+  var esc = ds.escapeHtml;
+
+  var state = {
+    activeView: "dashboard",
+    events: [],
+    sources: [],
+    metadata: {},
+    manifest: null,
+    summary: null,
+    mode: "DEMO",
+    filters: {
+      search: "",
+      date: "ALL",
+      category: "ALL",
+      sector: "ALL",
+      priority: "ALL",
+      impact: "ALL",
+      exchange: "ALL",
+      company: "ALL",
+      symbol: ""
+    },
+    mobileFiltersExpanded: false,
+    selectedEventId: null
+  };
+
+  var dom = {};
+
+  function cacheDom() {
+    dom.modeBanner = document.getElementById("mits-mode-banner");
+    dom.modePill = document.getElementById("mits-mode-pill");
+    dom.modeText = document.getElementById("mits-mode-text");
+    dom.statusDot = document.getElementById("mits-status-dot");
+    dom.statusLabel = document.getElementById("mits-data-status-label");
+    dom.refreshBtn = document.getElementById("mits-refresh-btn");
+    dom.refreshIcon = document.getElementById("mits-refresh-icon");
+    dom.refreshText = document.getElementById("mits-refresh-text");
+
+    dom.tsEventDate = document.getElementById("mits-ts-event-date");
+    dom.tsPublished = document.getElementById("mits-ts-published");
+    dom.tsRefresh = document.getElementById("mits-ts-refresh");
+
+    dom.globalSearch = document.getElementById("mits-global-search");
+    dom.globalDate = document.getElementById("mits-global-date");
+    dom.globalCategory = document.getElementById("mits-global-category");
+
+    dom.loading = document.getElementById("mits-state-loading");
+    dom.error = document.getElementById("mits-state-error");
+    dom.errorMsg = document.getElementById("mits-error-message");
+    dom.retryBtn = document.getElementById("mits-retry-btn");
+    dom.viewRoot = document.getElementById("mits-view-root");
+    dom.footerMeta = document.getElementById("mits-footer-meta");
+
+    dom.modalBackdrop = document.getElementById("mits-modal-backdrop");
+    dom.modalBadges = document.getElementById("mits-modal-badges");
+    dom.modalTitle = document.getElementById("mits-modal-title");
+    dom.modalSubtitle = document.getElementById("mits-modal-subtitle");
+    dom.modalBody = document.getElementById("mits-modal-body");
+    dom.modalClose = document.getElementById("mits-modal-close");
+  }
+
+  function populateGlobalSelects() {
+    var dates = eng.getUniqueDates(state.events);
+    var dateHtml = '<option value="ALL">All Dates (' + dates.length + ")</option>";
+    dates.forEach(function (d) {
+      dateHtml +=
+        '<option value="' +
+        esc(d) +
+        '"' +
+        (state.filters.date === d ? " selected" : "") +
+        ">" +
+        esc(ds.formatIstDateOnly(d)) +
+        " (" +
+        esc(d) +
+        ")</option>";
+    });
+    dom.globalDate.innerHTML = dateHtml;
+
+    var catHtml = '<option value="ALL">All Categories (29)</option>';
+    cfg.EVENT_CATEGORIES.forEach(function (c) {
+      catHtml +=
+        '<option value="' +
+        esc(c) +
+        '"' +
+        (state.filters.category === c ? " selected" : "") +
+        ">" +
+        esc(c) +
+        "</option>";
+    });
+    dom.globalCategory.innerHTML = catHtml;
+  }
+
+  function updateHeaderTelemetry(filteredEvents) {
+    var isDemo = state.mode === "DEMO" || state.metadata.dataset_mode === "DEMO";
+    var refreshIso =
+      (state.manifest && state.manifest.last_updated) ||
+      state.metadata.last_data_refresh_at ||
+      state.metadata.generated_at;
+
+    var freshnessLabel = "FRESH";
+    var isStale = false;
+    if (!isDemo && refreshIso) {
+      var ageHours = (Date.now() - new Date(refreshIso).getTime()) / 3600000;
+      if (!isNaN(ageHours) && ageHours > 26) {
+        isStale = true;
+        freshnessLabel = "STALE (>" + Math.floor(ageHours) + "h)";
+      }
+    }
+
+    var connectedCount = state.sources.filter(function (s) {
+      return s.accessibility_status === "CONNECTED";
+    }).length;
+    var sourceHealthText = state.sources.length
+      ? connectedCount + "/" + state.sources.length + " Sources Connected"
+      : "Sources N/A";
+
+    dom.modeBanner.className = "mits-banner " + (isDemo || isStale ? "mits-banner--demo" : "mits-banner--live");
+    dom.modePill.textContent = isDemo ? "DEMO DATA" : isStale ? "STALE LIVE DATA" : "LIVE DATA";
+    dom.modeText.textContent =
+      (isStale ? "[STALE FEED WARNING] " : "") +
+      (state.metadata.notice ||
+        (isDemo
+          ? "Phase 1 Schema & UI Preview — Illustrative sample records only."
+          : "Public exchange corporate disclosure feed published via MITS-EVENTS GitHub pipeline."));
+
+    dom.statusDot.className =
+      "mits-status-dot " + (isDemo || isStale ? "" : "mits-status-dot--live");
+    dom.statusLabel.textContent = isDemo
+      ? "DEMO MODE (DEV)"
+      : "LIVE (" + freshnessLabel + " • " + sourceHealthText + ")";
+
+    var eventDateDisplay =
+      state.filters.date !== "ALL"
+        ? ds.formatIstDateOnly(state.filters.date) + " (" + state.filters.date + ")"
+        : state.metadata.active_reference_date
+        ? "All Dates (Latest: " + ds.formatIstDateOnly(state.metadata.active_reference_date) + ")"
+        : "All Dates";
+    dom.tsEventDate.textContent = eventDateDisplay;
+
+    var latestPub = eng.getLatestPublishedTimestamp(
+      filteredEvents.length > 0 ? filteredEvents : state.events
+    );
+    dom.tsPublished.textContent = latestPub ? ds.formatIstDateTime(latestPub) : "DATA NOT VERIFIED";
+    dom.tsRefresh.textContent = ds.formatIstDateTime(refreshIso);
+
+    dom.footerMeta.textContent =
+      "Schema v" +
+      (state.metadata.schema_version || "1.0.0") +
+      " • " +
+      (isDemo ? "Demo Mode" : state.mode + " • " + sourceHealthText);
+  }
+
+  function renderValueOrUnverified(val) {
+    if (!val || val === "DATA NOT VERIFIED") {
+      return '<span class="mits-pill mits-pill--unverified">DATA NOT VERIFIED</span>';
+    }
+    return esc(val);
+  }
+
+  function renderSourceLink(url, sourceName, label) {
+    var safeUrl = ds.sanitizeExternalUrl(url);
+    var linkText = label || sourceName || "Original Filing";
+    if (!safeUrl) {
+      return '<span class="mits-pill mits-pill--unverified">Source URL Unavailable</span>';
+    }
+    return (
+      '<a class="mits-btn mits-btn--ghost" href="' +
+      esc(safeUrl) +
+      '" target="_blank" rel="noopener noreferrer">' +
+      esc(linkText) +
+      " ↗</a>"
+    );
+  }
+
+  function renderEventCard(ev, options) {
+    options = options || {};
+    var symBadge = ev.symbol
+      ? '<span class="mits-pill mits-pill--symbol">' + esc(ev.symbol) + "</span>"
+      : '<span class="mits-pill mits-pill--unverified">SYMBOL N/A</span>';
+    var demoBadge = ev.is_demo ? '<span class="mits-pill mits-pill--demo">DEMO</span>' : "";
+    var priClass = eng.getPriorityPillClass(ev.priority);
+    var impClass = eng.getImpactPillClass(ev.impact_classification);
+
+    var evidenceHtml = "";
+    if (options.showEvidence && Array.isArray(ev.high_priority_rationale) && ev.high_priority_rationale.length) {
+      var f = ev.facts || {};
+      evidenceHtml =
+        '<div class="mits-kv-strip">' +
+        '<div><div class="mits-kv-item__k">Deal / Order Value</div><div class="mits-kv-item__v">' +
+        renderValueOrUnverified(
+          f.order_value && f.order_value !== "Not Applicable"
+            ? f.order_value
+            : f.deal_value && f.deal_value !== "Not Applicable"
+            ? f.deal_value
+            : f.financial_exposure
+        ) +
+        "</div></div>" +
+        '<div><div class="mits-kv-item__k">Revenue / Dilution Context</div><div class="mits-kv-item__v">' +
+        renderValueOrUnverified(
+          f.equity_dilution_pct && f.equity_dilution_pct !== "Not Applicable" && f.equity_dilution_pct !== "0%"
+            ? f.equity_dilution_pct
+            : f.revenue_comparison && f.revenue_comparison !== "Not Applicable"
+            ? f.revenue_comparison
+            : f.promoter_holding_change
+        ) +
+        "</div></div>" +
+        "</div>" +
+        '<ul class="mits-evidence-list">' +
+        ev.high_priority_rationale
+          .map(function (r) {
+            return "<li>" + esc(r) + "</li>";
+          })
+          .join("") +
+        "</ul>";
+    }
+
+    return (
+      '<article class="mits-event-card">' +
+      '<div class="mits-event-card__top">' +
+      '<div class="mits-event-card__company-block">' +
+      '<div class="mits-event-card__company-row">' +
+      symBadge +
+      '<span class="mits-event-card__company">' +
+      esc(ev.company_name) +
+      "</span>" +
+      demoBadge +
+      "</div>" +
+      '<div class="mits-event-card__meta-line">' +
+      "<span>" +
+      esc(ev.sector) +
+      "</span>" +
+      "<span>•</span>" +
+      "<span>" +
+      esc(ev.event_category) +
+      "</span>" +
+      "<span>•</span>" +
+      '<span class="mits-mono">' +
+      esc(ev.exchange) +
+      "</span>" +
+      "</div>" +
+      "</div>" +
+      '<div class="mits-score-box" title="Internal deterministic priority score (not a price prediction)">' +
+      "<span>Score</span><strong>" +
+      esc(ev.priority_score) +
+      "</strong>" +
+      "</div>" +
+      "</div>" +
+      '<div class="mits-event-card__badges">' +
+      '<span class="mits-pill ' +
+      priClass +
+      '">' +
+      esc(ev.priority) +
+      "</span>" +
+      '<span class="mits-pill ' +
+      impClass +
+      '">' +
+      esc(ev.impact_classification) +
+      "</span>" +
+      "</div>" +
+      '<h3 class="mits-event-card__headline">' +
+      esc(ev.headline) +
+      "</h3>" +
+      '<p class="mits-event-card__summary">' +
+      esc(ev.summary) +
+      "</p>" +
+      evidenceHtml +
+      '<div class="mits-event-card__footer">' +
+      '<div class="mits-event-card__time mits-mono">' +
+      "Pub: " +
+      esc(ds.formatIstDateTime(ev.published_at)) +
+      "</div>" +
+      '<div class="mits-event-card__actions">' +
+      renderSourceLink(ev.source_url, ev.source_name, "Filing Source") +
+      '<button type="button" class="mits-btn mits-btn--primary" data-open-event="' +
+      esc(ev.event_id) +
+      '">View Details</button>' +
+      "</div>" +
+      "</div>" +
+      "</article>"
+    );
+  }
+
+  function renderEmptyState(title, message, showReset) {
+    return (
+      '<section class="mits-state-panel">' +
+      "<h2>" +
+      esc(title) +
+      "</h2>" +
+      "<p>" +
+      esc(message) +
+      "</p>" +
+      (showReset
+        ? '<button type="button" class="mits-btn mits-btn--primary" data-action="reset-filters">Clear Active Filters</button>'
+        : "") +
+      "</section>"
+    );
+  }
+
+  function renderSectorCards(sectorRows, maxCount) {
+    var rows = maxCount ? sectorRows.slice(0, maxCount) : sectorRows;
+    var maxEvents = Math.max.apply(
+      null,
+      rows.map(function (r) {
+        return r.totalEvents || 1;
+      })
+    );
+
+    return (
+      '<div class="mits-sector-grid">' +
+      rows
+        .map(function (sec) {
+          var pct = Math.round(((sec.totalEvents || 0) / (maxEvents || 1)) * 100);
+          var companiesText = sec.relevantCompanies.length
+            ? sec.relevantCompanies.join(", ")
+            : "No disclosures in current filter";
+          var devText = sec.majorDevelopments.length
+            ? sec.majorDevelopments
+                .map(function (d) {
+                  return esc(d.symbol) + " (" + esc(d.category) + ")";
+                })
+                .join(" • ")
+            : "No major developments";
+
+          return (
+            '<article class="mits-sector-card">' +
+            '<div class="mits-sector-card__head">' +
+            '<span class="mits-sector-card__name">' +
+            esc(sec.sector) +
+            "</span>" +
+            '<div class="mits-sector-card__counts">' +
+            "<span>" +
+            esc(sec.totalEvents) +
+            " ev</span>" +
+            '<span style="color:#fb7185">' +
+            esc(sec.highPriorityEvents) +
+            " high</span>" +
+            "</div>" +
+            "</div>" +
+            '<div class="mits-bar-track"><div class="mits-bar-fill" style="width:' +
+            pct +
+            '%"></div></div>' +
+            '<div class="mits-sector-card__body">' +
+            "<div><strong>Companies:</strong> " +
+            esc(companiesText) +
+            "</div>" +
+            "<div><strong>Key Activity:</strong> " +
+            devText +
+            "</div>" +
+            "</div>" +
+            '<div style="margin-top:auto;">' +
+            '<button type="button" class="mits-btn mits-btn--ghost" data-filter-sector="' +
+            esc(sec.sector) +
+            '">Inspect Sector Events →</button>' +
+            "</div>" +
+            "</article>"
+          );
+        })
+        .join("") +
+      "</div>"
+    );
+  }
+
+  function renderDashboardView(filteredEvents) {
+    var refDate =
+      state.filters.date !== "ALL"
+        ? state.filters.date
+        : state.metadata.active_reference_date || eng.getUniqueDates(state.events)[0];
+    var m = eng.computeDashboardMetrics(filteredEvents, refDate);
+
+    var kpiHtml =
+      '<section class="mits-section" aria-label="Intelligence Summary Metrics">' +
+      '<div class="mits-kpi-grid">' +
+      '<div class="mits-kpi-card mits-kpi-card--cyan">' +
+      '<span class="mits-kpi-card__label">Total Events (' +
+      esc(m.referenceDate ? ds.formatIstDateOnly(m.referenceDate) : "Today") +
+      ")</span>" +
+      '<span class="mits-kpi-card__value">' +
+      esc(m.totalEventsToday) +
+      "</span>" +
+      '<span class="mits-kpi-card__meta">' +
+      esc(m.totalInView) +
+      " total in active filter</span>" +
+      "</div>" +
+      '<div class="mits-kpi-card mits-kpi-card--danger">' +
+      '<span class="mits-kpi-card__label">High Impact Events</span>' +
+      '<span class="mits-kpi-card__value">' +
+      esc(m.highImpactCount) +
+      "</span>" +
+      '<span class="mits-kpi-card__meta">HIGH ATTENTION tier</span>' +
+      "</div>" +
+      '<div class="mits-kpi-card mits-kpi-card--positive">' +
+      '<span class="mits-kpi-card__label">Positive Candidates</span>' +
+      '<span class="mits-kpi-card__value">' +
+      esc(m.positiveCandidatesCount) +
+      "</span>" +
+      '<span class="mits-kpi-card__meta">Rule-based positive signal</span>' +
+      "</div>" +
+      '<div class="mits-kpi-card mits-kpi-card--warning">' +
+      '<span class="mits-kpi-card__label">Risk Alerts</span>' +
+      '<span class="mits-kpi-card__value">' +
+      esc(m.riskAlertsCount) +
+      "</span>" +
+      '<span class="mits-kpi-card__meta">Risk, Governance &amp; Dilution</span>' +
+      "</div>" +
+      '<div class="mits-kpi-card mits-kpi-card--teal">' +
+      '<span class="mits-kpi-card__label">Shareholder Events</span>' +
+      '<span class="mits-kpi-card__value">' +
+      esc(m.shareholderEventsCount) +
+      "</span>" +
+      '<span class="mits-kpi-card__meta">Buyback, Dividend, Split, Bonus</span>' +
+      "</div>" +
+      '<div class="mits-kpi-card mits-kpi-card--slate">' +
+      '<span class="mits-kpi-card__label">Active Sectors</span>' +
+      '<span class="mits-kpi-card__value">' +
+      esc(m.activeSectorsCount) +
+      "</span>" +
+      '<span class="mits-kpi-card__meta">Out of ' +
+      esc(cfg.SECTORS.length) +
+      " tracked sectors</span>" +
+      "</div>" +
+      "</div>" +
+      "</section>";
+
+    var topEvents = filteredEvents
+      .slice()
+      .sort(function (a, b) {
+        return (b.priority_score || 0) - (a.priority_score || 0);
+      })
+      .slice(0, 6);
+
+    var eventsSectionHtml =
+      '<section class="mits-section">' +
+      '<div class="mits-section-header">' +
+      "<div>" +
+      '<h2 class="mits-section-title">Today\'s Important Events</h2>' +
+      '<p class="mits-section-subtitle">Ranked by transparent rule-based materiality score with original filing source links.</p>' +
+      "</div>" +
+      '<button type="button" class="mits-btn mits-btn--ghost" data-nav-jump="events">View All Corporate Events →</button>' +
+      "</div>" +
+      (topEvents.length
+        ? '<div class="mits-cards-grid">' +
+          topEvents
+            .map(function (ev) {
+              return renderEventCard(ev, { showEvidence: false });
+            })
+            .join("") +
+          "</div>"
+        : renderEmptyState(
+            "No Matching Events",
+            "No corporate events match your current search or filter criteria.",
+            true
+          )) +
+      "</section>";
+
+    var legendHtml =
+      '<section class="mits-section">' +
+      '<div class="mits-legend-box">' +
+      "<div>" +
+      '<h3 class="mits-legend-group__title">Event Priority Categories (Internal Classification)</h3>' +
+      '<div class="mits-legend-pills">' +
+      cfg.PRIORITIES.map(function (p) {
+        return '<span class="mits-pill ' + eng.getPriorityPillClass(p) + '">' + esc(p) + "</span>";
+      }).join("") +
+      "</div>" +
+      '<p class="mits-disclaimer-note">Priority labels measure disclosure materiality, not guaranteed stock-price movement.</p>' +
+      "</div>" +
+      "<div>" +
+      '<h3 class="mits-legend-group__title">Market Impact Classification Taxonomy</h3>' +
+      '<div class="mits-legend-pills">' +
+      cfg.IMPACT_CLASSIFICATIONS.map(function (c) {
+        return '<span class="mits-pill ' + eng.getImpactPillClass(c) + '">' + esc(c) + "</span>";
+      }).join("") +
+      "</div>" +
+      '<p class="mits-disclaimer-note">Unclear or balanced disclosures remain MIXED IMPACT or INFORMATIONAL.</p>' +
+      "</div>" +
+      "</div>" +
+      "</section>";
+
+    var sectorRows = eng.computeSectorIntelligence(filteredEvents, cfg.SECTORS);
+    var sectorSectionHtml =
+      '<section class="mits-section">' +
+      '<div class="mits-section-header">' +
+      "<div>" +
+      '<h2 class="mits-section-title">Sector Intelligence Snapshot</h2>' +
+      '<p class="mits-section-subtitle">Event concentration across NSE/BSE sectors (disclosure volume only; no price-return claims).</p>' +
+      "</div>" +
+      '<button type="button" class="mits-btn mits-btn--ghost" data-nav-jump="sectors">Open Full Sector Matrix →</button>' +
+      "</div>" +
+      renderSectorCards(sectorRows, 8) +
+      "</section>";
+
+    return kpiHtml + eventsSectionHtml + legendHtml + sectorSectionHtml;
+  }
+
+  function renderAllEventsView(filteredEvents) {
+    var uniqueCompanies = [];
+    var companySet = {};
+    state.events.forEach(function (ev) {
+      if (ev.company_name && !companySet[ev.company_name]) {
+        companySet[ev.company_name] = true;
+        uniqueCompanies.push(ev.company_name);
+      }
+    });
+    uniqueCompanies.sort();
+
+    var filtersHtml =
+      '<section class="mits-filter-panel">' +
+      '<div class="mits-filter-panel__head">' +
+      "<div>" +
+      '<h2 class="mits-section-title" style="font-size:14px;">All Corporate Events (' +
+      esc(filteredEvents.length) +
+      ")</h2>" +
+      '<p class="mits-section-subtitle">29 expandable disclosure categories • Cross-exchange deduplicated view</p>' +
+      "</div>" +
+      '<div style="display:flex;gap:8px;flex-wrap:wrap;">' +
+      '<button type="button" class="mits-btn mits-btn--ghost mits-filter-toggle" data-action="toggle-filters">' +
+      (state.mobileFiltersExpanded ? "Hide Filters ▲" : "Filters ▼") +
+      "</button>" +
+      '<button type="button" class="mits-btn mits-btn--ghost" data-action="reset-filters">Reset</button>' +
+      "</div>" +
+      "</div>" +
+      '<div class="mits-filter-grid ' +
+      (state.mobileFiltersExpanded ? "" : "is-collapsed") +
+      '">' +
+      '<div class="mits-field"><label for="f-company">Company</label><select id="f-company" class="mits-select" data-filter="company"><option value="ALL">All Companies</option>' +
+      uniqueCompanies
+        .map(function (c) {
+          return (
+            '<option value="' +
+            esc(c) +
+            '"' +
+            (state.filters.company === c ? " selected" : "") +
+            ">" +
+            esc(c) +
+            "</option>"
+          );
+        })
+        .join("") +
+      "</select></div>" +
+      '<div class="mits-field"><label for="f-symbol">Stock Symbol</label><input id="f-symbol" type="text" class="mits-input" data-filter="symbol" placeholder="e.g. LT, DIXON" value="' +
+      esc(state.filters.symbol) +
+      '" /></div>' +
+      '<div class="mits-field"><label for="f-sector">Sector</label><select id="f-sector" class="mits-select" data-filter="sector"><option value="ALL">All Sectors</option>' +
+      cfg.SECTORS.map(function (s) {
+        return (
+          '<option value="' +
+          esc(s) +
+          '"' +
+          (state.filters.sector === s ? " selected" : "") +
+          ">" +
+          esc(s) +
+          "</option>"
+        );
+      }).join("") +
+      "</select></div>" +
+      '<div class="mits-field"><label for="f-priority">Priority</label><select id="f-priority" class="mits-select" data-filter="priority"><option value="ALL">All Priorities</option>' +
+      cfg.PRIORITIES.map(function (p) {
+        return (
+          '<option value="' +
+          esc(p) +
+          '"' +
+          (state.filters.priority === p ? " selected" : "") +
+          ">" +
+          esc(p) +
+          "</option>"
+        );
+      }).join("") +
+      "</select></div>" +
+      '<div class="mits-field"><label for="f-impact">Impact Classification</label><select id="f-impact" class="mits-select" data-filter="impact"><option value="ALL">All Classifications</option>' +
+      cfg.IMPACT_CLASSIFICATIONS.map(function (i) {
+        return (
+          '<option value="' +
+          esc(i) +
+          '"' +
+          (state.filters.impact === i ? " selected" : "") +
+          ">" +
+          esc(i) +
+          "</option>"
+        );
+      }).join("") +
+      "</select></div>" +
+      '<div class="mits-field"><label for="f-exchange">Exchange</label><select id="f-exchange" class="mits-select" data-filter="exchange"><option value="ALL">All Exchanges</option>' +
+      cfg.EXCHANGES.map(function (x) {
+        return (
+          '<option value="' +
+          esc(x) +
+          '"' +
+          (state.filters.exchange === x ? " selected" : "") +
+          ">" +
+          esc(x) +
+          "</option>"
+        );
+      }).join("") +
+      "</select></div>" +
+      '<div class="mits-field"><label for="f-date">Date</label><select id="f-date" class="mits-select" data-filter="date"><option value="ALL">All Dates</option>' +
+      eng.getUniqueDates(state.events)
+        .map(function (d) {
+          return (
+            '<option value="' +
+            esc(d) +
+            '"' +
+            (state.filters.date === d ? " selected" : "") +
+            ">" +
+            esc(d) +
+            "</option>"
+          );
+        })
+        .join("") +
+      "</select></div>" +
+      '<div class="mits-field"><label for="f-category">Event Category</label><select id="f-category" class="mits-select" data-filter="category"><option value="ALL">All Categories</option>' +
+      cfg.EVENT_CATEGORIES.map(function (cat) {
+        return (
+          '<option value="' +
+          esc(cat) +
+          '"' +
+          (state.filters.category === cat ? " selected" : "") +
+          ">" +
+          esc(cat) +
+          "</option>"
+        );
+      }).join("") +
+      "</select></div>" +
+      "</div>" +
+      "</section>";
+
+    if (!filteredEvents.length) {
+      return (
+        filtersHtml +
+        renderEmptyState(
+          "No Corporate Events Found",
+          "Try clearing one or more filters to view all sample corporate disclosures.",
+          true
+        )
+      );
+    }
+
+    var tableRowsHtml = filteredEvents
+      .map(function (ev) {
+        return (
+          "<tr>" +
+          '<td class="mits-mono">' +
+          esc(ev.event_date) +
+          '<div style="font-size:11px;color:#64748b;">' +
+          esc(ds.formatIstDateTime(ev.published_at)) +
+          "</div></td>" +
+          "<td><strong>" +
+          esc(ev.symbol || "N/A") +
+          '</strong><div style="font-size:12px;color:#94a3b8;">' +
+          esc(ev.company_name) +
+          "</div></td>" +
+          "<td>" +
+          esc(ev.sector) +
+          '<div style="font-size:11px;color:#64748b;">' +
+          esc(ev.exchange) +
+          "</div></td>" +
+          "<td><div>" +
+          esc(ev.event_category) +
+          '</div><div style="font-size:12px;color:#cbd5e1;margin-top:3px;">' +
+          esc(ev.headline) +
+          "</div></td>" +
+          '<td><span class="mits-pill ' +
+          eng.getPriorityPillClass(ev.priority) +
+          '">' +
+          esc(ev.priority) +
+          '</span><div class="mits-mono" style="font-size:11px;margin-top:4px;color:#94a3b8;">Score: ' +
+          esc(ev.priority_score) +
+          "</div></td>" +
+          '<td><span class="mits-pill ' +
+          eng.getImpactPillClass(ev.impact_classification) +
+          '">' +
+          esc(ev.impact_classification) +
+          "</span></td>" +
+          '<td style="white-space:nowrap;"><div style="display:flex;gap:6px;">' +
+          renderSourceLink(ev.source_url, ev.source_name, "Source") +
+          '<button type="button" class="mits-btn mits-btn--primary" data-open-event="' +
+          esc(ev.event_id) +
+          '">Details</button>' +
+          "</div></td>" +
+          "</tr>"
+        );
+      })
+      .join("");
+
+    var mobileCardsHtml = filteredEvents
+      .map(function (ev) {
+        return renderEventCard(ev, { showEvidence: false });
+      })
+      .join("");
+
+    return (
+      filtersHtml +
+      '<div class="mits-table-wrap">' +
+      '<table class="mits-table">' +
+      "<thead><tr>" +
+      "<th>Date / Published (IST)</th>" +
+      "<th>Symbol &amp; Company</th>" +
+      "<th>Sector / Exch</th>" +
+      "<th>Category &amp; Headline</th>" +
+      "<th>Priority</th>" +
+      "<th>Impact</th>" +
+      "<th>Actions</th>" +
+      "</tr></thead>" +
+      "<tbody>" +
+      tableRowsHtml +
+      "</tbody>" +
+      "</table>" +
+      "</div>" +
+      '<div class="mits-mobile-list">' +
+      mobileCardsHtml +
+      "</div>"
+    );
+  }
+
+  function renderHighImpactView(filteredEvents) {
+    var highEvents = filteredEvents
+      .filter(function (ev) {
+        return ev.priority === "HIGH ATTENTION";
+      })
+      .sort(function (a, b) {
+        return (b.priority_score || 0) - (a.priority_score || 0);
+      });
+
+    var headerHtml =
+      '<section class="mits-section">' +
+      '<div class="mits-section-header">' +
+      "<div>" +
+      '<h2 class="mits-section-title">High Impact Events — Evidence &amp; Rationale</h2>' +
+      '<p class="mits-section-subtitle">Events are escalated only on verified quantitative or governance triggers — never on headline wording alone. Missing inputs show DATA NOT VERIFIED.</p>' +
+      "</div>" +
+      "</div>";
+
+    if (!highEvents.length) {
+      return (
+        headerHtml +
+        renderEmptyState(
+          "No High Attention Events in Current Filter",
+          "Adjust your search, date, or category filters to inspect high-priority disclosures.",
+          true
+        ) +
+        "</section>"
+      );
+    }
+
+    return (
+      headerHtml +
+      '<div class="mits-cards-grid">' +
+      highEvents
+        .map(function (ev) {
+          return renderEventCard(ev, { showEvidence: true });
+        })
+        .join("") +
+      "</div></section>"
+    );
+  }
+
+  function renderSectorsView(filteredEvents) {
+    var sectorRows = eng.computeSectorIntelligence(filteredEvents, cfg.SECTORS);
+    return (
+      '<section class="mits-section">' +
+      '<div class="mits-section-header">' +
+      "<div>" +
+      '<h2 class="mits-section-title">Sector Intelligence Matrix (' +
+      esc(cfg.SECTORS.length) +
+      " Sectors)</h2>" +
+      '<p class="mits-section-subtitle">Tracks announcement density, high-priority filings, and active companies per sector without unverified performance claims.</p>' +
+      "</div>" +
+      "</div>" +
+      renderSectorCards(sectorRows) +
+      "</section>"
+    );
+  }
+
+  function renderSourcesView() {
+    var headerHtml =
+      '<section class="mits-section">' +
+      '<div class="mits-section-header">' +
+      "<div>" +
+      '<h2 class="mits-section-title">Source Monitoring &amp; Phase 2 Readiness</h2>' +
+      '<p class="mits-section-subtitle">Phase 1 intentionally keeps all planned public sources as NOT CHECKED. No live scraping or anti-bot bypass is active.</p>' +
+      "</div>" +
+      "</div>";
+
+    if (!state.sources.length) {
+      return headerHtml + renderEmptyState("No Sources Configured", "Source registry returned 0 entries.", false) + "</section>";
+    }
+
+    return (
+      headerHtml +
+      '<div class="mits-source-grid">' +
+      state.sources
+        .map(function (src) {
+          var statusClass = eng.getSourceStatusPillClass(src.accessibility_status);
+          return (
+            '<article class="mits-source-card">' +
+            '<div class="mits-source-card__head">' +
+            "<div>" +
+            '<h3 class="mits-source-card__title">' +
+            esc(src.source_name) +
+            "</h3>" +
+            '<div class="mits-source-card__type">' +
+            esc(src.source_type) +
+            "</div>" +
+            "</div>" +
+            '<span class="mits-pill ' +
+            statusClass +
+            '">' +
+            esc(src.accessibility_status) +
+            "</span>" +
+            "</div>" +
+            '<div class="mits-source-meta">' +
+            '<div><div class="mits-kv-item__k">Last Successful Fetch</div><div class="mits-mono">' +
+            esc(src.last_successful_fetch ? ds.formatIstDateTime(src.last_successful_fetch) : "Not run") +
+            "</div></div>" +
+            '<div><div class="mits-kv-item__k">Latest Pub Detected</div><div class="mits-mono">' +
+            esc(src.latest_publication_detected ? ds.formatIstDateTime(src.latest_publication_detected) : "Not checked") +
+            "</div></div>" +
+            '<div><div class="mits-kv-item__k">Retrieved / Eligible / Held</div><div class="mits-mono">' +
+            esc(src.records_retrieved != null ? src.records_retrieved : src.records_collected) +
+            " / " +
+            esc(src.records_accepted != null ? src.records_accepted : "—") +
+            " / " +
+            esc(src.records_rejected != null ? src.records_rejected : "—") +
+            "</div></div>" +
+            '<div><div class="mits-kv-item__k">Run Status / Error</div><div class="mits-mono">' +
+            esc((src.current_run_status || "—") + " (" + (src.error_status || "NONE") + ")") +
+            "</div></div>" +
+            "</div>" +
+            '<div style="font-size:12px;color:#94a3b8;"><strong>Last Error:</strong> ' +
+            esc(src.last_error_message || "None") +
+            "</div>" +
+            '<div style="font-size:12px;color:#cbd5e1;"><strong>Phase 2 Gate:</strong> ' +
+            esc(src.phase2_verification_notes) +
+            "</div>" +
+            '<div style="margin-top:auto;">' +
+            renderSourceLink(src.official_url, src.source_name, "Official Portal") +
+            "</div>" +
+            "</article>"
+          );
+        })
+        .join("") +
+      "</div></section>"
+    );
+  }
+
+  function render() {
+    var filtered = eng.filterEvents(state.events, state.filters);
+    updateHeaderTelemetry(filtered);
+
+    var html = "";
+    if (state.activeView === "dashboard") {
+      html = renderDashboardView(filtered);
+    } else if (state.activeView === "events") {
+      html = renderAllEventsView(filtered);
+    } else if (state.activeView === "high-impact") {
+      html = renderHighImpactView(filtered);
+    } else if (state.activeView === "sectors") {
+      html = renderSectorsView(filtered);
+    } else if (state.activeView === "sources") {
+      html = renderSourcesView();
+    }
+
+    dom.viewRoot.innerHTML = html;
+  }
+
+  function openEventModal(eventId) {
+    var ev = null;
+    for (var i = 0; i < state.events.length; i++) {
+      if (state.events[i].event_id === eventId) {
+        ev = state.events[i];
+        break;
+      }
+    }
+    if (!ev) return;
+    state.selectedEventId = eventId;
+
+    var f = ev.facts || {};
+    var cp = ev.company_profile || {};
+    var interp = ev.interpretation || {};
+
+    dom.modalBadges.innerHTML =
+      (ev.is_demo ? '<span class="mits-pill mits-pill--demo">DEMO RECORD</span>' : "") +
+      (ev.symbol ? '<span class="mits-pill mits-pill--symbol">' + esc(ev.symbol) + "</span>" : "") +
+      '<span class="mits-pill ' +
+      eng.getPriorityPillClass(ev.priority) +
+      '">' +
+      esc(ev.priority) +
+      " (" +
+      esc(ev.priority_score) +
+      "/100)</span>" +
+      '<span class="mits-pill ' +
+      eng.getImpactPillClass(ev.impact_classification) +
+      '">' +
+      esc(ev.impact_classification) +
+      "</span>";
+
+    dom.modalTitle.textContent = ev.headline || "Corporate Event Details";
+    dom.modalSubtitle.textContent =
+      (ev.company_name || "") +
+      " • " +
+      (ev.sector || "") +
+      " • " +
+      (ev.event_category || "") +
+      " • Event ID: " +
+      ev.event_id;
+
+    var profileStr = cp.industry
+      ? cp.industry + " (" + (cp.market_cap_tier || "Tier N/A") + ", " + (cp.listing_exchange || ev.exchange) + ")"
+      : "DATA NOT VERIFIED";
+
+    var factsSection =
+      '<section class="mits-detail-block mits-detail-block--facts">' +
+      '<h3 class="mits-detail-block__title">1. FACTS FROM SOURCE</h3>' +
+      '<div class="mits-detail-grid">' +
+      '<div class="mits-detail-pair"><div class="mits-detail-pair__k">Company Profile</div><div class="mits-detail-pair__v">' +
+      renderValueOrUnverified(profileStr) +
+      "</div></div>" +
+      '<div class="mits-detail-pair"><div class="mits-detail-pair__k">Source Exchange &amp; Feed</div><div class="mits-detail-pair__v">' +
+      esc(ev.exchange) +
+      " — " +
+      esc(ev.source_name) +
+      "</div></div>" +
+      '<div class="mits-detail-pair"><div class="mits-detail-pair__k">Event Date / Published (IST)</div><div class="mits-detail-pair__v mits-mono">' +
+      esc(ev.event_date) +
+      " / " +
+      esc(ds.formatIstDateTime(ev.published_at)) +
+      "</div></div>" +
+      '<div class="mits-detail-pair"><div class="mits-detail-pair__k">Verification Status</div><div class="mits-detail-pair__v mits-mono">' +
+      esc(ev.data_verification_status) +
+      "</div></div>" +
+      '<div class="mits-detail-pair"><div class="mits-detail-pair__k">Deal / Order Value</div><div class="mits-detail-pair__v">' +
+      renderValueOrUnverified(
+        f.order_value && f.order_value !== "Not Applicable" ? f.order_value : f.deal_value
+      ) +
+      "</div></div>" +
+      '<div class="mits-detail-pair"><div class="mits-detail-pair__k">Relevant Financial Context</div><div class="mits-detail-pair__v">' +
+      renderValueOrUnverified(f.revenue_comparison || f.financial_exposure) +
+      "</div></div>" +
+      '<div class="mits-detail-pair"><div class="mits-detail-pair__k">Equity Dilution / Promoter Δ</div><div class="mits-detail-pair__v">' +
+      renderValueOrUnverified(
+        f.equity_dilution_pct && f.equity_dilution_pct !== "Not Applicable"
+          ? f.equity_dilution_pct
+          : f.promoter_holding_change
+      ) +
+      "</div></div>" +
+      '<div class="mits-detail-pair"><div class="mits-detail-pair__k">Original Filing Link</div><div class="mits-detail-pair__v">' +
+      renderSourceLink(ev.source_url, ev.source_name, "Open Official Exchange Portal") +
+      "</div></div>" +
+      "</div>" +
+      '<div class="mits-verbatim-box"><strong>Original Announcement Text:</strong><br/>' +
+      esc(ev.original_announcement) +
+      "</div>" +
+      (Array.isArray(f.extracted_points) && f.extracted_points.length
+        ? '<div style="margin-top:10px;"><strong style="font-size:12px;">Important Extracted Facts:</strong><ul class="mits-list-clean">' +
+          f.extracted_points
+            .map(function (pt) {
+              return "<li>" + esc(pt) + "</li>";
+            })
+            .join("") +
+          "</ul></div>"
+        : "") +
+      "</section>";
+
+    var interpSection =
+      '<section class="mits-detail-block mits-detail-block--interpretation">' +
+      '<h3 class="mits-detail-block__title">2. RULE-BASED INTERPRETATION (NON-ADVISORY)</h3>' +
+      '<p style="margin:0 0 10px 0;font-size:12px;color:#94a3b8;"><strong>Methodology:</strong> ' +
+      esc(interp.methodology || "MITS Deterministic Rule Engine") +
+      "</p>" +
+      '<div class="mits-detail-grid">' +
+      (Array.isArray(interp.rule_inputs)
+        ? interp.rule_inputs
+            .map(function (inp) {
+              return (
+                '<div class="mits-detail-pair"><div class="mits-detail-pair__k">' +
+                esc(inp.label) +
+                '</div><div class="mits-detail-pair__v">' +
+                (inp.status === "UNVERIFIED"
+                  ? '<span class="mits-pill mits-pill--unverified">' + esc(inp.value) + "</span>"
+                  : esc(inp.value)) +
+                "</div></div>"
+              );
+            })
+            .join("")
+        : "") +
+      "</div>" +
+      '<p style="margin:10px 0;font-size:13px;color:#cbd5e1;">' +
+      esc(interp.rule_notes || ev.summary) +
+      "</p>" +
+      '<div class="mits-detail-grid">' +
+      '<div class="mits-detail-pair"><div class="mits-detail-pair__k">Potential Positive Factors</div><ul class="mits-list-clean">' +
+      (ev.positive_factors || []).map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") +
+      "</ul></div>" +
+      '<div class="mits-detail-pair"><div class="mits-detail-pair__k">Potential Risk Factors</div><ul class="mits-list-clean">' +
+      (ev.risk_factors || []).map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") +
+      "</ul></div>" +
+      "</div>" +
+      '<div style="margin-top:10px;"><strong style="font-size:12px;">What Investors Should Monitor:</strong><ul class="mits-list-clean">' +
+      (interp.what_to_monitor || []).map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") +
+      "</ul></div>" +
+      '<p class="mits-disclaimer-note">Notice: MITS Corporate Intelligence provides rule-based disclosure analysis only and does NOT issue BUY or SELL recommendations.</p>' +
+      "</section>";
+
+    var unverifiedList = Array.isArray(ev.unverified_fields) ? ev.unverified_fields : [];
+    var unverifiedSection =
+      '<section class="mits-detail-block mits-detail-block--unverified">' +
+      '<h3 class="mits-detail-block__title">3. DATA NOT VERIFIED</h3>' +
+      (unverifiedList.length
+        ? '<ul class="mits-list-clean">' +
+          unverifiedList
+            .map(function (u) {
+              return "<li>" + esc(u) + ' — <span class="mits-pill mits-pill--unverified">DATA NOT VERIFIED</span></li>';
+            })
+            .join("") +
+          "</ul>"
+        : '<p style="margin:0;font-size:12px;color:#94a3b8;">All core schema fields for this demo record are populated.</p>') +
+      "</section>";
+
+    dom.modalBody.innerHTML = factsSection + interpSection + unverifiedSection;
+    dom.modalBackdrop.hidden = false;
+    document.body.style.overflow = "hidden";
+    if (global.location.hash !== "#event/" + eventId) {
+      try {
+        global.history.replaceState(null, "", "#event/" + encodeURIComponent(eventId));
+      } catch (e) {}
+    }
+  }
+
+  function closeEventModal() {
+    dom.modalBackdrop.hidden = true;
+    state.selectedEventId = null;
+    document.body.style.overflow = "";
+    if (global.location.hash && global.location.hash.indexOf("#event/") === 0) {
+      try {
+        global.history.replaceState(null, "", global.location.pathname + global.location.search);
+      } catch (e) {}
+    }
+  }
+
+  function switchView(viewName) {
+    state.activeView = viewName;
+    var tabs = document.querySelectorAll("#mits-events-app .mits-nav__tab");
+    Array.prototype.forEach.call(tabs, function (btn) {
+      if (btn.getAttribute("data-view") === viewName) {
+        btn.classList.add("is-active");
+      } else {
+        btn.classList.remove("is-active");
+      }
+    });
+    render();
+  }
+
+  function resetAllFilters() {
+    state.filters = {
+      search: "",
+      date: "ALL",
+      category: "ALL",
+      sector: "ALL",
+      priority: "ALL",
+      impact: "ALL",
+      exchange: "ALL",
+      company: "ALL",
+      symbol: ""
+    };
+    dom.globalSearch.value = "";
+    dom.globalDate.value = "ALL";
+    dom.globalCategory.value = "ALL";
+    render();
+  }
+
+  function setLoading(isLoading) {
+    dom.loading.hidden = !isLoading;
+    dom.error.hidden = true;
+    dom.viewRoot.hidden = isLoading;
+    if (isLoading) {
+      dom.refreshIcon.classList.add("is-spinning");
+      dom.refreshText.textContent = "Loading…";
+    } else {
+      dom.refreshIcon.classList.remove("is-spinning");
+      dom.refreshText.textContent = "Refresh";
+    }
+  }
+
+  function loadData() {
+    setLoading(true);
+    ds.loadIntelligenceBundle(cfg)
+      .then(function (bundle) {
+        state.mode = bundle.mode;
+        state.manifest = bundle.manifestPayload || null;
+        state.summary = bundle.summaryPayload || null;
+        state.metadata = bundle.eventsPayload;
+        state.events = bundle.eventsPayload.events || [];
+        state.sources = (bundle.sourcesPayload && bundle.sourcesPayload.sources) || [];
+        populateGlobalSelects();
+        setLoading(false);
+        render();
+
+        if (global.location.hash && global.location.hash.indexOf("#event/") === 0) {
+          var idFromHash = decodeURIComponent(global.location.hash.replace("#event/", ""));
+          openEventModal(idFromHash);
+        }
+      })
+      .catch(function (err) {
+        setLoading(false);
+        dom.viewRoot.hidden = true;
+        dom.error.hidden = false;
+        dom.statusDot.className = "mits-status-dot mits-status-dot--error";
+        dom.statusLabel.textContent = "FEED ERROR";
+        dom.errorMsg.textContent =
+          (err && err.message ? err.message : "Failed to load corporate intelligence JSON.") +
+          " Note: If previewing frontend/index.html directly over file://, serve via `python -m http.server` or use frontend/wordpress/mits-events-embed.html.";
+      });
+  }
+
+  function bindEvents() {
+    document.addEventListener("click", function (e) {
+      var tab = e.target.closest("[data-view]");
+      if (tab) {
+        switchView(tab.getAttribute("data-view"));
+        return;
+      }
+
+      var navJump = e.target.closest("[data-nav-jump]");
+      if (navJump) {
+        switchView(navJump.getAttribute("data-nav-jump"));
+        return;
+      }
+
+      var openBtn = e.target.closest("[data-open-event]");
+      if (openBtn) {
+        openEventModal(openBtn.getAttribute("data-open-event"));
+        return;
+      }
+
+      var secBtn = e.target.closest("[data-filter-sector]");
+      if (secBtn) {
+        state.filters.sector = secBtn.getAttribute("data-filter-sector");
+        switchView("events");
+        return;
+      }
+
+      var actionEl = e.target.closest("[data-action]");
+      if (actionEl) {
+        var action = actionEl.getAttribute("data-action");
+        if (action === "reset-filters") {
+          resetAllFilters();
+        } else if (action === "toggle-filters") {
+          state.mobileFiltersExpanded = !state.mobileFiltersExpanded;
+          render();
+        }
+      }
+    });
+
+    dom.viewRoot.addEventListener("change", function (e) {
+      var filterKey = e.target.getAttribute("data-filter");
+      if (!filterKey) return;
+      state.filters[filterKey] = e.target.value;
+      if (filterKey === "date") dom.globalDate.value = e.target.value;
+      if (filterKey === "category") dom.globalCategory.value = e.target.value;
+      render();
+    });
+
+    dom.viewRoot.addEventListener("input", function (e) {
+      var filterKey = e.target.getAttribute("data-filter");
+      if (filterKey === "symbol") {
+        state.filters.symbol = e.target.value;
+        render();
+        var input = document.getElementById("f-symbol");
+        if (input) {
+          input.focus();
+          input.setSelectionRange(input.value.length, input.value.length);
+        }
+      }
+    });
+
+    dom.globalSearch.addEventListener("input", function (e) {
+      state.filters.search = e.target.value;
+      render();
+    });
+
+    dom.globalDate.addEventListener("change", function (e) {
+      state.filters.date = e.target.value;
+      render();
+    });
+
+    dom.globalCategory.addEventListener("change", function (e) {
+      state.filters.category = e.target.value;
+      render();
+    });
+
+    dom.refreshBtn.addEventListener("click", loadData);
+    dom.retryBtn.addEventListener("click", loadData);
+    dom.modalClose.addEventListener("click", closeEventModal);
+    dom.modalBackdrop.addEventListener("click", function (e) {
+      if (e.target === dom.modalBackdrop) closeEventModal();
+    });
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && !dom.modalBackdrop.hidden) {
+        closeEventModal();
+      }
+    });
+  }
+
+  function init() {
+    cacheDom();
+    bindEvents();
+    loadData();
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", init);
+  } else {
+    init();
+  }
+})(window);
+
+</script>

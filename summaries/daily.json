@@ -1,0 +1,103 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_mode": "LIVE",
+  "last_updated": "2026-12-11T09:40:16+05:30",
+  "active_reference_date": "2026-12-11",
+  "rolling_window_totals": {
+    "total_events": 18,
+    "high_attention": 0,
+    "important": 1,
+    "positive_candidates": 0,
+    "negative_risks": 1,
+    "dilution_checks": 0,
+    "governance_alerts": 0,
+    "shareholder_events": 0,
+    "by_priority": {
+      "LOW PRIORITY": 9,
+      "MODERATE": 8,
+      "IMPORTANT": 1
+    },
+    "by_impact": {
+      "INFORMATIONAL": 17,
+      "NEGATIVE RISK": 1
+    },
+    "by_sector": {
+      "Others": 16,
+      "Infrastructure": 1,
+      "FMCG": 1
+    },
+    "top_important_event_ids": [
+      "MITS-EVT-20261210-ORIENTALTL-CDF3398D",
+      "MITS-EVT-20261211-501261-37D9C536",
+      "MITS-EVT-20261211-544611-40623B93",
+      "MITS-EVT-20261211-530979-B0478212",
+      "MITS-EVT-20261211-PATELENG-6B6A1D46",
+      "MITS-EVT-20261211-PATELENG-13839309",
+      "MITS-EVT-20261211-DIGISPICE-11924209",
+      "MITS-EVT-20261211-ARIS-BFC3ECED",
+      "MITS-EVT-20261210-ORIENTALTL-2FA7E918",
+      "MITS-EVT-20261211-INDPRUD-46EDFCE6"
+    ]
+  },
+  "summaries_by_date": {
+    "2026-12-11": {
+      "total_events": 16,
+      "high_attention": 0,
+      "important": 0,
+      "positive_candidates": 0,
+      "negative_risks": 0,
+      "dilution_checks": 0,
+      "governance_alerts": 0,
+      "shareholder_events": 0,
+      "by_priority": {
+        "LOW PRIORITY": 9,
+        "MODERATE": 7
+      },
+      "by_impact": {
+        "INFORMATIONAL": 16
+      },
+      "by_sector": {
+        "Others": 14,
+        "Infrastructure": 1,
+        "FMCG": 1
+      },
+      "top_important_event_ids": [
+        "MITS-EVT-20261211-501261-37D9C536",
+        "MITS-EVT-20261211-544611-40623B93",
+        "MITS-EVT-20261211-530979-B0478212",
+        "MITS-EVT-20261211-PATELENG-6B6A1D46",
+        "MITS-EVT-20261211-PATELENG-13839309",
+        "MITS-EVT-20261211-DIGISPICE-11924209",
+        "MITS-EVT-20261211-ARIS-BFC3ECED",
+        "MITS-EVT-20261211-INDPRUD-46EDFCE6",
+        "MITS-EVT-20261211-PATELENG-45FC1215",
+        "MITS-EVT-20261211-PATELENG-F89D291E"
+      ]
+    },
+    "2026-12-10": {
+      "total_events": 2,
+      "high_attention": 0,
+      "important": 1,
+      "positive_candidates": 0,
+      "negative_risks": 1,
+      "dilution_checks": 0,
+      "governance_alerts": 0,
+      "shareholder_events": 0,
+      "by_priority": {
+        "IMPORTANT": 1,
+        "MODERATE": 1
+      },
+      "by_impact": {
+        "NEGATIVE RISK": 1,
+        "INFORMATIONAL": 1
+      },
+      "by_sector": {
+        "Others": 2
+      },
+      "top_important_event_ids": [
+        "MITS-EVT-20261210-ORIENTALTL-CDF3398D",
+        "MITS-EVT-20261210-ORIENTALTL-2FA7E918"
+      ]
+    }
+  }
+}

@@ -1,0 +1,1270 @@
+/* ==========================================================================
+   MITS CORPORATE INTELLIGENCE — Institutional Dark Fintech Terminal
+   Scoped under #mits-events-app for safe standalone & WordPress embedding.
+   ========================================================================== */
+
+#mits-events-app {
+  --bg-canvas: #06090f;
+  --bg-surface: #0b111c;
+  --bg-elevated: #101827;
+  --bg-hover: #162235;
+  --bg-input: #080d16;
+  --border-subtle: #1e293b;
+  --border-strong: #2d3e57;
+  --text-primary: #f1f5f9;
+  --text-secondary: #94a3b8;
+  --text-muted: #64748b;
+
+  --accent-cyan: #38bdf8;
+  --accent-emerald: #10b981;
+  --accent-amber: #f59e0b;
+  --accent-rose: #f43f5e;
+  --accent-red: #ef4444;
+  --accent-orange: #f97316;
+  --accent-violet: #a855f7;
+  --accent-teal: #06b6d4;
+  --accent-gold: #eab308;
+
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 12px;
+
+  font-family: var(--font-sans);
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  line-height: 1.5;
+  font-size: 14px;
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+  box-sizing: border-box;
+  overflow-x: hidden;
+}
+
+#mits-events-app *,
+#mits-events-app *::before,
+#mits-events-app *::after {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background-color: #06090f;
+  overflow-x: hidden;
+}
+
+#mits-events-app .mits-mono {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+#mits-events-app .mits-sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+#mits-events-app .mits-container {
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+/* Banner */
+#mits-events-app .mits-banner {
+  background: rgba(245, 158, 11, 0.1);
+  border-bottom: 1px solid rgba(245, 158, 11, 0.35);
+  padding: 8px 0;
+  font-size: 12px;
+}
+
+#mits-events-app .mits-banner--live {
+  background: rgba(16, 185, 129, 0.08);
+  border-bottom-color: rgba(16, 185, 129, 0.3);
+}
+
+#mits-events-app .mits-banner__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+#mits-events-app .mits-banner__left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  min-width: 0;
+}
+
+#mits-events-app .mits-banner__text {
+  color: #fde68a;
+}
+
+#mits-events-app .mits-banner--live .mits-banner__text {
+  color: #a7f3d0;
+}
+
+#mits-events-app .mits-banner__tag {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--text-secondary);
+  white-space: nowrap;
+}
+
+/* Header */
+#mits-events-app .mits-header {
+  background: var(--bg-surface);
+  border-bottom: 1px solid var(--border-subtle);
+  padding: 16px 0 0 0;
+}
+
+#mits-events-app .mits-header__top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+#mits-events-app .mits-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+
+#mits-events-app .mits-brand__logo {
+  flex-shrink: 0;
+  border-radius: 8px;
+}
+
+#mits-events-app .mits-brand__eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent-cyan);
+  font-weight: 600;
+}
+
+#mits-events-app .mits-brand__tagline {
+  color: var(--text-secondary);
+  font-weight: 500;
+}
+
+#mits-events-app .mits-brand__title {
+  margin: 2px 0 0 0;
+  font-size: 19px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  color: var(--text-primary);
+  line-height: 1.25;
+}
+
+#mits-events-app .mits-header__telemetry {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+#mits-events-app .mits-telemetry-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  padding: 6px 10px;
+  font-size: 12px;
+}
+
+#mits-events-app .mits-telemetry-chip__label {
+  color: var(--text-secondary);
+}
+
+#mits-events-app .mits-status-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--accent-amber);
+  box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.2);
+}
+
+#mits-events-app .mits-status-dot--live {
+  background: var(--accent-emerald);
+  box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.2);
+}
+
+#mits-events-app .mits-status-dot--error {
+  background: var(--accent-red);
+  box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.2);
+}
+
+/* IST Timestamp Bar */
+#mits-events-app .mits-timestamps {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 8px;
+  margin-top: 14px;
+  padding: 10px 12px;
+  background: var(--bg-input);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  font-size: 12px;
+}
+
+#mits-events-app .mits-ts-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+#mits-events-app .mits-ts-item__label {
+  color: var(--text-muted);
+}
+
+#mits-events-app .mits-ts-item strong {
+  color: var(--text-primary);
+  font-weight: 500;
+}
+
+/* Nav & Quick Filters */
+#mits-events-app .mits-header__controls {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 14px;
+}
+
+#mits-events-app .mits-nav {
+  display: flex;
+  gap: 4px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  border-bottom: 1px solid transparent;
+}
+
+#mits-events-app .mits-nav::-webkit-scrollbar {
+  display: none;
+}
+
+#mits-events-app .mits-nav__tab {
+  appearance: none;
+  background: transparent;
+  border: none;
+  border-bottom: 2px solid transparent;
+  color: var(--text-secondary);
+  font-family: var(--font-sans);
+  font-size: 13px;
+  font-weight: 600;
+  padding: 10px 14px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: color 0.15s ease, border-color 0.15s ease, background-color 0.15s ease;
+}
+
+#mits-events-app .mits-nav__tab:hover {
+  color: var(--text-primary);
+  background: rgba(255, 255, 255, 0.02);
+}
+
+#mits-events-app .mits-nav__tab.is-active {
+  color: var(--accent-cyan);
+  border-bottom-color: var(--accent-cyan);
+}
+
+#mits-events-app .mits-quick-filters {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 8px;
+  padding-bottom: 14px;
+}
+
+/* Inputs & Buttons */
+#mits-events-app .mits-input,
+#mits-events-app .mits-select {
+  width: 100%;
+  background: var(--bg-input);
+  color: var(--text-primary);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  padding: 8px 11px;
+  font-family: var(--font-sans);
+  font-size: 13px;
+  outline: none;
+  transition: border-color 0.15s ease;
+}
+
+#mits-events-app .mits-input:focus,
+#mits-events-app .mits-select:focus {
+  border-color: var(--accent-cyan);
+}
+
+#mits-events-app .mits-btn {
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 7px 12px;
+  border-radius: var(--radius-sm);
+  font-family: var(--font-sans);
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-elevated);
+  color: var(--text-primary);
+  text-decoration: none;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+  white-space: nowrap;
+}
+
+#mits-events-app .mits-btn:hover {
+  background: var(--bg-hover);
+  border-color: var(--border-strong);
+}
+
+#mits-events-app .mits-btn--primary {
+  background: rgba(56, 189, 248, 0.14);
+  border-color: rgba(56, 189, 248, 0.45);
+  color: var(--accent-cyan);
+}
+
+#mits-events-app .mits-btn--primary:hover {
+  background: rgba(56, 189, 248, 0.22);
+}
+
+#mits-events-app .mits-btn--ghost {
+  background: transparent;
+}
+
+#mits-events-app .mits-refresh-icon.is-spinning {
+  display: inline-block;
+  animation: mits-spin 0.8s linear infinite;
+}
+
+@keyframes mits-spin {
+  to { transform: rotate(360deg); }
+}
+
+/* Main Layout */
+#mits-events-app .mits-main {
+  padding: 20px 0 40px 0;
+}
+
+#mits-events-app .mits-section {
+  margin-bottom: 28px;
+}
+
+#mits-events-app .mits-section-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 14px;
+}
+
+#mits-events-app .mits-section-title {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  color: var(--text-primary);
+}
+
+#mits-events-app .mits-section-subtitle {
+  margin: 3px 0 0 0;
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+
+/* Summary KPI Grid */
+#mits-events-app .mits-kpi-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
+
+#mits-events-app .mits-kpi-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+#mits-events-app .mits-kpi-card__label {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-secondary);
+  font-weight: 600;
+}
+
+#mits-events-app .mits-kpi-card__value {
+  font-family: var(--font-mono);
+  font-size: 26px;
+  font-weight: 700;
+  color: var(--text-primary);
+  line-height: 1.1;
+}
+
+#mits-events-app .mits-kpi-card__meta {
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+#mits-events-app .mits-kpi-card--danger { border-top: 2px solid var(--accent-rose); }
+#mits-events-app .mits-kpi-card--positive { border-top: 2px solid var(--accent-emerald); }
+#mits-events-app .mits-kpi-card--warning { border-top: 2px solid var(--accent-amber); }
+#mits-events-app .mits-kpi-card--cyan { border-top: 2px solid var(--accent-cyan); }
+#mits-events-app .mits-kpi-card--teal { border-top: 2px solid var(--accent-teal); }
+#mits-events-app .mits-kpi-card--slate { border-top: 2px solid var(--border-strong); }
+
+/* Pills & Badges */
+#mits-events-app .mits-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  border: 1px solid transparent;
+}
+
+#mits-events-app .mits-pill--demo {
+  background: rgba(245, 158, 11, 0.16);
+  border-color: rgba(245, 158, 11, 0.45);
+  color: #fbbf24;
+}
+
+#mits-events-app .mits-pill--high-attention {
+  background: rgba(244, 63, 94, 0.14);
+  border-color: rgba(244, 63, 94, 0.4);
+  color: #fb7185;
+}
+
+#mits-events-app .mits-pill--important {
+  background: rgba(245, 158, 11, 0.14);
+  border-color: rgba(245, 158, 11, 0.4);
+  color: #fbbf24;
+}
+
+#mits-events-app .mits-pill--moderate {
+  background: rgba(56, 189, 248, 0.12);
+  border-color: rgba(56, 189, 248, 0.35);
+  color: #7dd3fc;
+}
+
+#mits-events-app .mits-pill--low-priority {
+  background: rgba(100, 116, 139, 0.16);
+  border-color: rgba(100, 116, 139, 0.35);
+  color: #94a3b8;
+}
+
+#mits-events-app .mits-pill--positive {
+  background: rgba(16, 185, 129, 0.14);
+  border-color: rgba(16, 185, 129, 0.4);
+  color: #34d399;
+}
+
+#mits-events-app .mits-pill--negative {
+  background: rgba(239, 68, 68, 0.14);
+  border-color: rgba(239, 68, 68, 0.4);
+  color: #f87171;
+}
+
+#mits-events-app .mits-pill--governance {
+  background: rgba(249, 115, 22, 0.14);
+  border-color: rgba(249, 115, 22, 0.4);
+  color: #fb923c;
+}
+
+#mits-events-app .mits-pill--dilution {
+  background: rgba(234, 179, 8, 0.14);
+  border-color: rgba(234, 179, 8, 0.4);
+  color: #facc15;
+}
+
+#mits-events-app .mits-pill--mixed {
+  background: rgba(168, 85, 247, 0.14);
+  border-color: rgba(168, 85, 247, 0.4);
+  color: #c084fc;
+}
+
+#mits-events-app .mits-pill--shareholder {
+  background: rgba(6, 182, 212, 0.14);
+  border-color: rgba(6, 182, 212, 0.4);
+  color: #22d3ee;
+}
+
+#mits-events-app .mits-pill--info {
+  background: rgba(148, 163, 184, 0.12);
+  border-color: rgba(148, 163, 184, 0.32);
+  color: #cbd5e1;
+}
+
+#mits-events-app .mits-pill--unverified {
+  background: rgba(245, 158, 11, 0.1);
+  border: 1px dashed rgba(245, 158, 11, 0.5);
+  color: #fcd34d;
+}
+
+#mits-events-app .mits-pill--symbol {
+  background: #17253a;
+  border-color: #283c5c;
+  color: #e2e8f0;
+  font-family: var(--font-mono);
+}
+
+#mits-events-app .mits-pill--not-checked {
+  background: rgba(148, 163, 184, 0.12);
+  border-color: rgba(148, 163, 184, 0.35);
+  color: #cbd5e1;
+}
+
+#mits-events-app .mits-pill--connected {
+  background: rgba(16, 185, 129, 0.15);
+  border-color: rgba(16, 185, 129, 0.4);
+  color: #34d399;
+}
+
+#mits-events-app .mits-pill--unavailable {
+  background: rgba(245, 158, 11, 0.15);
+  border-color: rgba(245, 158, 11, 0.4);
+  color: #fbbf24;
+}
+
+#mits-events-app .mits-pill--error {
+  background: rgba(239, 68, 68, 0.15);
+  border-color: rgba(239, 68, 68, 0.4);
+  color: #f87171;
+}
+
+/* Event Cards Grid */
+#mits-events-app .mits-cards-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 14px;
+}
+
+#mits-events-app .mits-event-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+#mits-events-app .mits-event-card:hover {
+  border-color: var(--border-strong);
+  background: #0d1523;
+}
+
+#mits-events-app .mits-event-card__top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+#mits-events-app .mits-event-card__company-block {
+  min-width: 0;
+  flex: 1 1 200px;
+}
+
+#mits-events-app .mits-event-card__company-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+#mits-events-app .mits-event-card__company {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+#mits-events-app .mits-event-card__meta-line {
+  margin-top: 4px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+
+#mits-events-app .mits-score-box {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: var(--bg-input);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  padding: 4px 8px;
+  font-size: 11px;
+  color: var(--text-secondary);
+}
+
+#mits-events-app .mits-score-box strong {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  color: var(--text-primary);
+}
+
+#mits-events-app .mits-event-card__badges {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+#mits-events-app .mits-event-card__headline {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 600;
+  color: #f8fafc;
+  line-height: 1.4;
+}
+
+#mits-events-app .mits-event-card__summary {
+  margin: 0;
+  font-size: 13px;
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+
+#mits-events-app .mits-evidence-list {
+  margin: 0;
+  padding: 10px 12px 10px 26px;
+  background: var(--bg-input);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+
+#mits-events-app .mits-evidence-list li + li {
+  margin-top: 4px;
+}
+
+#mits-events-app .mits-kv-strip {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 8px;
+  padding: 10px;
+  background: var(--bg-input);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+}
+
+#mits-events-app .mits-kv-item__k {
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-muted);
+}
+
+#mits-events-app .mits-kv-item__v {
+  font-size: 12px;
+  color: var(--text-primary);
+  margin-top: 2px;
+  word-break: break-word;
+}
+
+#mits-events-app .mits-event-card__footer {
+  margin-top: auto;
+  padding-top: 10px;
+  border-top: 1px solid var(--border-subtle);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+#mits-events-app .mits-event-card__time {
+  font-size: 11px;
+  color: var(--text-muted);
+}
+
+#mits-events-app .mits-event-card__actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+/* Legend Strip */
+#mits-events-app .mits-legend-box {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 14px 16px;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 14px;
+}
+
+#mits-events-app .mits-legend-group__title {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-muted);
+  margin: 0 0 8px 0;
+}
+
+#mits-events-app .mits-legend-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+#mits-events-app .mits-disclaimer-note {
+  margin: 10px 0 0 0;
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+/* Sector Intelligence */
+#mits-events-app .mits-sector-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
+
+#mits-events-app .mits-sector-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+#mits-events-app .mits-sector-card__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+#mits-events-app .mits-sector-card__name {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+#mits-events-app .mits-sector-card__counts {
+  display: flex;
+  gap: 8px;
+  font-size: 12px;
+  font-family: var(--font-mono);
+}
+
+#mits-events-app .mits-bar-track {
+  width: 100%;
+  height: 5px;
+  background: var(--bg-input);
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+#mits-events-app .mits-bar-fill {
+  height: 100%;
+  background: var(--accent-cyan);
+  border-radius: 3px;
+}
+
+#mits-events-app .mits-sector-card__body {
+  font-size: 12px;
+  color: var(--text-secondary);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+/* Filter Panel (All Events) */
+#mits-events-app .mits-filter-panel {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 14px;
+  margin-bottom: 16px;
+}
+
+#mits-events-app .mits-filter-panel__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+#mits-events-app .mits-filter-toggle {
+  display: inline-flex;
+}
+
+#mits-events-app .mits-filter-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+#mits-events-app .mits-filter-grid.is-collapsed {
+  display: none;
+}
+
+#mits-events-app .mits-field label {
+  display: block;
+  font-size: 11px;
+  color: var(--text-muted);
+  margin-bottom: 4px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+/* Data Table (Desktop) + Card Fallback (Mobile) */
+#mits-events-app .mits-table-wrap {
+  display: none;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  overflow-x: auto;
+}
+
+#mits-events-app .mits-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+#mits-events-app .mits-table th {
+  text-align: left;
+  padding: 11px 12px;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-muted);
+  background: var(--bg-input);
+  border-bottom: 1px solid var(--border-subtle);
+  white-space: nowrap;
+}
+
+#mits-events-app .mits-table td {
+  padding: 12px;
+  border-bottom: 1px solid var(--border-subtle);
+  vertical-align: top;
+}
+
+#mits-events-app .mits-table tbody tr:hover {
+  background: var(--bg-hover);
+}
+
+#mits-events-app .mits-mobile-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
+
+/* Source Monitoring Table/Cards */
+#mits-events-app .mits-source-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
+
+#mits-events-app .mits-source-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+#mits-events-app .mits-source-card__head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+#mits-events-app .mits-source-card__title {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+#mits-events-app .mits-source-card__type {
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+#mits-events-app .mits-source-meta {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  padding: 10px;
+  background: var(--bg-input);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  font-size: 12px;
+}
+
+/* State Panels */
+#mits-events-app .mits-state-panel {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 36px 20px;
+  text-align: center;
+  margin: 20px 0;
+}
+
+#mits-events-app .mits-state-panel--error {
+  border-color: rgba(239, 68, 68, 0.45);
+}
+
+#mits-events-app .mits-spinner {
+  width: 28px;
+  height: 28px;
+  border: 3px solid var(--border-subtle);
+  border-top-color: var(--accent-cyan);
+  border-radius: 50%;
+  margin: 0 auto 12px auto;
+  animation: mits-spin 0.8s linear infinite;
+}
+
+/* Modal / Event Detail Drawer */
+#mits-events-app .mits-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 99999;
+  background: rgba(2, 6, 13, 0.82);
+  backdrop-filter: blur(4px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px;
+}
+
+#mits-events-app .mits-modal-backdrop[hidden] {
+  display: none;
+}
+
+#mits-events-app .mits-modal {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-lg);
+  width: 100%;
+  max-width: 920px;
+  max-height: 92vh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.65);
+}
+
+#mits-events-app .mits-modal__header {
+  padding: 16px 18px;
+  border-bottom: 1px solid var(--border-subtle);
+  background: var(--bg-elevated);
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+#mits-events-app .mits-modal__badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 8px;
+}
+
+#mits-events-app .mits-modal__title {
+  margin: 0;
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--text-primary);
+  line-height: 1.35;
+}
+
+#mits-events-app .mits-modal__subtitle {
+  margin: 4px 0 0 0;
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+
+#mits-events-app .mits-modal__close {
+  appearance: none;
+  background: var(--bg-input);
+  border: 1px solid var(--border-subtle);
+  color: var(--text-primary);
+  width: 32px;
+  height: 32px;
+  border-radius: var(--radius-sm);
+  font-size: 15px;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+#mits-events-app .mits-modal__close:hover {
+  border-color: var(--accent-cyan);
+  color: var(--accent-cyan);
+}
+
+#mits-events-app .mits-modal__body {
+  padding: 18px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+#mits-events-app .mits-detail-block {
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 14px 16px;
+  background: var(--bg-input);
+}
+
+#mits-events-app .mits-detail-block--facts {
+  border-left: 3px solid var(--accent-cyan);
+}
+
+#mits-events-app .mits-detail-block--interpretation {
+  border-left: 3px solid var(--accent-violet);
+}
+
+#mits-events-app .mits-detail-block--unverified {
+  border-left: 3px solid var(--accent-amber);
+}
+
+#mits-events-app .mits-detail-block__title {
+  margin: 0 0 12px 0;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-primary);
+}
+
+#mits-events-app .mits-detail-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+}
+
+#mits-events-app .mits-detail-pair {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  padding: 9px 11px;
+}
+
+#mits-events-app .mits-detail-pair__k {
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-muted);
+}
+
+#mits-events-app .mits-detail-pair__v {
+  margin-top: 3px;
+  font-size: 13px;
+  color: var(--text-primary);
+  word-break: break-word;
+}
+
+#mits-events-app .mits-verbatim-box {
+  margin-top: 10px;
+  padding: 10px 12px;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+#mits-events-app .mits-list-clean {
+  margin: 6px 0 0 0;
+  padding-left: 18px;
+  color: var(--text-secondary);
+  font-size: 13px;
+}
+
+#mits-events-app .mits-list-clean li + li {
+  margin-top: 4px;
+}
+
+/* Footer */
+#mits-events-app .mits-footer {
+  border-top: 1px solid var(--border-subtle);
+  background: var(--bg-surface);
+  padding: 16px 0;
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+#mits-events-app .mits-footer__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+#mits-events-app .mits-footer p {
+  margin: 0;
+}
+
+/* ==========================================================================
+   Responsive Breakpoints (Mobile 360/390 -> Tablet 768 -> Desktop 1366/1920)
+   ========================================================================== */
+
+@media (min-width: 640px) {
+  #mits-events-app .mits-kpi-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  #mits-events-app .mits-quick-filters {
+    grid-template-columns: 2fr 1fr 1fr;
+  }
+
+  #mits-events-app .mits-kv-strip {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  #mits-events-app .mits-detail-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 768px) {
+  #mits-events-app .mits-container {
+    padding: 0 24px;
+  }
+
+  #mits-events-app .mits-brand__title {
+    font-size: 22px;
+  }
+
+  #mits-events-app .mits-timestamps {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  #mits-events-app .mits-ts-item {
+    justify-content: flex-start;
+  }
+
+  #mits-events-app .mits-cards-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  #mits-events-app .mits-sector-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  #mits-events-app .mits-source-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  #mits-events-app .mits-legend-box {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  #mits-events-app .mits-filter-toggle {
+    display: none;
+  }
+
+  #mits-events-app .mits-filter-grid,
+  #mits-events-app .mits-filter-grid.is-collapsed {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1024px) {
+  #mits-events-app .mits-kpi-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  #mits-events-app .mits-table-wrap {
+    display: block;
+  }
+
+  #mits-events-app .mits-mobile-list {
+    display: none;
+  }
+
+  #mits-events-app .mits-sector-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  #mits-events-app .mits-source-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1280px) {
+  #mits-events-app .mits-kpi-grid {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+  }
+
+  #mits-events-app .mits-header__controls {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  #mits-events-app .mits-quick-filters {
+    padding-bottom: 0;
+    min-width: 480px;
+  }
+
+  #mits-events-app .mits-cards-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  #mits-events-app .mits-sector-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}

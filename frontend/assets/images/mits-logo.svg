@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" fill="none" role="img" aria-label="MITS 360 Logo">
+  <rect x="1.5" y="1.5" width="37" height="37" rx="8" fill="#0B111C" stroke="#1E293B" stroke-width="1.5"/>
+  <path d="M9 27V13L15.5 21L22 13V27" stroke="#38BDF8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M26 14H31M28.5 14V27" stroke="#E2E8F0" stroke-width="2.2" stroke-linecap="round"/>
+  <circle cx="30.5" cy="10.5" r="2" fill="#10B981"/>
+</svg>

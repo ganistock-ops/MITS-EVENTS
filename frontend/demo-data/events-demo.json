@@ -1,0 +1,1001 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_mode": "DEMO",
+  "notice": "PHASE 1 DEMO DATASET ONLY — Illustrative schema sample records for UI demonstration. Not real-time or historical exchange filings. Do not use for trading or investment decisions.",
+  "generated_at": "2026-12-11T18:30:00+05:30",
+  "last_data_refresh_at": "2026-12-11T18:30:00+05:30",
+  "active_reference_date": "2026-12-11",
+  "events": [
+    {
+      "event_id": "DEMO-EVT-20261211-LT-001",
+      "is_demo": true,
+      "company_name": "Larsen & Toubro Limited",
+      "symbol": "LT",
+      "bse_code": "500510",
+      "isin": "INE018A01030",
+      "exchange": "NSE & BSE",
+      "sector": "Capital Goods",
+      "company_profile": {
+        "industry": "Engineering, Procurement & Construction",
+        "market_cap_tier": "Large Cap",
+        "listing_exchange": "NSE / BSE"
+      },
+      "headline": "[DEMO] EPC Power Transmission Order Intake Disclosed Under Reg 30",
+      "original_announcement": "[DEMO SCHEMA SAMPLE — NOT A LIVE FILING] Illustrative Regulation 30 disclosure template: Company reports award of domestic & overseas grid transmission EPC packages aggregated within the 'Large' order classification band (illustrative sample value: ₹3,250 Cr) scheduled for execution over 30 months.",
+      "summary": "Illustrative sample showing how a high-value EPC order win with verified order-to-revenue context is scored under the MITS Order Win Analysis rules.",
+      "event_category": "Large Order Wins",
+      "priority": "HIGH ATTENTION",
+      "priority_score": 88,
+      "impact_classification": "POSITIVE CANDIDATE",
+      "event_date": "2026-12-11",
+      "published_at": "2026-12-11T16:42:00+05:30",
+      "collected_at": "2026-12-11T18:30:00+05:30",
+      "source_name": "NSE Corporate Announcements",
+      "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "₹3,250 Cr (Illustrative Demo Value)",
+        "revenue_comparison": "1.47% of illustrative consolidated annual revenue baseline (₹2,21,113 Cr)",
+        "equity_dilution_pct": "Not Applicable",
+        "promoter_holding_change": "Not Applicable",
+        "financial_exposure": "Working capital & performance guarantee terms as per EPC contract",
+        "execution_timeline": "30 Months (Illustrative Demo)",
+        "counterparty": "Domestic & Middle East Power Grid Utilities (Demo)",
+        "extracted_points": [
+          "Disclosed under SEBI LODR Regulation 30 material order framework.",
+          "Order involves 765kV/400kV substation and transmission corridor packages.",
+          "Execution timeline spans 30 months with milestone-linked billing."
+        ]
+      },
+      "high_priority_rationale": [
+        "Disclosed order value (₹3,250 Cr demo sample) crosses the ₹2,500 Cr absolute large-cap materiality band.",
+        "Execution visibility extends across 10 quarters with cross-geography diversification.",
+        "Cross-exchange disclosure consistency verified across NSE & BSE."
+      ],
+      "interpretation": {
+        "methodology": "Order Win Analysis Engine v1.0 — evaluates disclosed order value, revenue scale, geography, and execution window.",
+        "rule_inputs": [
+          { "label": "Order Value (Demo)", "value": "₹3,250 Cr", "status": "VERIFIED_DEMO" },
+          { "label": "Order-to-Revenue Ratio", "value": "1.47%", "status": "VERIFIED_DEMO" },
+          { "label": "Margin Profile", "value": "DATA NOT VERIFIED", "status": "UNVERIFIED" },
+          { "label": "Repeat vs New Client", "value": "Repeat Utility Client (Demo)", "status": "VERIFIED_DEMO" }
+        ],
+        "rule_notes": "Large absolute ticket size strengthens order-book visibility; however, single-order revenue contribution remains under 2% for a large-cap EPC major, keeping margin impact dependent on commodity hedging.",
+        "what_to_monitor": [
+          "Quarterly segment margin trajectory in Power T&D disclosures.",
+          "Working capital cycle and overseas receivable collection milestones.",
+          "Confirmation of financial closure and notice-to-proceed."
+        ]
+      },
+      "positive_factors": [
+        "Adds multi-year revenue visibility across domestic and international grid capex.",
+        "Zero equity dilution required for commercial contract execution."
+      ],
+      "risk_factors": [
+        "Fixed-price commodity exposure if copper/steel costs spike during 30-month execution.",
+        "Segment EBITDA margin for the specific package is DATA NOT VERIFIED."
+      ],
+      "unverified_fields": [
+        "Contract-level EBITDA margin assumption",
+        "Advance mobilization percentage"
+      ],
+      "data_verification_status": "DEMO_SCHEMA_SAMPLE",
+      "duplicate_group_id": "DUP-DEMO-20261211-001",
+      "last_updated": "2026-12-11T18:30:00+05:30"
+    },
+    {
+      "event_id": "DEMO-EVT-20261211-DIXON-002",
+      "is_demo": true,
+      "company_name": "Dixon Technologies (India) Limited",
+      "symbol": "DIXON",
+      "bse_code": "540699",
+      "isin": "INE935N01020",
+      "exchange": "NSE",
+      "sector": "Capital Goods",
+      "company_profile": {
+        "industry": "Electronics Manufacturing Services",
+        "market_cap_tier": "Large Cap",
+        "listing_exchange": "NSE / BSE"
+      },
+      "headline": "[DEMO] Board Approval for Qualified Institutions Placement (QIP) Equity Issue",
+      "original_announcement": "[DEMO SCHEMA SAMPLE — NOT A LIVE FILING] Illustrative filing template: Board approves raising funds up to ₹1,800 Cr via Qualified Institutions Placement (QIP) of equity shares to fund PCB/component capex and working capital.",
+      "summary": "Illustrative sample demonstrating Fund Raising & Equity Dilution rule evaluation when exact floor price and final share count are not yet fixed.",
+      "event_category": "QIP",
+      "priority": "HIGH ATTENTION",
+      "priority_score": 84,
+      "impact_classification": "DILUTION CHECK",
+      "event_date": "2026-12-11",
+      "published_at": "2026-12-11T17:15:00+05:30",
+      "collected_at": "2026-12-11T18:30:00+05:30",
+      "source_name": "NSE Corporate Announcements",
+      "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
+      "facts": {
+        "deal_value": "Up to ₹1,800 Cr (Illustrative Demo Value)",
+        "order_value": "Not Applicable",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "DATA NOT VERIFIED (Pending SEBI ICDR QIP floor price)",
+        "promoter_holding_change": "Expected marginal dilution post-QIP; exact % DATA NOT VERIFIED",
+        "financial_exposure": "₹1,800 Cr capital raise ceiling",
+        "execution_timeline": "Subject to shareholder approval & QIP committee pricing",
+        "counterparty": "Qualified Institutional Buyers (QIBs)",
+        "extracted_points": [
+          "Raising capital via QIP mode under SEBI ICDR Regulations.",
+          "Stated proceeds: backward integration component capex & debt reduction.",
+          "Issue price and exact dilution percentage pending placement opening."
+        ]
+      },
+      "high_priority_rationale": [
+        "Capital raise ceiling of ₹1,800 Cr (demo sample) represents a material equity capital event.",
+        "Triggers mandatory Dilution Check until SEBI ICDR floor price and final allotment size are disclosed."
+      ],
+      "interpretation": {
+        "methodology": "Fund Raising Analysis Engine v1.0 — flags equity issuance method, stated use of proceeds, and dilution verifiability.",
+        "rule_inputs": [
+          { "label": "Proposed Issue Size (Demo)", "value": "₹1,800 Cr", "status": "VERIFIED_DEMO" },
+          { "label": "Instrument Type", "value": "Equity (QIP)", "status": "VERIFIED_DEMO" },
+          { "label": "Estimated Dilution %", "value": "DATA NOT VERIFIED", "status": "UNVERIFIED" },
+          { "label": "Proceeds Allocation Split", "value": "DATA NOT VERIFIED", "status": "UNVERIFIED" }
+        ],
+        "rule_notes": "Classified under DILUTION CHECK rather than purely positive or negative: growth capex QIPs can be ROE-accretive over time if capital deployment matches PLI targets, but immediate EPS dilution depends on final issue pricing.",
+        "what_to_monitor": [
+          "QIP Committee announcement of SEBI ICDR floor price and discount.",
+          "Final placement document detailing capex vs debt-repayment allocation.",
+          "Post-issue promoter shareholding percentage."
+        ]
+      },
+      "positive_factors": [
+        "Growth equity strengthens balance sheet for electronics component backward integration."
+      ],
+      "risk_factors": [
+        "Immediate equity dilution cannot be calculated until floor price is disclosed.",
+        "Near-term supply overhang during institutional book-building window."
+      ],
+      "unverified_fields": [
+        "QIP floor price and discount",
+        "Exact post-issue share count & dilution %",
+        "Capex vs working capital rupee split"
+      ],
+      "data_verification_status": "PARTIAL_DATA_NOT_VERIFIED",
+      "duplicate_group_id": "DUP-DEMO-20261211-002",
+      "last_updated": "2026-12-11T18:30:00+05:30"
+    },
+    {
+      "event_id": "DEMO-EVT-20261211-SUNPHARMA-003",
+      "is_demo": true,
+      "company_name": "Sun Pharmaceutical Industries Limited",
+      "symbol": "SUNPHARMA",
+      "bse_code": "524715",
+      "isin": "INE044A01036",
+      "exchange": "BSE",
+      "sector": "Pharmaceuticals",
+      "company_profile": {
+        "industry": "Pharmaceuticals & Specialty Formulations",
+        "market_cap_tier": "Large Cap",
+        "listing_exchange": "NSE / BSE"
+      },
+      "headline": "[DEMO] USFDA Inspection Observation Classification Update on Manufacturing Facility",
+      "original_announcement": "[DEMO SCHEMA SAMPLE — NOT A LIVE FILING] Illustrative regulatory disclosure template: Company informs exchanges that USFDA issued Form 483 observations following cGMP inspection at an export formulation plant; Company is preparing corrective CAPA response within stipulated timelines.",
+      "summary": "Illustrative regulatory risk disclosure demonstrating how regulatory inspections without disclosed revenue-at-risk figures are handled.",
+      "event_category": "Regulatory Developments",
+      "priority": "HIGH ATTENTION",
+      "priority_score": 82,
+      "impact_classification": "NEGATIVE RISK",
+      "event_date": "2026-12-11",
+      "published_at": "2026-12-11T15:54:00+05:30",
+      "collected_at": "2026-12-11T18:30:00+05:30",
+      "source_name": "BSE Corporate Announcements",
+      "source_url": "https://www.bseindia.com/corporates/ann.html",
+      "facts": {
+        "deal_value": "Not Applicable",
+        "order_value": "Not Applicable",
+        "revenue_comparison": "DATA NOT VERIFIED (Plant-specific US export revenue share not disclosed in filing)",
+        "equity_dilution_pct": "Not Applicable",
+        "promoter_holding_change": "Not Applicable",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "15-business-day CAPA response window",
+        "counterparty": "U.S. Food and Drug Administration (USFDA)",
+        "extracted_points": [
+          "Inspection concluded with procedural Form 483 observations (illustrative).",
+          "Company intends to submit remediation response within statutory timeline.",
+          "Filing does not quantify plant-level revenue contribution or pending ANDAs."
+        ]
+      },
+      "high_priority_rationale": [
+        "Regulatory observation from primary export regulator (USFDA) carries potential ANDA approval delay risk.",
+        "Plant-level revenue exposure is currently DATA NOT VERIFIED, elevating monitoring priority."
+      ],
+      "interpretation": {
+        "methodology": "Governance & Regulatory Analysis Engine v1.0 — scores regulator authority, continuity risk, and pending financial exposure.",
+        "rule_inputs": [
+          { "label": "Regulator", "value": "USFDA", "status": "VERIFIED_DEMO" },
+          { "label": "Plant Revenue Exposure", "value": "DATA NOT VERIFIED", "status": "UNVERIFIED" },
+          { "label": "Pending ANDAs Linked", "value": "DATA NOT VERIFIED", "status": "UNVERIFIED" }
+        ],
+        "rule_notes": "Form 483 observations are preliminary inspectional findings rather than an import alert, but escalation risk to OAI (Official Action Indicated) warrants high-attention tracking.",
+        "what_to_monitor": [
+          "Official USFDA classification status (VAI vs OAI) after CAPA review.",
+          "Management commentary on affected facility's % share of US sales.",
+          "Any impact on near-term specialty or generic product launch timelines."
+        ]
+      },
+      "positive_factors": [
+        "Company committed to timely remediation response within 15 business days."
+      ],
+      "risk_factors": [
+        "Potential escalation to Warning Letter / OAI if remediation is deemed insufficient.",
+        "Facility-level export revenue and ANDA pipeline exposure are DATA NOT VERIFIED."
+      ],
+      "unverified_fields": [
+        "Number and severity of specific Form 483 observations",
+        "Facility share of consolidated revenue",
+        "Number of pending ANDA filings at the site"
+      ],
+      "data_verification_status": "PARTIAL_DATA_NOT_VERIFIED",
+      "duplicate_group_id": "DUP-DEMO-20261211-003",
+      "last_updated": "2026-12-11T18:30:00+05:30"
+    },
+    {
+      "event_id": "DEMO-EVT-20261211-INDUSINDBK-004",
+      "is_demo": true,
+      "company_name": "IndusInd Bank Limited",
+      "symbol": "INDUSINDBK",
+      "bse_code": "532187",
+      "isin": "INE095A01012",
+      "exchange": "NSE & BSE",
+      "sector": "Banking",
+      "company_profile": {
+        "industry": "Private Sector Banking",
+        "market_cap_tier": "Large Cap",
+        "listing_exchange": "NSE / BSE"
+      },
+      "headline": "[DEMO] Statutory Joint Auditor Resignation Prior to Tenure Completion",
+      "original_announcement": "[DEMO SCHEMA SAMPLE — NOT A LIVE FILING] Illustrative governance template: Statutory joint auditor tenders resignation citing audit scope disagreements / resource constraints prior to expiry of approved term; Audit Committee reviewing transition and replacement filing.",
+      "summary": "Illustrative governance alert demonstrating how mid-term auditor resignation filings trigger immediate HIGH ATTENTION classification.",
+      "event_category": "Auditor Resignation or Appointment",
+      "priority": "HIGH ATTENTION",
+      "priority_score": 91,
+      "impact_classification": "GOVERNANCE ALERT",
+      "event_date": "2026-12-11",
+      "published_at": "2026-12-11T18:05:00+05:30",
+      "collected_at": "2026-12-11T18:30:00+05:30",
+      "source_name": "NSE Corporate Announcements",
+      "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
+      "facts": {
+        "deal_value": "Not Applicable",
+        "order_value": "Not Applicable",
+        "revenue_comparison": "Not Applicable",
+        "equity_dilution_pct": "Not Applicable",
+        "promoter_holding_change": "Not Applicable",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "SEBI Annexure-A disclosure & RBI replacement approval window",
+        "counterparty": "Outgoing Statutory Auditor (Demo)",
+        "extracted_points": [
+          "Mid-tenure statutory auditor exit disclosed under SEBI LODR Reg 30.",
+          "Audit Committee & RBI regulatory approval required for replacement appointment.",
+          "Detailed Annexure-A resignation letter awaited / under review (Demo)."
+        ]
+      },
+      "high_priority_rationale": [
+        "Mid-term statutory auditor resignation in a regulated banking entity is a top-tier governance sensitivity event.",
+        "Triggers mandatory SEBI CIR/CFD/CMD1/114/2019 disclosure scrutiny."
+      ],
+      "interpretation": {
+        "methodology": "Governance & Regulatory Analysis Engine v1.0 — flags mid-term auditor/KMP exits and regulator-dependent continuity.",
+        "rule_inputs": [
+          { "label": "Event Subtype", "value": "Mid-Term Auditor Resignation", "status": "VERIFIED_DEMO" },
+          { "label": "SEBI Annexure-A Attached", "value": "DATA NOT VERIFIED", "status": "UNVERIFIED" },
+          { "label": "Financial Restatement Flagged", "value": "None Disclosed", "status": "VERIFIED_DEMO" }
+        ],
+        "rule_notes": "Classified as GOVERNANCE ALERT due to mid-term exit timing. Investors should verify whether the full SEBI-mandated Annexure-A statement contains any reservations on internal controls or accounting estimates.",
+        "what_to_monitor": [
+          "Verbatim contents of auditor resignation letter (Annexure-A).",
+          "Audit Committee response and timeline for RBI-approved replacement.",
+          "Any qualifications in upcoming quarterly limited review."
+        ]
+      },
+      "positive_factors": [
+        "Remaining joint statutory auditor continuity provides transitional audit oversight (if applicable)."
+      ],
+      "risk_factors": [
+        "Potential governance overhang until detailed reasons and replacement are confirmed.",
+        "Financial impact or control observations, if any, are DATA NOT VERIFIED."
+      ],
+      "unverified_fields": [
+        "Full verbatim Annexure-A resignation statement",
+        "Specific internal control or fee dispute details"
+      ],
+      "data_verification_status": "DEMO_SCHEMA_SAMPLE",
+      "duplicate_group_id": "DUP-DEMO-20261211-004",
+      "last_updated": "2026-12-11T18:30:00+05:30"
+    },
+    {
+      "event_id": "DEMO-EVT-20261211-TATAMOTORS-005",
+      "is_demo": true,
+      "company_name": "Tata Motors Limited",
+      "symbol": "TATAMOTORS",
+      "bse_code": "500570",
+      "isin": "INE155A01022",
+      "exchange": "NSE & BSE",
+      "sector": "Auto",
+      "company_profile": {
+        "industry": "Automobiles & Commercial Vehicles",
+        "market_cap_tier": "Large Cap",
+        "listing_exchange": "NSE / BSE"
+      },
+      "headline": "[DEMO] NCLT Sanction Hearing Milestone for Commercial & Passenger Vehicle Demerger",
+      "original_announcement": "[DEMO SCHEMA SAMPLE — NOT A LIVE FILING] Illustrative restructuring disclosure template: Company provides update on scheme of arrangement for vertical demerger into two separate listed entities, noting creditor/shareholder meeting milestone and pending final NCLT order.",
+      "summary": "Illustrative demerger milestone update showing how structural corporate reorganizations are tracked without premature valuation claims.",
+      "event_category": "Demerger",
+      "priority": "HIGH ATTENTION",
+      "priority_score": 79,
+      "impact_classification": "MIXED IMPACT",
+      "event_date": "2026-12-11",
+      "published_at": "2026-12-11T14:20:00+05:30",
+      "collected_at": "2026-12-11T18:30:00+05:30",
+      "source_name": "NSE Corporate Announcements",
+      "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
+      "facts": {
+        "deal_value": "Mirror-image vertical demerger (No cash consideration)",
+        "order_value": "Not Applicable",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "0% (Mirror shareholding entitlement)",
+        "promoter_holding_change": "Unchanged across mirror entities",
+        "financial_exposure": "Stamp duty & legal restructuring costs DATA NOT VERIFIED",
+        "execution_timeline": "Subject to final NCLT sanction & RoC filing",
+        "counterparty": "Resulting Listed Entities (CV & PV/JLR)",
+        "extracted_points": [
+          "Vertical demerger maintains mirror 1:1 shareholder ownership structure.",
+          "Awaiting final NCLT bench order and appointed/effective date notification.",
+          "Separate capital allocation profiles for CV and PV businesses."
+        ]
+      },
+      "high_priority_rationale": [
+        "Major structural reorganization affecting two core operating verticals and index constituents.",
+        "Clear statutory milestone toward record date determination."
+      ],
+      "interpretation": {
+        "methodology": "M&A and Restructuring Analysis Engine v1.0 — evaluates ownership continuity, consideration, and statutory status.",
+        "rule_inputs": [
+          { "label": "Structure", "value": "Mirror Vertical Demerger", "status": "VERIFIED_DEMO" },
+          { "label": "Equity Dilution", "value": "0%", "status": "VERIFIED_DEMO" },
+          { "label": "Final Record Date", "value": "DATA NOT VERIFIED", "status": "UNVERIFIED" }
+        ],
+        "rule_notes": "Classified as MIXED IMPACT because mirror demergers eliminate conglomerate overlap over time, while near-term transition involves tax/stamp costs and temporary index rebalancing adjustments.",
+        "what_to_monitor": [
+          "Final NCLT order copy and effective date.",
+          "Record date announcement for share entitlement.",
+          "Debt allocation schedule between resulting entities."
+        ]
+      },
+      "positive_factors": [
+        "Independent capital allocation and pure-play business visibility.",
+        "Zero dilution to existing minority shareholders."
+      ],
+      "risk_factors": [
+        "Listing lag between record date and relisting of resulting entity.",
+        "Exact debt/cost split not yet verified in this milestone update."
+      ],
+      "unverified_fields": [
+        "Final NCLT effective date & record date",
+        "Final debt and shared-service cost allocation"
+      ],
+      "data_verification_status": "DEMO_SCHEMA_SAMPLE",
+      "duplicate_group_id": "DUP-DEMO-20261211-005",
+      "last_updated": "2026-12-11T18:30:00+05:30"
+    },
+    {
+      "event_id": "DEMO-EVT-20261211-INFY-006",
+      "is_demo": true,
+      "company_name": "Infosys Limited",
+      "symbol": "INFY",
+      "bse_code": "500209",
+      "isin": "INE009A01021",
+      "exchange": "NSE & BSE",
+      "sector": "IT",
+      "company_profile": {
+        "industry": "IT Consulting & Digital Services",
+        "market_cap_tier": "Large Cap",
+        "listing_exchange": "NSE / BSE"
+      },
+      "headline": "[DEMO] Tender Offer Share Buyback Record Date & Tax-Adjusted Entitlement Update",
+      "original_announcement": "[DEMO SCHEMA SAMPLE — NOT A LIVE FILING] Illustrative shareholder action template: Board/Buyback Committee notifies record date for ₹9,300 Cr equity buyback via tender offer route at ₹1,850 per share (illustrative demo figures).",
+      "summary": "Illustrative shareholder capital return disclosure classified cleanly under SHAREHOLDER EVENT.",
+      "event_category": "Buyback",
+      "priority": "IMPORTANT",
+      "priority_score": 71,
+      "impact_classification": "SHAREHOLDER EVENT",
+      "event_date": "2026-12-11",
+      "published_at": "2026-12-11T13:10:00+05:30",
+      "collected_at": "2026-12-11T18:30:00+05:30",
+      "source_name": "NSE Corporate Announcements",
+      "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
+      "facts": {
+        "deal_value": "₹9,300 Cr (Illustrative Demo Value)",
+        "order_value": "Not Applicable",
+        "revenue_comparison": "Not Applicable",
+        "equity_dilution_pct": "Anti-dilutive (Share count reduction upon extinguishment)",
+        "promoter_holding_change": "Depends on promoter participation; DATA NOT VERIFIED",
+        "financial_exposure": "Cash outflow of ₹9,300 Cr from free reserves",
+        "execution_timeline": "Record date & tender window per SEBI Buyback Regulations",
+        "counterparty": "Eligible Public & Promoter Shareholders",
+        "extracted_points": [
+          "Tender offer buyback route with reserved 15% small shareholder quota.",
+          "Buyback price and record date notified under SEBI Buyback norms.",
+          "Note: post-Oct 2024 Indian tax rules treat buyback proceeds as deemed dividend in shareholder hands."
+        ]
+      },
+      "high_priority_rationale": [
+        "Major capital return action affecting share count and retail entitlement ratios."
+      ],
+      "interpretation": {
+        "methodology": "Shareholder Action Rule Set v1.0 — evaluates buyback route, capital reserve adequacy, and retail reservation.",
+        "rule_inputs": [
+          { "label": "Buyback Size (Demo)", "value": "₹9,300 Cr", "status": "VERIFIED_DEMO" },
+          { "label": "Route", "value": "Tender Offer", "status": "VERIFIED_DEMO" },
+          { "label": "Acceptance Ratio", "value": "DATA NOT VERIFIED", "status": "UNVERIFIED" }
+        ],
+        "rule_notes": "Classified as SHAREHOLDER EVENT. Actual post-tax attractiveness depends on individual shareholder tax slabs and final tender acceptance ratio.",
+        "what_to_monitor": [
+          "Letter of Offer specifying exact entitlement ratio for small shareholders.",
+          "Promoter group participation intention."
+        ]
+      },
+      "positive_factors": [
+        "Reduces outstanding equity base and returns surplus cash cleanly."
+      ],
+      "risk_factors": [
+        "Acceptance ratio remains uncertain until tendering window closes.",
+        "Shareholder-level tax treatment affects net realization."
+      ],
+      "unverified_fields": [
+        "Final acceptance ratio",
+        "Promoter participation % in tender offer"
+      ],
+      "data_verification_status": "DEMO_SCHEMA_SAMPLE",
+      "duplicate_group_id": "DUP-DEMO-20261211-006",
+      "last_updated": "2026-12-11T18:30:00+05:30"
+    },
+    {
+      "event_id": "DEMO-EVT-20261211-JSWSTEEL-007",
+      "is_demo": true,
+      "company_name": "JSW Steel Limited",
+      "symbol": "JSWSTEEL",
+      "bse_code": "500228",
+      "isin": "INE019A01038",
+      "exchange": "BSE",
+      "sector": "Metals",
+      "company_profile": {
+        "industry": "Integrated Steel & Ferrous Metals",
+        "market_cap_tier": "Large Cap",
+        "listing_exchange": "NSE / BSE"
+      },
+      "headline": "[DEMO] Promoter Group Release of Pledged Equity Shares (SAST Reg 31)",
+      "original_announcement": "[DEMO SCHEMA SAMPLE — NOT A LIVE FILING] Illustrative SAST Regulation 31(2) template: Promoter group entity discloses release of pledge on 1.15% of total paid-up equity following repayment of promoter-level facility.",
+      "summary": "Illustrative promoter pledge release disclosure evaluated under Promoter Transaction Analysis rules.",
+      "event_category": "Pledge Creation or Release",
+      "priority": "IMPORTANT",
+      "priority_score": 68,
+      "impact_classification": "POSITIVE CANDIDATE",
+      "event_date": "2026-12-11",
+      "published_at": "2026-12-11T12:08:00+05:30",
+      "collected_at": "2026-12-11T18:30:00+05:30",
+      "source_name": "BSE Corporate Announcements",
+      "source_url": "https://www.bseindia.com/corporates/ann.html",
+      "facts": {
+        "deal_value": "Not Applicable",
+        "order_value": "Not Applicable",
+        "revenue_comparison": "Not Applicable",
+        "equity_dilution_pct": "0%",
+        "promoter_holding_change": "Total promoter ownership unchanged; encumbered share reduced by 1.15% (Demo)",
+        "financial_exposure": "Reduced promoter-level margin-call overhang",
+        "execution_timeline": "Completed (T+1 SAST disclosure)",
+        "counterparty": "Debenture Trustee / Lender Release (Demo)",
+        "extracted_points": [
+          "1.15% of total equity released from encumbrance (illustrative).",
+          "Total promoter shareholding percentage remains unchanged.",
+          "Remaining encumbered promoter stake requires verification against quarterly SHP."
+        ]
+      },
+      "high_priority_rationale": [
+        "Pledge release >1% of total company equity meaningfully lowers forced-liquidation overhang."
+      ],
+      "interpretation": {
+        "methodology": "Promoter Transaction Analysis Engine v1.0 — tracks net encumbrance delta vs remaining pledged shares.",
+        "rule_inputs": [
+          { "label": "Pledge Released (Demo)", "value": "1.15% of Equity", "status": "VERIFIED_DEMO" },
+          { "label": "Remaining Pledge %", "value": "DATA NOT VERIFIED", "status": "UNVERIFIED" }
+        ],
+        "rule_notes": "Pledge release reduces governance overhang, though full assessment requires comparing against remaining total promoter encumbrance.",
+        "what_to_monitor": [
+          "Updated total promoter encumbrance percentage in latest SAST annexure.",
+          "Whether further releases follow in subsequent quarters."
+        ]
+      },
+      "positive_factors": [
+        "Lowers share-pledge overhang and lender invocation risk."
+      ],
+      "risk_factors": [
+        "Residual pledged share count post-transaction is DATA NOT VERIFIED."
+      ],
+      "unverified_fields": [
+        "Post-release residual promoter pledge %"
+      ],
+      "data_verification_status": "DEMO_SCHEMA_SAMPLE",
+      "duplicate_group_id": "DUP-DEMO-20261211-007",
+      "last_updated": "2026-12-11T18:30:00+05:30"
+    },
+    {
+      "event_id": "DEMO-EVT-20261211-DLF-008",
+      "is_demo": true,
+      "company_name": "DLF Limited",
+      "symbol": "DLF",
+      "bse_code": "532868",
+      "isin": "INE271C01023",
+      "exchange": "NSE",
+      "sector": "Realty",
+      "company_profile": {
+        "industry": "Real Estate Development",
+        "market_cap_tier": "Large Cap",
+        "listing_exchange": "NSE / BSE"
+      },
+      "headline": "[DEMO] Joint Venture Development Agreement for Commercial & Mixed-Use Land Parcel",
+      "original_announcement": "[DEMO SCHEMA SAMPLE — NOT A LIVE FILING] Illustrative Reg 30 template: Subsidiary enters joint development agreement for NCR commercial parcel; gross development value and capex phasing not quantified in preliminary intimation.",
+      "summary": "Illustrative JV announcement where financial projections are withheld, demonstrating conservative INFORMATIONAL classification.",
+      "event_category": "Joint Venture",
+      "priority": "MODERATE",
+      "priority_score": 48,
+      "impact_classification": "INFORMATIONAL",
+      "event_date": "2026-12-11",
+      "published_at": "2026-12-11T11:30:00+05:30",
+      "collected_at": "2026-12-11T18:30:00+05:30",
+      "source_name": "NSE Corporate Announcements",
+      "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "Not Applicable",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "0%",
+        "promoter_holding_change": "Not Applicable",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "Subject to RERA & municipal approvals",
+        "counterparty": "Domestic Landowner Consortium (Demo)",
+        "extracted_points": [
+          "Preliminary JV development agreement signed via wholly-owned subsidiary.",
+          "Developable area, revenue share, and GDV not disclosed in initial filing."
+        ]
+      },
+      "high_priority_rationale": [
+        "Classified MODERATE (not High Attention) because deal value and revenue share are DATA NOT VERIFIED."
+      ],
+      "interpretation": {
+        "methodology": "M&A / JV Rule Set v1.0 — caps score at MODERATE when quantitative deal metrics are absent.",
+        "rule_inputs": [
+          { "label": "Gross Development Value", "value": "DATA NOT VERIFIED", "status": "UNVERIFIED" },
+          { "label": "Revenue Share Ratio", "value": "DATA NOT VERIFIED", "status": "UNVERIFIED" }
+        ],
+        "rule_notes": "MITS rules intentionally avoid upgrading qualitative JV announcements without verified GDV or capex commitments.",
+        "what_to_monitor": [
+          "Launch timeline and RERA registration filings.",
+          "Quarterly investor presentation disclosure on expected GDV."
+        ]
+      },
+      "positive_factors": [
+        "Asset-light JV structure limits upfront land acquisition cash outflow."
+      ],
+      "risk_factors": [
+        "Approval delays and undisclosed commercial terms limit financial visibility."
+      ],
+      "unverified_fields": [
+        "Gross Development Value (GDV)",
+        "Revenue/area sharing ratio",
+        "Project capex requirement"
+      ],
+      "data_verification_status": "PARTIAL_DATA_NOT_VERIFIED",
+      "duplicate_group_id": "DUP-DEMO-20261211-008",
+      "last_updated": "2026-12-11T18:30:00+05:30"
+    },
+    {
+      "event_id": "DEMO-EVT-20261211-BHARTIARTL-009",
+      "is_demo": true,
+      "company_name": "Bharti Airtel Limited",
+      "symbol": "BHARTIARTL",
+      "bse_code": "532454",
+      "isin": "INE397D01024",
+      "exchange": "NSE & BSE",
+      "sector": "Telecom",
+      "company_profile": {
+        "industry": "Telecommunications Services",
+        "market_cap_tier": "Large Cap",
+        "listing_exchange": "NSE / BSE"
+      },
+      "headline": "[DEMO] Credit Rating Outlook Revision to Positive by Domestic Rating Agency",
+      "original_announcement": "[DEMO SCHEMA SAMPLE — NOT A LIVE FILING] Illustrative Reg 30 credit rating template: Rating agency reaffirms long-term debt rating at AA+ and revises outlook from Stable to Positive citing deleveraging trajectory.",
+      "summary": "Illustrative credit rating outlook upgrade reflecting balance-sheet metrics without direct operational earnings surprise.",
+      "event_category": "Credit Rating Changes",
+      "priority": "IMPORTANT",
+      "priority_score": 60,
+      "impact_classification": "POSITIVE CANDIDATE",
+      "event_date": "2026-12-11",
+      "published_at": "2026-12-11T10:15:00+05:30",
+      "collected_at": "2026-12-11T18:30:00+05:30",
+      "source_name": "NSE Corporate Announcements",
+      "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
+      "facts": {
+        "deal_value": "Not Applicable",
+        "order_value": "Not Applicable",
+        "revenue_comparison": "Not Applicable",
+        "equity_dilution_pct": "0%",
+        "promoter_holding_change": "Not Applicable",
+        "financial_exposure": "Rated bank facilities & NCDs (Demo)",
+        "execution_timeline": "Immediate rating action",
+        "counterparty": "SEBI-Registered Credit Rating Agency (Demo)",
+        "extracted_points": [
+          "Long-term instrument rating reaffirmed; outlook revised Stable -> Positive.",
+          "Rationale cites free cash flow generation and spectrum debt prepayment."
+        ]
+      },
+      "high_priority_rationale": [
+        "Positive credit outlook revision can incrementally lower future incremental borrowing spreads."
+      ],
+      "interpretation": {
+        "methodology": "Capital & Credit Rule Set v1.0 — differentiates outlook revisions from full notch upgrades/downgrades.",
+        "rule_inputs": [
+          { "label": "Rating Action", "value": "Outlook Revised to Positive", "status": "VERIFIED_DEMO" },
+          { "label": "Quantum of Debt Rated", "value": "DATA NOT VERIFIED", "status": "UNVERIFIED" }
+        ],
+        "rule_notes": "Supportive of debt-servicing profile; equity impact remains secondary compared with ARPU and capex intensity.",
+        "what_to_monitor": [
+          "Potential full rating upgrade over next 2–4 quarters.",
+          "Incremental weighted-average cost of debt."
+        ]
+      },
+      "positive_factors": [
+        "External validation of leverage reduction and cash flow trajectory."
+      ],
+      "risk_factors": [
+        "Outlook revision does not immediately change existing fixed-rate coupon obligations."
+      ],
+      "unverified_fields": [
+        "Exact aggregate rupee quantum covered in rating rationale"
+      ],
+      "data_verification_status": "DEMO_SCHEMA_SAMPLE",
+      "duplicate_group_id": "DUP-DEMO-20261211-009",
+      "last_updated": "2026-12-11T18:30:00+05:30"
+    },
+    {
+      "event_id": "DEMO-EVT-20261211-POWERGRID-010",
+      "is_demo": true,
+      "company_name": "Power Grid Corporation of India Limited",
+      "symbol": "POWERGRID",
+      "bse_code": "532898",
+      "isin": "INE752E01010",
+      "exchange": "NSE",
+      "sector": "Energy",
+      "company_profile": {
+        "industry": "Power Transmission Utility",
+        "market_cap_tier": "Large Cap",
+        "listing_exchange": "NSE / BSE"
+      },
+      "headline": "[DEMO] Board Approval of Interim Dividend & Record Date Notification",
+      "original_announcement": "[DEMO SCHEMA SAMPLE — NOT A LIVE FILING] Illustrative shareholder action template: Board declares interim dividend of ₹4.50 per equity share (45% on face value ₹10) with record date scheduled under Reg 42.",
+      "summary": "Illustrative dividend declaration mapped cleanly to SHAREHOLDER EVENT and LOW/MODERATE priority.",
+      "event_category": "Dividend",
+      "priority": "MODERATE",
+      "priority_score": 44,
+      "impact_classification": "SHAREHOLDER EVENT",
+      "event_date": "2026-12-11",
+      "published_at": "2026-12-11T15:02:00+05:30",
+      "collected_at": "2026-12-11T18:30:00+05:30",
+      "source_name": "NSE Corporate Announcements",
+      "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
+      "facts": {
+        "deal_value": "Not Applicable",
+        "order_value": "Not Applicable",
+        "revenue_comparison": "Not Applicable",
+        "equity_dilution_pct": "0%",
+        "promoter_holding_change": "Not Applicable",
+        "financial_exposure": "Interim payout ₹4.50/share (Illustrative Demo)",
+        "execution_timeline": "Payment within 30 days of declaration",
+        "counterparty": "All Eligible Shareholders on Record Date",
+        "extracted_points": [
+          "Interim dividend ₹4.50 per ₹10 face-value share (illustrative).",
+          "Record date notified pursuant to SEBI LODR Regulation 42."
+        ]
+      },
+      "high_priority_rationale": [
+        "Routine periodic dividend payout; classified MODERATE as standard income distribution."
+      ],
+      "interpretation": {
+        "methodology": "Shareholder Action Rule Set v1.0.",
+        "rule_inputs": [
+          { "label": "Dividend / Share (Demo)", "value": "₹4.50", "status": "VERIFIED_DEMO" },
+          { "label": "Prior Year Comparative", "value": "DATA NOT VERIFIED", "status": "UNVERIFIED" }
+        ],
+        "rule_notes": "Standard cash distribution to shareholders; ex-dividend price adjustment occurs on ex-date.",
+        "what_to_monitor": [
+          "Ex-dividend trading date and annual payout ratio trend."
+        ]
+      },
+      "positive_factors": [
+        "Consistent cash return aligned with regulated utility cash flows."
+      ],
+      "risk_factors": [
+        "Routine distribution; does not indicate extraordinary operational beat."
+      ],
+      "unverified_fields": [
+        "YoY interim dividend comparison baseline"
+      ],
+      "data_verification_status": "DEMO_SCHEMA_SAMPLE",
+      "duplicate_group_id": "DUP-DEMO-20261211-010",
+      "last_updated": "2026-12-11T18:30:00+05:30"
+    },
+    {
+      "event_id": "DEMO-EVT-20261210-PIDILITIND-011",
+      "is_demo": true,
+      "company_name": "Pidilite Industries Limited",
+      "symbol": "PIDILITIND",
+      "bse_code": "500331",
+      "isin": "INE318A01026",
+      "exchange": "BSE",
+      "sector": "Chemicals",
+      "company_profile": {
+        "industry": "Specialty Chemicals & Adhesives",
+        "market_cap_tier": "Large Cap",
+        "listing_exchange": "NSE / BSE"
+      },
+      "headline": "[DEMO] Bolt-On Acquisition of Industrial Sealants Formulator (100% Stake)",
+      "original_announcement": "[DEMO SCHEMA SAMPLE — NOT A LIVE FILING] Illustrative Reg 30 acquisition template: Company executes definitive share purchase agreement to acquire 100% equity of a domestic industrial adhesives manufacturer for ₹410 Cr cash consideration (illustrative).",
+      "summary": "Illustrative M&A acquisition from prior trading day demonstrating date-filter separation and Acquisition rule inputs.",
+      "event_category": "Acquisition",
+      "priority": "IMPORTANT",
+      "priority_score": 66,
+      "impact_classification": "POSITIVE CANDIDATE",
+      "event_date": "2026-12-10",
+      "published_at": "2026-12-10T17:40:00+05:30",
+      "collected_at": "2026-12-11T18:30:00+05:30",
+      "source_name": "BSE Corporate Announcements",
+      "source_url": "https://www.bseindia.com/corporates/ann.html",
+      "facts": {
+        "deal_value": "₹410 Cr Cash Consideration (Illustrative Demo)",
+        "order_value": "Not Applicable",
+        "revenue_comparison": "Target FY revenue ₹165 Cr (Demo; EV/Sales ~2.48x)",
+        "equity_dilution_pct": "0% (Internal accruals)",
+        "promoter_holding_change": "Not Applicable",
+        "financial_exposure": "₹410 Cr internal cash deployment",
+        "execution_timeline": "Expected closure within 90 days",
+        "counterparty": "Unlisted Domestic Industrial Sealants Co. (Demo)",
+        "extracted_points": [
+          "100% cash acquisition funded via internal accruals.",
+          "Provides industrial B2B channel synergies without equity dilution."
+        ]
+      },
+      "high_priority_rationale": [
+        "Binding definitive agreement with disclosed valuation multiple and clear strategic adjacency."
+      ],
+      "interpretation": {
+        "methodology": "M&A Analysis Engine v1.0 — evaluates cash vs equity funding, valuation ratio, and control stake.",
+        "rule_inputs": [
+          { "label": "Deal Value (Demo)", "value": "₹410 Cr", "status": "VERIFIED_DEMO" },
+          { "label": "Stake Acquired", "value": "100%", "status": "VERIFIED_DEMO" },
+          { "label": "Target EBITDA Margin", "value": "DATA NOT VERIFIED", "status": "UNVERIFIED" }
+        ],
+        "rule_notes": "Small bolt-on relative to acquirer balance sheet; strategic value hinges on cross-selling through existing distribution.",
+        "what_to_monitor": [
+          "Deal closure confirmation and integration costs over next 2 quarters."
+        ]
+      },
+      "positive_factors": [
+        "Funded from internal cash reserves with zero dilution."
+      ],
+      "risk_factors": [
+        "Target company EBITDA margin profile is DATA NOT VERIFIED."
+      ],
+      "unverified_fields": [
+        "Target entity audited EBITDA and net debt"
+      ],
+      "data_verification_status": "DEMO_SCHEMA_SAMPLE",
+      "duplicate_group_id": "DUP-DEMO-20261210-011",
+      "last_updated": "2026-12-11T18:30:00+05:30"
+    },
+    {
+      "event_id": "DEMO-EVT-20261210-IRB-012",
+      "is_demo": true,
+      "company_name": "IRB Infrastructure Developers Limited",
+      "symbol": "IRB",
+      "bse_code": "532947",
+      "isin": "INE821I01022",
+      "exchange": "NSE",
+      "sector": "Infrastructure",
+      "company_profile": {
+        "industry": "Highways & Toll Infrastructure",
+        "market_cap_tier": "Mid Cap",
+        "listing_exchange": "NSE / BSE"
+      },
+      "headline": "[DEMO] Material Arbitration Claim & Tax Demand Notice Under Reg 30(4)",
+      "original_announcement": "[DEMO SCHEMA SAMPLE — NOT A LIVE FILING] Illustrative litigation template: Company receives tax assessment / GST demand order totaling ₹142 Cr including penalty; Company states it is evaluating appellate remedies based on legal counsel advice.",
+      "summary": "Illustrative material litigation disclosure from prior session showing financial exposure vs appellate defense framing.",
+      "event_category": "Material Litigation",
+      "priority": "IMPORTANT",
+      "priority_score": 64,
+      "impact_classification": "NEGATIVE RISK",
+      "event_date": "2026-12-10",
+      "published_at": "2026-12-10T16:18:00+05:30",
+      "collected_at": "2026-12-11T18:30:00+05:30",
+      "source_name": "NSE Corporate Announcements",
+      "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
+      "facts": {
+        "deal_value": "Not Applicable",
+        "order_value": "Not Applicable",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "0%",
+        "promoter_holding_change": "Not Applicable",
+        "financial_exposure": "₹142 Cr disputed demand + penalty (Illustrative Demo)",
+        "execution_timeline": "Statutory appeal filing window",
+        "counterparty": "Tax Adjudicating Authority (Demo)",
+        "extracted_points": [
+          "Disclosed pursuant to revised SEBI Reg 30(4) materiality thresholds.",
+          "Company expects no immediate operational disruption pending appeal."
+        ]
+      },
+      "high_priority_rationale": [
+        "Material contingent liability exceeding SEBI Reg 30 quantitative threshold."
+      ],
+      "interpretation": {
+        "methodology": "Governance & Regulatory Analysis Engine v1.0.",
+        "rule_inputs": [
+          { "label": "Disputed Amount (Demo)", "value": "₹142 Cr", "status": "VERIFIED_DEMO" },
+          { "label": "Pre-Deposit Requirement", "value": "DATA NOT VERIFIED", "status": "UNVERIFIED" }
+        ],
+        "rule_notes": "Contingent tax disputes frequently face multi-year appellate timelines, though mandatory pre-deposits can temporarily tie up cash.",
+        "what_to_monitor": [
+          "Stay order or tribunal admission status.",
+          "Contingent liability note in subsequent quarterly financials."
+        ]
+      },
+      "positive_factors": [
+        "Management indicates strong merits for appellate challenge."
+      ],
+      "risk_factors": [
+        "Adverse final adjudication or mandatory appellate pre-deposit cash outflow."
+      ],
+      "unverified_fields": [
+        "Mandatory cash pre-deposit percentage for appeal"
+      ],
+      "data_verification_status": "DEMO_SCHEMA_SAMPLE",
+      "duplicate_group_id": "DUP-DEMO-20261210-012",
+      "last_updated": "2026-12-11T18:30:00+05:30"
+    },
+    {
+      "event_id": "DEMO-EVT-20261210-TRENT-013",
+      "is_demo": true,
+      "company_name": "Trent Limited",
+      "symbol": "TRENT",
+      "bse_code": "500251",
+      "isin": "INE849A01020",
+      "exchange": "NSE",
+      "sector": "FMCG",
+      "company_profile": {
+        "industry": "Organized Retail & Lifestyle",
+        "market_cap_tier": "Large Cap",
+        "listing_exchange": "NSE / BSE"
+      },
+      "headline": "[DEMO] Chief Financial Officer Transition & Interim KMP Appointment",
+      "original_announcement": "[DEMO SCHEMA SAMPLE — NOT A LIVE FILING] Illustrative management change template: Board notes planned retirement/transition of Chief Financial Officer effective Q4 FY27 and appoints internal Deputy CFO as successor.",
+      "summary": "Illustrative orderly KMP succession disclosure categorized as INFORMATIONAL / LOW PRIORITY.",
+      "event_category": "Management Changes",
+      "priority": "LOW PRIORITY",
+      "priority_score": 30,
+      "impact_classification": "INFORMATIONAL",
+      "event_date": "2026-12-10",
+      "published_at": "2026-12-10T18:02:00+05:30",
+      "collected_at": "2026-12-11T18:30:00+05:30",
+      "source_name": "NSE Corporate Announcements",
+      "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
+      "facts": {
+        "deal_value": "Not Applicable",
+        "order_value": "Not Applicable",
+        "revenue_comparison": "Not Applicable",
+        "equity_dilution_pct": "0%",
+        "promoter_holding_change": "Not Applicable",
+        "financial_exposure": "None",
+        "execution_timeline": "Planned transition over 90 days",
+        "counterparty": "Internal KMP Succession (Demo)",
+        "extracted_points": [
+          "Orderly planned transition with named internal successor.",
+          "No governance red flags or abrupt resignation indicators."
+        ]
+      },
+      "high_priority_rationale": [
+        "Classified LOW PRIORITY because transition is planned with immediate internal continuity."
+      ],
+      "interpretation": {
+        "methodology": "Governance & Regulatory Analysis Engine v1.0.",
+        "rule_inputs": [
+          { "label": "Exit Type", "value": "Planned Transition", "status": "VERIFIED_DEMO" },
+          { "label": "Successor Named", "value": "Yes (Internal)", "status": "VERIFIED_DEMO" }
+        ],
+        "rule_notes": "Orderly internal succession poses low continuity risk compared with sudden unreplaced KMP exits.",
+        "what_to_monitor": [
+          "Formal effective date handover filing."
+        ]
+      },
+      "positive_factors": [
+        "Named internal successor ensures continuity of financial controls."
+      ],
+      "risk_factors": [
+        "Minimal short-term transition risk."
+      ],
+      "unverified_fields": [],
+      "data_verification_status": "DEMO_SCHEMA_SAMPLE",
+      "duplicate_group_id": "DUP-DEMO-20261210-013",
+      "last_updated": "2026-12-11T18:30:00+05:30"
+    },
+    {
+      "event_id": "DEMO-EVT-20261210-INDIGO-014",
+      "is_demo": true,
+      "company_name": "InterGlobe Aviation Limited",
+      "symbol": "INDIGO",
+      "bse_code": "539448",
+      "isin": "INE646L01027",
+      "exchange": "SEBI",
+      "sector": "Others",
+      "company_profile": {
+        "industry": "Aviation & Passenger Transport",
+        "market_cap_tier": "Large Cap",
+        "listing_exchange": "NSE / BSE"
+      },
+      "headline": "[DEMO] SEBI Settlement / Adjudication Procedural Filing Reference",
+      "original_announcement": "[DEMO SCHEMA SAMPLE — NOT A LIVE FILING] Illustrative SEBI disclosure template: Public procedural order regarding historical disclosure timing compliance; monetary settlement amount minor relative to net worth.",
+      "summary": "Illustrative SEBI regulatory disclosure showcasing the 'Others' sector and SEBI source attribution.",
+      "event_category": "Corporate Governance",
+      "priority": "MODERATE",
+      "priority_score": 41,
+      "impact_classification": "INFORMATIONAL",
+      "event_date": "2026-12-10",
+      "published_at": "2026-12-10T14:55:00+05:30",
+      "collected_at": "2026-12-11T18:30:00+05:30",
+      "source_name": "SEBI Corporate Filings",
+      "source_url": "https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=1&ssid=7&smid=0",
+      "facts": {
+        "deal_value": "Not Applicable",
+        "order_value": "Not Applicable",
+        "revenue_comparison": "Not Applicable",
+        "equity_dilution_pct": "0%",
+        "promoter_holding_change": "Not Applicable",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "Procedural order closed",
+        "counterparty": "Securities and Exchange Board of India (SEBI)",
+        "extracted_points": [
+          "Procedural compliance matter without operational restrictions.",
+          "No business continuity impact indicated."
+        ]
+      },
+      "high_priority_rationale": [
+        "Procedural regulatory filing with limited balance-sheet materiality."
+      ],
+      "interpretation": {
+        "methodology": "Governance & Regulatory Analysis Engine v1.0.",
+        "rule_inputs": [
+          { "label": "Regulator", "value": "SEBI", "status": "VERIFIED_DEMO" },
+          { "label": "Operational Restriction", "value": "None", "status": "VERIFIED_DEMO" }
+        ],
+        "rule_notes": "Informational compliance closure; does not alter operating trajectory.",
+        "what_to_monitor": [
+          "Compliance remediation confirmation if stipulated."
+        ]
+      },
+      "positive_factors": [
+        "Closure removes open procedural compliance uncertainty."
+      ],
+      "risk_factors": [
+        "Exact settlement fee figure DATA NOT VERIFIED in summary."
+      ],
+      "unverified_fields": [
+        "Exact settlement / adjudication fee"
+      ],
+      "data_verification_status": "DEMO_SCHEMA_SAMPLE",
+      "duplicate_group_id": "DUP-DEMO-20261210-014",
+      "last_updated": "2026-12-11T18:30:00+05:30"
+    }
+  ]
+}
