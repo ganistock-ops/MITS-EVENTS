@@ -4,35 +4,44 @@ This guide explains how to deploy `frontend/wordpress/mits-events-embed.html` on
 
 ---
 
-## 1. Deployment Steps (Phase 1 — Demo Mode)
+## 1. Pre-Configured Live Production Settings
 
-1. In WordPress Admin, create or edit a Page (e.g., `/corporate-intelligence/`).
-2. Choose a **Full Width / Canvas** page template (recommended in Astra, GeneratePress, Kadence, or Elementor so the terminal gets full viewport width without narrow sidebar squeezing).
-3. Add a **Custom HTML** block.
-4. Copy the entire contents of `frontend/wordpress/mits-events-embed.html` and paste it into the Custom HTML block.
-5. Preview or Publish the page.
-   - All styles are strictly scoped inside `#mits-events-app` so they will not leak into your WordPress header/footer.
-   - In Phase 1, `DATA_MODE` defaults to `"DEMO"` using the embedded sample payload.
-
----
-
-## 2. Switching to Live GitHub JSON (Phase 2 / Phase 3)
-
-Once the dedicated `MITS-EVENTS` GitHub data repository is live and publishing `manifest.json`, `events/latest.json`, and `metadata/sources.json`, locate the configuration block near the top of `mits-events-embed.html`:
+`frontend/wordpress/mits-events-embed.html` is already configured for LIVE GitHub JSON consumption:
 
 ```javascript
-window.MITS_EVENTS_CONFIG = {
-  DATA_MODE: "GITHUB_JSON", // Change from "DEMO" to "GITHUB_JSON"
-  GITHUB_BASE_URL: "https://raw.githubusercontent.com/<YOUR_ORG>/<YOUR_MITS_EVENTS_DATA_REPO>/main",
-  FALLBACK_TO_DEMO_ON_ERROR: false // Set false in production so outages show explicit error state
-};
+window.MITS_EVENTS_CONFIG = Object.assign({}, window.MITS_EVENTS_CONFIG || {}, {
+  DATA_MODE: "GITHUB_JSON",
+  GITHUB_BASE_URL: "https://raw.githubusercontent.com/ganistock-ops/MITS-EVENTS/main",
+  FALLBACK_TO_DEMO_ON_ERROR: false
+});
 ```
 
-Do **not** place any API keys, GitHub tokens, or secrets inside this configuration. The target GitHub data repository must be public and contain only sanitized JSON outputs.
+- **Endpoints fetched in browser**:
+  - `https://raw.githubusercontent.com/ganistock-ops/MITS-EVENTS/main/manifest.json`
+  - `https://raw.githubusercontent.com/ganistock-ops/MITS-EVENTS/main/events/latest.json`
+  - `https://raw.githubusercontent.com/ganistock-ops/MITS-EVENTS/main/summaries/daily.json`
+  - `https://raw.githubusercontent.com/ganistock-ops/MITS-EVENTS/main/metadata/sources.json`
+- **No Demo Fallback on Error**: `FALLBACK_TO_DEMO_ON_ERROR` is `false`. If GitHub is unreachable, the UI displays an explicit error state rather than silently showing demo data.
+- **No Secrets**: Public read-only repository; zero API keys or tokens are placed in frontend code.
 
 ---
 
-## 3. Theme Compatibility Notes
+## 2. Publishing via WordPress Custom HTML Block
 
-- **Security / Sanitization**: If your WordPress role strips `<script>` tags in Custom HTML blocks (e.g., multisite non-super-admin), deploy via a lightweight custom shortcode plugin or Elementor HTML widget with administrator privileges.
-- **No Caching Staleness**: If using WP Rocket / Cloudflare / LiteSpeed Cache, static HTML embedding works smoothly because the browser fetches fresh JSON directly from GitHub on load (and via the Refresh button).
+1. In WordPress Admin, create or edit the target Page (e.g. `/corporate-intelligence/`).
+2. Select a **Full Width / Canvas** page template in your theme (Astra, GeneratePress, Kadence, or Elementor) so the terminal renders cleanly across desktop, tablet, and mobile viewports.
+3. Add a **Custom HTML** block (or Elementor HTML widget).
+4. Copy the entire contents of `frontend/wordpress/mits-events-embed.html` and paste it into the block.
+5. **Preview** the page first to confirm:
+   - Header shows `LIVE DATA` banner and `LIVE (FRESH • 3/6 Sources Connected)` status
+   - `Last Data Refresh` and `Latest Exchange Publication` display in IST (`+05:30`)
+   - Summary KPI cards, event cards, Sector Intelligence, and Source Monitoring render live records
+6. **Publish / Update** the page when ready.
+
+---
+
+## 3. Theme & Cache Notes
+
+- **CSS Isolation**: All styles are strictly scoped inside `#mits-events-app` so WordPress headers, menus, and footers are unaffected.
+- **Script Permissions**: Paste with an Administrator role so WordPress does not strip `<script>` tags inside Custom HTML blocks.
+- **Page Caching**: Compatible with WP Rocket / Cloudflare / LiteSpeed Cache because live JSON is fetched client-side directly from `raw.githubusercontent.com` (`cache: "no-store"`).

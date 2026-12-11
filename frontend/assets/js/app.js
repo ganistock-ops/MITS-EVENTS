@@ -184,6 +184,8 @@
     options = options || {};
     var symBadge = ev.symbol
       ? '<span class="mits-pill mits-pill--symbol">' + esc(ev.symbol) + "</span>"
+      : ev.bse_code
+      ? '<span class="mits-pill mits-pill--symbol">BSE:' + esc(ev.bse_code) + "</span>"
       : '<span class="mits-pill mits-pill--unverified">SYMBOL N/A</span>';
     var demoBadge = ev.is_demo ? '<span class="mits-pill mits-pill--demo">DEMO</span>' : "";
     var priClass = eng.getPriorityPillClass(ev.priority);
@@ -887,7 +889,11 @@
 
     dom.modalBadges.innerHTML =
       (ev.is_demo ? '<span class="mits-pill mits-pill--demo">DEMO RECORD</span>' : "") +
-      (ev.symbol ? '<span class="mits-pill mits-pill--symbol">' + esc(ev.symbol) + "</span>" : "") +
+      (ev.symbol
+        ? '<span class="mits-pill mits-pill--symbol">' + esc(ev.symbol) + "</span>"
+        : ev.bse_code
+        ? '<span class="mits-pill mits-pill--symbol">BSE:' + esc(ev.bse_code) + "</span>"
+        : "") +
       '<span class="mits-pill ' +
       eng.getPriorityPillClass(ev.priority) +
       '">' +
