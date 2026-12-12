@@ -1,52 +1,88 @@
 {
   "schema_version": "1.0.0",
   "dataset_mode": "LIVE",
-  "last_updated": "2026-12-11T21:45:05+05:30",
-  "active_reference_date": "2026-12-11",
+  "last_updated": "2026-12-12T11:57:41+05:30",
+  "active_reference_date": "2026-12-12",
   "rolling_window_totals": {
     "total_events": 250,
-    "high_attention": 15,
-    "important": 20,
+    "high_attention": 18,
+    "important": 19,
     "positive_candidates": 0,
-    "negative_risks": 9,
-    "dilution_checks": 14,
+    "negative_risks": 10,
+    "dilution_checks": 13,
     "governance_alerts": 0,
-    "shareholder_events": 6,
+    "shareholder_events": 5,
     "by_priority": {
-      "LOW PRIORITY": 180,
+      "LOW PRIORITY": 178,
+      "HIGH ATTENTION": 18,
       "MODERATE": 35,
-      "IMPORTANT": 20,
-      "HIGH ATTENTION": 15
+      "IMPORTANT": 19
     },
     "by_impact": {
-      "INFORMATIONAL": 211,
-      "DILUTION CHECK": 14,
-      "MIXED IMPACT": 10,
-      "NEGATIVE RISK": 9,
-      "SHAREHOLDER EVENT": 6
+      "INFORMATIONAL": 210,
+      "MIXED IMPACT": 12,
+      "NEGATIVE RISK": 10,
+      "DILUTION CHECK": 13,
+      "SHAREHOLDER EVENT": 5
     },
     "by_sector": {
-      "Others": 235,
+      "Others": 234,
+      "Energy": 2,
       "Chemicals": 7,
       "IT": 3,
       "Pharmaceuticals": 2,
-      "Metals": 2,
-      "Energy": 1
+      "Metals": 2
     },
     "top_important_event_ids": [
+      "MITS-EVT-20261212-524546-A43F4217",
       "MITS-EVT-20261211-OSIAHYPER-1F06CD45",
       "MITS-EVT-20261211-SRGHFL-8A9ACC4E",
       "MITS-EVT-20261211-TVVISION-5D0919B7",
       "MITS-EVT-20261211-TVVISION-3C56DFF6",
       "MITS-EVT-20261211-TVVISION-5BDA84FF",
       "MITS-EVT-20261211-BGRENERGY-7693238F",
-      "MITS-EVT-20261211-ENTERO-87BBC15F",
-      "MITS-EVT-20261211-517423-6A72F3AF",
-      "MITS-EVT-20261211-543444-9F6D7C64",
-      "MITS-EVT-20261211-KAPSTON-0D6BD508"
+      "MITS-EVT-20261212-HDFCLIFE-899175C8",
+      "MITS-EVT-20261212-MPHASIS-E0847FB0",
+      "MITS-EVT-20261211-ENTERO-87BBC15F"
     ]
   },
   "summaries_by_date": {
+    "2026-12-12": {
+      "total_events": 23,
+      "high_attention": 3,
+      "important": 0,
+      "positive_candidates": 0,
+      "negative_risks": 1,
+      "dilution_checks": 0,
+      "governance_alerts": 0,
+      "shareholder_events": 0,
+      "by_priority": {
+        "LOW PRIORITY": 17,
+        "HIGH ATTENTION": 3,
+        "MODERATE": 3
+      },
+      "by_impact": {
+        "INFORMATIONAL": 20,
+        "MIXED IMPACT": 2,
+        "NEGATIVE RISK": 1
+      },
+      "by_sector": {
+        "Others": 22,
+        "Energy": 1
+      },
+      "top_important_event_ids": [
+        "MITS-EVT-20261212-524546-A43F4217",
+        "MITS-EVT-20261212-HDFCLIFE-899175C8",
+        "MITS-EVT-20261212-MPHASIS-E0847FB0",
+        "MITS-EVT-20261212-521048-8DBD5318",
+        "MITS-EVT-20261212-526869-74A8D0D3",
+        "MITS-EVT-20261212-PRESTIGE-CFF68A38",
+        "MITS-EVT-20261212-BPLPHARMA-59757AC8",
+        "MITS-EVT-20261212-FIEMIND-3CD9AE66",
+        "MITS-EVT-20261212-NTPC-289A9BF8",
+        "MITS-EVT-20261212-530215-90C09B66"
+      ]
+    },
     "2026-12-11": {
       "total_events": 775,
       "high_attention": 39,
