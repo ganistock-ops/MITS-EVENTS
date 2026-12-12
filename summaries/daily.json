@@ -1,86 +1,93 @@
 {
   "schema_version": "1.0.0",
   "dataset_mode": "LIVE",
-  "last_updated": "2026-12-12T11:57:41+05:30",
+  "last_updated": "2026-12-12T15:22:50+05:30",
   "active_reference_date": "2026-12-12",
   "rolling_window_totals": {
     "total_events": 250,
-    "high_attention": 18,
-    "important": 19,
+    "high_attention": 13,
+    "important": 22,
     "positive_candidates": 0,
-    "negative_risks": 10,
+    "negative_risks": 6,
     "dilution_checks": 13,
-    "governance_alerts": 0,
-    "shareholder_events": 5,
+    "governance_alerts": 1,
+    "shareholder_events": 1,
     "by_priority": {
-      "LOW PRIORITY": 178,
-      "HIGH ATTENTION": 18,
-      "MODERATE": 35,
-      "IMPORTANT": 19
+      "MODERATE": 40,
+      "LOW PRIORITY": 175,
+      "IMPORTANT": 22,
+      "HIGH ATTENTION": 13
     },
     "by_impact": {
-      "INFORMATIONAL": 210,
-      "MIXED IMPACT": 12,
-      "NEGATIVE RISK": 10,
+      "INFORMATIONAL": 218,
+      "GOVERNANCE ALERT": 1,
+      "NEGATIVE RISK": 6,
       "DILUTION CHECK": 13,
-      "SHAREHOLDER EVENT": 5
+      "MIXED IMPACT": 11,
+      "SHAREHOLDER EVENT": 1
     },
     "by_sector": {
-      "Others": 234,
-      "Energy": 2,
-      "Chemicals": 7,
+      "Others": 231,
+      "Chemicals": 9,
+      "Banking": 3,
+      "Energy": 1,
       "IT": 3,
-      "Pharmaceuticals": 2,
+      "Pharmaceuticals": 1,
       "Metals": 2
     },
     "top_important_event_ids": [
       "MITS-EVT-20261212-524546-A43F4217",
       "MITS-EVT-20261211-OSIAHYPER-1F06CD45",
       "MITS-EVT-20261211-SRGHFL-8A9ACC4E",
-      "MITS-EVT-20261211-TVVISION-5D0919B7",
-      "MITS-EVT-20261211-TVVISION-3C56DFF6",
-      "MITS-EVT-20261211-TVVISION-5BDA84FF",
-      "MITS-EVT-20261211-BGRENERGY-7693238F",
+      "MITS-EVT-20261212-544554-30AD20C1",
+      "MITS-EVT-20261212-VISL-FAC19BD2",
+      "MITS-EVT-20261212-CHEMPLASTS-A7D26361",
       "MITS-EVT-20261212-HDFCLIFE-899175C8",
       "MITS-EVT-20261212-MPHASIS-E0847FB0",
+      "MITS-EVT-20261212-NAZARA-6DCBA89F",
       "MITS-EVT-20261211-ENTERO-87BBC15F"
     ]
   },
   "summaries_by_date": {
     "2026-12-12": {
-      "total_events": 23,
-      "high_attention": 3,
-      "important": 0,
+      "total_events": 137,
+      "high_attention": 7,
+      "important": 11,
       "positive_candidates": 0,
-      "negative_risks": 1,
-      "dilution_checks": 0,
-      "governance_alerts": 0,
+      "negative_risks": 2,
+      "dilution_checks": 5,
+      "governance_alerts": 1,
       "shareholder_events": 0,
       "by_priority": {
-        "LOW PRIORITY": 17,
-        "HIGH ATTENTION": 3,
-        "MODERATE": 3
+        "MODERATE": 26,
+        "LOW PRIORITY": 93,
+        "IMPORTANT": 11,
+        "HIGH ATTENTION": 7
       },
       "by_impact": {
-        "INFORMATIONAL": 20,
-        "MIXED IMPACT": 2,
-        "NEGATIVE RISK": 1
+        "INFORMATIONAL": 123,
+        "GOVERNANCE ALERT": 1,
+        "NEGATIVE RISK": 2,
+        "DILUTION CHECK": 5,
+        "MIXED IMPACT": 6
       },
       "by_sector": {
-        "Others": 22,
+        "Others": 131,
+        "Chemicals": 2,
+        "Banking": 3,
         "Energy": 1
       },
       "top_important_event_ids": [
         "MITS-EVT-20261212-524546-A43F4217",
+        "MITS-EVT-20261212-544554-30AD20C1",
+        "MITS-EVT-20261212-VISL-FAC19BD2",
+        "MITS-EVT-20261212-CHEMPLASTS-A7D26361",
         "MITS-EVT-20261212-HDFCLIFE-899175C8",
         "MITS-EVT-20261212-MPHASIS-E0847FB0",
-        "MITS-EVT-20261212-521048-8DBD5318",
-        "MITS-EVT-20261212-526869-74A8D0D3",
-        "MITS-EVT-20261212-PRESTIGE-CFF68A38",
-        "MITS-EVT-20261212-BPLPHARMA-59757AC8",
-        "MITS-EVT-20261212-FIEMIND-3CD9AE66",
-        "MITS-EVT-20261212-NTPC-289A9BF8",
-        "MITS-EVT-20261212-530215-90C09B66"
+        "MITS-EVT-20261212-NAZARA-6DCBA89F",
+        "MITS-EVT-20261212-538546-E0DDD838",
+        "MITS-EVT-20261212-526823-2F6B6BE8",
+        "MITS-EVT-20261212-YATHARTH-C1543F0B"
       ]
     },
     "2026-12-11": {

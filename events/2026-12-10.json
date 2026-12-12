@@ -2,8 +2,8 @@
   "schema_version": "1.0.0",
   "dataset_mode": "LIVE",
   "notice": "LIVE PRODUCTION DATASET — Collected from verified official exchange/regulator feeds. Rule-based classifications are informational only and NOT investment advice.",
-  "generated_at": "2026-12-12T11:57:41+05:30",
-  "last_data_refresh_at": "2026-12-12T11:57:41+05:30",
+  "generated_at": "2026-12-12T15:22:50+05:30",
+  "last_data_refresh_at": "2026-12-12T15:22:50+05:30",
   "active_reference_date": "2026-12-10",
   "events": [
     {
@@ -32,7 +32,7 @@
       "impact_classification": "NEGATIVE RISK",
       "event_date": "2026-12-10",
       "published_at": "2026-12-10T00:00:00+05:30",
-      "collected_at": "2026-12-12T11:57:41+05:30",
+      "collected_at": "2026-12-12T15:22:50+05:30",
       "source_name": "SEBI Corporate Filings",
       "source_url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/completion-of-recovery-certificate-no-9219-of-2026-issued-against-jitendra-surendra-gupta-pan-aejpg1171r-in-the-matter-of-oriental-trimex-limited_106185.html",
       "alternate_sources": [
@@ -91,7 +91,7 @@
       ],
       "data_verification_status": "PARTIAL_DATA_NOT_VERIFIED",
       "duplicate_group_id": "DUP-20261210-CDF3398D",
-      "last_updated": "2026-12-12T11:57:41+05:30"
+      "last_updated": "2026-12-12T15:22:50+05:30"
     },
     {
       "event_id": "MITS-EVT-20261210-ORIENTALTL-2FA7E918",
@@ -119,7 +119,7 @@
       "impact_classification": "INFORMATIONAL",
       "event_date": "2026-12-10",
       "published_at": "2026-12-10T00:00:00+05:30",
-      "collected_at": "2026-12-12T11:57:41+05:30",
+      "collected_at": "2026-12-12T15:22:50+05:30",
       "source_name": "SEBI Corporate Filings",
       "source_url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/release-order-dated-december-10-2026-issued-under-rc-no-9219-of-2026-drawn-against-jitendra-surendra-gupta-pan-aejpg1171r-in-the-matter-of-oriental-trimex-limited_106187.html",
       "alternate_sources": [
@@ -178,7 +178,7 @@
       ],
       "data_verification_status": "PARTIAL_DATA_NOT_VERIFIED",
       "duplicate_group_id": "DUP-20261210-2FA7E918",
-      "last_updated": "2026-12-12T11:57:41+05:30"
+      "last_updated": "2026-12-12T15:22:50+05:30"
     }
   ]
 }

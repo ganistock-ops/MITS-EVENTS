@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "dataset_mode": "LIVE",
-  "last_updated": "2026-12-12T11:57:41+05:30",
+  "last_updated": "2026-12-12T15:22:50+05:30",
   "sources": [
     {
       "source_id": "nse-announcements",
@@ -19,25 +19,25 @@
       "records_retrieved": 0,
       "records_accepted": 0,
       "records_rejected": 0,
-      "last_run_timestamp": "2026-12-12T11:57:39+05:30"
+      "last_run_timestamp": "2026-12-12T15:22:46+05:30"
     },
     {
       "source_id": "nse-rss",
       "source_name": "NSE RSS Feeds",
       "source_type": "Official Exchange RSS Feed",
       "official_url": "https://nsearchives.nseindia.com/content/RSS/Online_announcements.xml",
-      "accessibility_status": "TEMPORARILY UNAVAILABLE",
-      "last_successful_fetch": "2026-12-11T21:45:00+05:30",
-      "latest_publication_detected": "11-Dec-2026 21:41:56",
-      "records_collected": 0,
-      "error_status": "ERROR",
-      "last_error_message": "unclosed token: line 1, column 78975",
+      "accessibility_status": "CONNECTED",
+      "last_successful_fetch": "2026-12-12T15:22:49+05:30",
+      "latest_publication_detected": "12-Dec-2026 15:20:58",
+      "records_collected": 80,
+      "error_status": "NONE",
+      "last_error_message": null,
       "phase2_verification_notes": "VERIFIED ACCESS: Official nsearchives.nseindia.com RSS 2.0 feed. Note: www.nseindia.com/api/corporate-announcements is ACCESS RESTRICTED and intentionally not queried.",
-      "current_run_status": "FAILED",
-      "records_retrieved": 0,
-      "records_accepted": 0,
-      "records_rejected": 0,
-      "last_run_timestamp": "2026-12-12T11:57:39+05:30"
+      "current_run_status": "SUCCESS",
+      "records_retrieved": 80,
+      "records_accepted": 63,
+      "records_rejected": 15,
+      "last_run_timestamp": "2026-12-12T15:22:46+05:30"
     },
     {
       "source_id": "bse-announcements",
@@ -45,17 +45,17 @@
       "source_type": "Official Exchange Filing Portal",
       "official_url": "https://www.bseindia.com/corporates/ann.html",
       "accessibility_status": "CONNECTED",
-      "last_successful_fetch": "2026-12-12T11:57:39+05:30",
-      "latest_publication_detected": "2026-12-12T11:53:33.067",
-      "records_collected": 23,
+      "last_successful_fetch": "2026-12-12T15:22:48+05:30",
+      "latest_publication_detected": "2026-12-12T15:17:17.25",
+      "records_collected": 101,
       "error_status": "NONE",
       "last_error_message": null,
       "phase2_verification_notes": "VERIFIED ACCESS: Official api.bseindia.com JSON endpoint with Referer header and polite throttling.",
       "current_run_status": "SUCCESS",
-      "records_retrieved": 23,
-      "records_accepted": 23,
+      "records_retrieved": 101,
+      "records_accepted": 96,
       "records_rejected": 0,
-      "last_run_timestamp": "2026-12-12T11:57:39+05:30"
+      "last_run_timestamp": "2026-12-12T15:22:46+05:30"
     },
     {
       "source_id": "sebi-filings",
@@ -63,7 +63,7 @@
       "source_type": "Regulator Disclosure Portal",
       "official_url": "https://www.sebi.gov.in/sebirss.xml",
       "accessibility_status": "CONNECTED",
-      "last_successful_fetch": "2026-12-12T11:57:41+05:30",
+      "last_successful_fetch": "2026-12-12T15:22:50+05:30",
       "latest_publication_detected": "11 Dec, 2026 +0530",
       "records_collected": 30,
       "error_status": "NONE",
@@ -73,7 +73,7 @@
       "records_retrieved": 30,
       "records_accepted": 2,
       "records_rejected": 27,
-      "last_run_timestamp": "2026-12-12T11:57:39+05:30"
+      "last_run_timestamp": "2026-12-12T15:22:46+05:30"
     },
     {
       "source_id": "mca-public",
@@ -91,7 +91,7 @@
       "records_retrieved": 0,
       "records_accepted": 0,
       "records_rejected": 0,
-      "last_run_timestamp": "2026-12-12T11:57:39+05:30"
+      "last_run_timestamp": "2026-12-12T15:22:46+05:30"
     },
     {
       "source_id": "company-disclosures",
@@ -109,7 +109,7 @@
       "records_retrieved": 0,
       "records_accepted": 0,
       "records_rejected": 0,
-      "last_run_timestamp": "2026-12-12T11:57:39+05:30"
+      "last_run_timestamp": "2026-12-12T15:22:46+05:30"
     }
   ]
 }
