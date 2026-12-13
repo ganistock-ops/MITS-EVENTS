@@ -1,29 +1,29 @@
 {
   "schema_version": "1.0.0",
   "dataset_mode": "LIVE",
-  "last_updated": "2026-12-12T15:22:50+05:30",
-  "active_reference_date": "2026-12-12",
+  "last_updated": "2026-12-13T10:38:53+05:30",
+  "active_reference_date": "2026-12-13",
   "rolling_window_totals": {
     "total_events": 250,
-    "high_attention": 13,
-    "important": 22,
+    "high_attention": 15,
+    "important": 21,
     "positive_candidates": 0,
-    "negative_risks": 6,
-    "dilution_checks": 13,
+    "negative_risks": 9,
+    "dilution_checks": 12,
     "governance_alerts": 1,
     "shareholder_events": 1,
     "by_priority": {
-      "MODERATE": 40,
-      "LOW PRIORITY": 175,
-      "IMPORTANT": 22,
-      "HIGH ATTENTION": 13
+      "HIGH ATTENTION": 15,
+      "MODERATE": 43,
+      "LOW PRIORITY": 171,
+      "IMPORTANT": 21
     },
     "by_impact": {
-      "INFORMATIONAL": 218,
+      "NEGATIVE RISK": 9,
+      "MIXED IMPACT": 12,
+      "INFORMATIONAL": 215,
       "GOVERNANCE ALERT": 1,
-      "NEGATIVE RISK": 6,
-      "DILUTION CHECK": 13,
-      "MIXED IMPACT": 11,
+      "DILUTION CHECK": 12,
       "SHAREHOLDER EVENT": 1
     },
     "by_sector": {
@@ -36,19 +36,51 @@
       "Metals": 2
     },
     "top_important_event_ids": [
+      "MITS-EVT-20261213-530095-EA1AB7A1",
+      "MITS-EVT-20261213-530095-1AC3E89A",
       "MITS-EVT-20261212-524546-A43F4217",
       "MITS-EVT-20261211-OSIAHYPER-1F06CD45",
-      "MITS-EVT-20261211-SRGHFL-8A9ACC4E",
+      "MITS-EVT-20261213-531289-29200772",
       "MITS-EVT-20261212-544554-30AD20C1",
       "MITS-EVT-20261212-VISL-FAC19BD2",
       "MITS-EVT-20261212-CHEMPLASTS-A7D26361",
       "MITS-EVT-20261212-HDFCLIFE-899175C8",
-      "MITS-EVT-20261212-MPHASIS-E0847FB0",
-      "MITS-EVT-20261212-NAZARA-6DCBA89F",
-      "MITS-EVT-20261211-ENTERO-87BBC15F"
+      "MITS-EVT-20261212-MPHASIS-E0847FB0"
     ]
   },
   "summaries_by_date": {
+    "2026-12-13": {
+      "total_events": 7,
+      "high_attention": 3,
+      "important": 0,
+      "positive_candidates": 0,
+      "negative_risks": 4,
+      "dilution_checks": 0,
+      "governance_alerts": 0,
+      "shareholder_events": 0,
+      "by_priority": {
+        "HIGH ATTENTION": 3,
+        "MODERATE": 3,
+        "LOW PRIORITY": 1
+      },
+      "by_impact": {
+        "NEGATIVE RISK": 4,
+        "MIXED IMPACT": 1,
+        "INFORMATIONAL": 2
+      },
+      "by_sector": {
+        "Others": 7
+      },
+      "top_important_event_ids": [
+        "MITS-EVT-20261213-530095-EA1AB7A1",
+        "MITS-EVT-20261213-530095-1AC3E89A",
+        "MITS-EVT-20261213-531289-29200772",
+        "MITS-EVT-20261213-JINDALPOLY-C6433F9C",
+        "MITS-EVT-20261213-JINDALPOLY-4A41C33A",
+        "MITS-EVT-20261213-GLENMARK-58380667",
+        "MITS-EVT-20261213-JINDALPOLY-8B9C2B2D"
+      ]
+    },
     "2026-12-12": {
       "total_events": 137,
       "high_attention": 7,

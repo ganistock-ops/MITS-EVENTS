@@ -1,0 +1,611 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_mode": "LIVE",
+  "notice": "LIVE PRODUCTION DATASET — Collected from verified official exchange/regulator feeds. Rule-based classifications are informational only and NOT investment advice.",
+  "generated_at": "2026-12-13T10:38:53+05:30",
+  "last_data_refresh_at": "2026-12-13T10:38:53+05:30",
+  "active_reference_date": "2026-12-13",
+  "events": [
+    {
+      "event_id": "MITS-EVT-20261213-530095-EA1AB7A1",
+      "is_demo": false,
+      "company_name": "Pradhin Ltd",
+      "symbol": null,
+      "bse_code": "530095",
+      "isin": null,
+      "mapping_status": "BSE_SCRIP_ONLY",
+      "exchange": "BSE",
+      "sector": "Others",
+      "company_profile": {
+        "industry": "Company Update",
+        "market_cap_tier": "DATA NOT VERIFIED",
+        "listing_exchange": "BSE"
+      },
+      "headline": "Outcome of 8th CoC meeting of Pradhin Limited in CIRP",
+      "original_announcement": "Pradhin Ltd - 530095 - Corporate Insolvency Resolution Process (CIRP)-Outcome of meeting of Committee of Creditors | Outcome of 8th CoC meeting of Pradhin Limited in CIRP",
+      "summary": "Pradhin Ltd — Insolvency and Resolution disclosure collected from BSE Corporate Announcements.",
+      "event_category": "Insolvency and Resolution",
+      "classification_confidence": "HIGH",
+      "needs_review": false,
+      "priority": "HIGH ATTENTION",
+      "priority_score": 78,
+      "impact_classification": "NEGATIVE RISK",
+      "event_date": "2026-12-13",
+      "published_at": "2026-12-13T10:03:56+05:30",
+      "collected_at": "2026-12-13T10:38:51+05:30",
+      "source_name": "BSE Corporate Announcements",
+      "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/f5ce5d90-b194-4784-931f-1eeea85c9c62.pdf",
+      "alternate_sources": [
+        {
+          "exchange": "BSE",
+          "source_name": "BSE Corporate Announcements",
+          "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/f5ce5d90-b194-4784-931f-1eeea85c9c62.pdf",
+          "published_at": "2026-12-13T10:03:56+05:30"
+        }
+      ],
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "DATA NOT VERIFIED",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "DATA NOT VERIFIED",
+        "promoter_holding_change": "DATA NOT VERIFIED",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "DATA NOT VERIFIED",
+        "counterparty": "DATA NOT VERIFIED",
+        "extracted_points": [
+          "Source: BSE Corporate Announcements (BSE)",
+          "Original disclosure category: Company Update / Outcome of meeting of Committee of Creditors"
+        ]
+      },
+      "high_priority_rationale": [
+        "Adverse regulatory/enforcement or legal action disclosed."
+      ],
+      "interpretation": {
+        "methodology": "Governance & Regulatory Analysis v1.0",
+        "rule_inputs": [
+          {
+            "label": "Financial Exposure",
+            "value": "DATA NOT VERIFIED",
+            "status": "UNVERIFIED"
+          },
+          {
+            "label": "Regulatory / Legal Signal",
+            "value": "NEGATIVE RISK",
+            "status": "VERIFIED"
+          }
+        ],
+        "rule_notes": "Adverse regulatory/enforcement or legal action disclosed.",
+        "what_to_monitor": [
+          "Full exchange PDF attachment, statutory annexures, and management response."
+        ]
+      },
+      "positive_factors": [
+        "Formal exchange/regulator transparency preserved with direct source link."
+      ],
+      "risk_factors": [
+        "Potential monetary liability, compliance overhang, or legal uncertainty."
+      ],
+      "unverified_fields": [
+        "Verified NSE trading symbol (BSE code or unmapped entity only)",
+        "Verified company-to-sector classification"
+      ],
+      "data_verification_status": "PARTIAL_DATA_NOT_VERIFIED",
+      "duplicate_group_id": "DUP-20261213-EA1AB7A1",
+      "last_updated": "2026-12-13T10:38:53+05:30"
+    },
+    {
+      "event_id": "MITS-EVT-20261213-530095-1AC3E89A",
+      "is_demo": false,
+      "company_name": "Pradhin Ltd",
+      "symbol": null,
+      "bse_code": "530095",
+      "isin": null,
+      "mapping_status": "BSE_SCRIP_ONLY",
+      "exchange": "BSE",
+      "sector": "Others",
+      "company_profile": {
+        "industry": "Company Update",
+        "market_cap_tier": "DATA NOT VERIFIED",
+        "listing_exchange": "BSE"
+      },
+      "headline": "7th CoC Meeting of Pradhin Limited in CIRP",
+      "original_announcement": "Pradhin Ltd - 530095 - Corporate Insolvency Resolution Process (CIRP)-Outcome of meeting of Committee of Creditors | 7th CoC Meeting of Pradhin Limited in CIRP",
+      "summary": "Pradhin Ltd — Insolvency and Resolution disclosure collected from BSE Corporate Announcements.",
+      "event_category": "Insolvency and Resolution",
+      "classification_confidence": "HIGH",
+      "needs_review": false,
+      "priority": "HIGH ATTENTION",
+      "priority_score": 78,
+      "impact_classification": "NEGATIVE RISK",
+      "event_date": "2026-12-13",
+      "published_at": "2026-12-13T09:57:00+05:30",
+      "collected_at": "2026-12-13T10:38:51+05:30",
+      "source_name": "BSE Corporate Announcements",
+      "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/6ad3b1f8-65da-48b0-9455-2aa8368a6e00.pdf",
+      "alternate_sources": [
+        {
+          "exchange": "BSE",
+          "source_name": "BSE Corporate Announcements",
+          "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/6ad3b1f8-65da-48b0-9455-2aa8368a6e00.pdf",
+          "published_at": "2026-12-13T09:57:00+05:30"
+        }
+      ],
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "DATA NOT VERIFIED",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "DATA NOT VERIFIED",
+        "promoter_holding_change": "DATA NOT VERIFIED",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "DATA NOT VERIFIED",
+        "counterparty": "DATA NOT VERIFIED",
+        "extracted_points": [
+          "Source: BSE Corporate Announcements (BSE)",
+          "Original disclosure category: Company Update / Outcome of meeting of Committee of Creditors"
+        ]
+      },
+      "high_priority_rationale": [
+        "Adverse regulatory/enforcement or legal action disclosed."
+      ],
+      "interpretation": {
+        "methodology": "Governance & Regulatory Analysis v1.0",
+        "rule_inputs": [
+          {
+            "label": "Financial Exposure",
+            "value": "DATA NOT VERIFIED",
+            "status": "UNVERIFIED"
+          },
+          {
+            "label": "Regulatory / Legal Signal",
+            "value": "NEGATIVE RISK",
+            "status": "VERIFIED"
+          }
+        ],
+        "rule_notes": "Adverse regulatory/enforcement or legal action disclosed.",
+        "what_to_monitor": [
+          "Full exchange PDF attachment, statutory annexures, and management response."
+        ]
+      },
+      "positive_factors": [
+        "Formal exchange/regulator transparency preserved with direct source link."
+      ],
+      "risk_factors": [
+        "Potential monetary liability, compliance overhang, or legal uncertainty."
+      ],
+      "unverified_fields": [
+        "Verified NSE trading symbol (BSE code or unmapped entity only)",
+        "Verified company-to-sector classification"
+      ],
+      "data_verification_status": "PARTIAL_DATA_NOT_VERIFIED",
+      "duplicate_group_id": "DUP-20261213-1AC3E89A",
+      "last_updated": "2026-12-13T10:38:53+05:30"
+    },
+    {
+      "event_id": "MITS-EVT-20261213-531289-29200772",
+      "is_demo": false,
+      "company_name": "National Fittings Ltd",
+      "symbol": null,
+      "bse_code": "531289",
+      "isin": null,
+      "mapping_status": "BSE_SCRIP_ONLY",
+      "exchange": "BSE",
+      "sector": "Others",
+      "company_profile": {
+        "industry": "Company Update",
+        "market_cap_tier": "DATA NOT VERIFIED",
+        "listing_exchange": "BSE"
+      },
+      "headline": "We are in receipt of observation letter from BSE/SEBI regarding the Scheme of Amalgamation between Avisa Private Limited & Banil Castings Private Limited with National Fittings Limited ....",
+      "original_announcement": "National Fittings Ltd - 531289 - Announcement under Regulation 30 (LODR)-Scheme of Arrangement | We are in receipt of observation letter from BSE/SEBI regarding the Scheme of Amalgamation between Avisa Private Limited & Banil Castings Private Limited with National Fittings Limited .... | We are in receipt of observation letter from BSE/SEBI regarding the Scheme of Amalgamation between Avisa Private Limited & Banil Castings Private Limited with National Fittings Limited and the company taking steps to file application of the scheme with Hon\"ble NCLT, Ahmedabad Bench.",
+      "summary": "National Fittings Ltd — Merger disclosure collected from BSE Corporate Announcements.",
+      "event_category": "Merger",
+      "classification_confidence": "HIGH",
+      "needs_review": false,
+      "priority": "HIGH ATTENTION",
+      "priority_score": 76,
+      "impact_classification": "MIXED IMPACT",
+      "event_date": "2026-12-13",
+      "published_at": "2026-12-13T07:02:43+05:30",
+      "collected_at": "2026-12-13T10:38:51+05:30",
+      "source_name": "BSE Corporate Announcements",
+      "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/81010483-54b7-4f05-922d-6fb1229f9ea0.pdf",
+      "alternate_sources": [
+        {
+          "exchange": "BSE",
+          "source_name": "BSE Corporate Announcements",
+          "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/81010483-54b7-4f05-922d-6fb1229f9ea0.pdf",
+          "published_at": "2026-12-13T07:02:43+05:30"
+        }
+      ],
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "DATA NOT VERIFIED",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "DATA NOT VERIFIED",
+        "promoter_holding_change": "DATA NOT VERIFIED",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "DATA NOT VERIFIED",
+        "counterparty": "DATA NOT VERIFIED",
+        "extracted_points": [
+          "Source: BSE Corporate Announcements (BSE)",
+          "Original disclosure category: Company Update / Scheme of Arrangement"
+        ]
+      },
+      "high_priority_rationale": [
+        "Corporate restructuring / strategic transaction classified under Merger."
+      ],
+      "interpretation": {
+        "methodology": "M&A & Strategic Transaction Analysis v1.0",
+        "rule_inputs": [
+          {
+            "label": "Deal Consideration",
+            "value": "DATA NOT VERIFIED",
+            "status": "UNVERIFIED"
+          },
+          {
+            "label": "Ownership %",
+            "value": "DATA NOT VERIFIED",
+            "status": "UNVERIFIED"
+          }
+        ],
+        "rule_notes": "Corporate restructuring / strategic transaction classified under Merger.",
+        "what_to_monitor": [
+          "Definitive agreement conditions, regulatory approvals, and financial closure."
+        ]
+      },
+      "positive_factors": [
+        "Formal exchange/regulator transparency preserved with direct source link."
+      ],
+      "risk_factors": [
+        "Binding consideration, margin contribution, and timeline require full PDF verification."
+      ],
+      "unverified_fields": [
+        "Verified NSE trading symbol (BSE code or unmapped entity only)",
+        "Verified company-to-sector classification"
+      ],
+      "data_verification_status": "PARTIAL_DATA_NOT_VERIFIED",
+      "duplicate_group_id": "DUP-20261213-29200772",
+      "last_updated": "2026-12-13T10:38:53+05:30"
+    },
+    {
+      "event_id": "MITS-EVT-20261213-GLENMARK-58380667",
+      "is_demo": false,
+      "company_name": "Glenmark Pharmaceuticals Limited",
+      "symbol": "GLENMARK",
+      "bse_code": "532296",
+      "isin": "INE935A01035",
+      "mapping_status": "VERIFIED_NSE_MASTER",
+      "exchange": "NSE & BSE",
+      "sector": "Others",
+      "company_profile": {
+        "industry": "Company Update",
+        "market_cap_tier": "DATA NOT VERIFIED",
+        "listing_exchange": "NSE & BSE"
+      },
+      "headline": "Ichnos Glenmark Innovation (IGI) Announces Upadted Clinical Data of ISB 2001 (ABBV-2001) Trispecific T-Cell Engager in Heavily Pretreated Patients with Relapsed/ Refractory Multiple Myeloma ....",
+      "original_announcement": "Glenmark Pharmaceuticals Ltd - 532296 - Announcement under Regulation 30 (LODR)-Press Release / Media Release | Ichnos Glenmark Innovation (IGI) Announces Upadted Clinical Data of ISB 2001 (ABBV-2001) Trispecific T-Cell Engager in Heavily Pretreated Patients with Relapsed/ Refractory Multiple Myeloma .... | Ichnos Glenmark Innovation (IGI) Announces Upadted Clinical Data of ISB 2001 (ABBV-2001) Trispecific T-Cell Engager in Heavily Pretreated Patients with Relapsed/ Refractory Multiple Myeloma at the 68th ASH Annual Meeting.",
+      "summary": "Glenmark Pharmaceuticals Limited — Major Business Developments disclosure collected from BSE Corporate Announcements.",
+      "event_category": "Major Business Developments",
+      "classification_confidence": "HIGH",
+      "needs_review": false,
+      "priority": "MODERATE",
+      "priority_score": 42,
+      "impact_classification": "INFORMATIONAL",
+      "event_date": "2026-12-13",
+      "published_at": "2026-12-13T04:06:33+05:30",
+      "collected_at": "2026-12-13T10:38:51+05:30",
+      "source_name": "BSE Corporate Announcements",
+      "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/f1d4035b-caa8-461c-be95-139f2a9ee555.pdf",
+      "alternate_sources": [
+        {
+          "exchange": "BSE",
+          "source_name": "BSE Corporate Announcements",
+          "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/f1d4035b-caa8-461c-be95-139f2a9ee555.pdf",
+          "published_at": "2026-12-13T04:06:33+05:30"
+        },
+        {
+          "exchange": "NSE",
+          "source_name": "NSE RSS Feeds",
+          "source_url": "https://nsearchives.nseindia.in/corporate/GLENMARK_13122026040300_SEPressRelease13122026.pdf",
+          "published_at": "2026-12-13T04:03:18+05:30"
+        }
+      ],
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "DATA NOT VERIFIED",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "DATA NOT VERIFIED",
+        "promoter_holding_change": "DATA NOT VERIFIED",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "DATA NOT VERIFIED",
+        "counterparty": "DATA NOT VERIFIED",
+        "extracted_points": [
+          "Source: BSE Corporate Announcements (NSE & BSE)",
+          "Original disclosure category: Company Update / Press Release / Media Release"
+        ]
+      },
+      "high_priority_rationale": [
+        "Routine or non-quantified corporate disclosure retained for completeness."
+      ],
+      "interpretation": {
+        "methodology": "General Materiality Screen v1.0",
+        "rule_inputs": [
+          {
+            "label": "Classification Confidence",
+            "value": "HIGH",
+            "status": "VERIFIED"
+          }
+        ],
+        "rule_notes": "Routine or non-quantified corporate disclosure retained for completeness.",
+        "what_to_monitor": [
+          "Verify attached filing PDF if further operational details are required."
+        ]
+      },
+      "positive_factors": [
+        "Formal exchange/regulator transparency preserved with direct source link."
+      ],
+      "risk_factors": [
+        "Full quantitative context should be verified directly in the attached source PDF."
+      ],
+      "unverified_fields": [
+        "Verified company-to-sector classification"
+      ],
+      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
+      "duplicate_group_id": "DUP-20261213-58380667",
+      "last_updated": "2026-12-13T10:38:53+05:30"
+    },
+    {
+      "event_id": "MITS-EVT-20261213-JINDALPOLY-C6433F9C",
+      "is_demo": false,
+      "company_name": "Jindal Poly Films Limited",
+      "symbol": "JINDALPOLY",
+      "bse_code": null,
+      "isin": "INE197D01010",
+      "mapping_status": "VERIFIED_NSE_MASTER",
+      "exchange": "NSE",
+      "sector": "Others",
+      "company_profile": {
+        "industry": "NSE RSS Disclosure",
+        "market_cap_tier": "DATA NOT VERIFIED",
+        "listing_exchange": "NSE"
+      },
+      "headline": "About Pendency of any litigation(s) or dispute(s)-(Sub-para 8-Para B)",
+      "original_announcement": "JINDAL POLY FILMS LIMITED has informed the Exchange about Pendency of any litigation(s) or dispute(s)-(Sub-para 8-Para B) |SUBJECT: Pendency of any litigation(s) or dispute(s)-(Sub-para 8-Para B)",
+      "summary": "Jindal Poly Films Limited — Material Litigation disclosure collected from NSE RSS Feeds.",
+      "event_category": "Material Litigation",
+      "classification_confidence": "HIGH",
+      "needs_review": false,
+      "priority": "MODERATE",
+      "priority_score": 54,
+      "impact_classification": "NEGATIVE RISK",
+      "event_date": "2026-12-13",
+      "published_at": "2026-12-13T00:34:48+05:30",
+      "collected_at": "2026-12-13T10:38:51+05:30",
+      "source_name": "NSE RSS Feeds",
+      "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_PARA_B_490_WebXMLFile_20261213_003447581.xml",
+      "alternate_sources": [
+        {
+          "exchange": "NSE",
+          "source_name": "NSE RSS Feeds",
+          "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_PARA_B_490_WebXMLFile_20261213_003447581.xml",
+          "published_at": "2026-12-13T00:34:48+05:30"
+        }
+      ],
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "DATA NOT VERIFIED",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "DATA NOT VERIFIED",
+        "promoter_holding_change": "DATA NOT VERIFIED",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "DATA NOT VERIFIED",
+        "counterparty": "DATA NOT VERIFIED",
+        "extracted_points": [
+          "Source: NSE RSS Feeds (NSE)",
+          "Original disclosure category: NSE RSS Disclosure / Online Announcements"
+        ]
+      },
+      "high_priority_rationale": [
+        "Governance/regulatory disclosure logged under Material Litigation."
+      ],
+      "interpretation": {
+        "methodology": "Governance & Regulatory Analysis v1.0",
+        "rule_inputs": [
+          {
+            "label": "Financial Exposure",
+            "value": "DATA NOT VERIFIED",
+            "status": "UNVERIFIED"
+          },
+          {
+            "label": "Regulatory / Legal Signal",
+            "value": "NEGATIVE RISK",
+            "status": "VERIFIED"
+          }
+        ],
+        "rule_notes": "Governance/regulatory disclosure logged under Material Litigation.",
+        "what_to_monitor": [
+          "Full exchange PDF attachment, statutory annexures, and management response."
+        ]
+      },
+      "positive_factors": [
+        "Formal exchange/regulator transparency preserved with direct source link."
+      ],
+      "risk_factors": [
+        "Full quantitative context should be verified directly in the attached source PDF."
+      ],
+      "unverified_fields": [
+        "Verified company-to-sector classification"
+      ],
+      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
+      "duplicate_group_id": "DUP-20261213-C6433F9C",
+      "last_updated": "2026-12-13T10:38:53+05:30"
+    },
+    {
+      "event_id": "MITS-EVT-20261213-JINDALPOLY-4A41C33A",
+      "is_demo": false,
+      "company_name": "Jindal Poly Films Limited",
+      "symbol": "JINDALPOLY",
+      "bse_code": null,
+      "isin": "INE197D01010",
+      "mapping_status": "VERIFIED_NSE_MASTER",
+      "exchange": "NSE",
+      "sector": "Others",
+      "company_profile": {
+        "industry": "NSE RSS Disclosure",
+        "market_cap_tier": "DATA NOT VERIFIED",
+        "listing_exchange": "NSE"
+      },
+      "headline": "About Pendency of Litigation(s)/dispute(s)",
+      "original_announcement": "Jindal Poly Films Limited has informed the Exchange about Pendency of Litigation(s)/dispute(s) |SUBJECT: Pendency of Litigation(s)/dispute(s) or the outcome impacting the Company",
+      "summary": "Jindal Poly Films Limited — Material Litigation disclosure collected from NSE RSS Feeds.",
+      "event_category": "Material Litigation",
+      "classification_confidence": "HIGH",
+      "needs_review": false,
+      "priority": "MODERATE",
+      "priority_score": 54,
+      "impact_classification": "NEGATIVE RISK",
+      "event_date": "2026-12-13",
+      "published_at": "2026-12-13T00:32:43+05:30",
+      "collected_at": "2026-12-13T10:38:51+05:30",
+      "source_name": "NSE RSS Feeds",
+      "source_url": "https://nsearchives.nseindia.in/corporate/JINDALPOLY_13122026003226_JPFLSEIntimationLegal.pdf",
+      "alternate_sources": [
+        {
+          "exchange": "NSE",
+          "source_name": "NSE RSS Feeds",
+          "source_url": "https://nsearchives.nseindia.in/corporate/JINDALPOLY_13122026003226_JPFLSEIntimationLegal.pdf",
+          "published_at": "2026-12-13T00:32:43+05:30"
+        }
+      ],
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "DATA NOT VERIFIED",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "DATA NOT VERIFIED",
+        "promoter_holding_change": "DATA NOT VERIFIED",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "DATA NOT VERIFIED",
+        "counterparty": "DATA NOT VERIFIED",
+        "extracted_points": [
+          "Source: NSE RSS Feeds (NSE)",
+          "Original disclosure category: NSE RSS Disclosure / Online Announcements"
+        ]
+      },
+      "high_priority_rationale": [
+        "Governance/regulatory disclosure logged under Material Litigation."
+      ],
+      "interpretation": {
+        "methodology": "Governance & Regulatory Analysis v1.0",
+        "rule_inputs": [
+          {
+            "label": "Financial Exposure",
+            "value": "DATA NOT VERIFIED",
+            "status": "UNVERIFIED"
+          },
+          {
+            "label": "Regulatory / Legal Signal",
+            "value": "NEGATIVE RISK",
+            "status": "VERIFIED"
+          }
+        ],
+        "rule_notes": "Governance/regulatory disclosure logged under Material Litigation.",
+        "what_to_monitor": [
+          "Full exchange PDF attachment, statutory annexures, and management response."
+        ]
+      },
+      "positive_factors": [
+        "Formal exchange/regulator transparency preserved with direct source link."
+      ],
+      "risk_factors": [
+        "Full quantitative context should be verified directly in the attached source PDF."
+      ],
+      "unverified_fields": [
+        "Verified company-to-sector classification"
+      ],
+      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
+      "duplicate_group_id": "DUP-20261213-4A41C33A",
+      "last_updated": "2026-12-13T10:38:53+05:30"
+    },
+    {
+      "event_id": "MITS-EVT-20261213-JINDALPOLY-8B9C2B2D",
+      "is_demo": false,
+      "company_name": "Jindal Poly Films Limited",
+      "symbol": "JINDALPOLY",
+      "bse_code": "500227",
+      "isin": "INE197D01010",
+      "mapping_status": "VERIFIED_NSE_MASTER",
+      "exchange": "BSE",
+      "sector": "Others",
+      "company_profile": {
+        "industry": "Company Update",
+        "market_cap_tier": "DATA NOT VERIFIED",
+        "listing_exchange": "BSE"
+      },
+      "headline": "Disclosure",
+      "original_announcement": "Jindal Poly Films Ltd - 500227 - Disclosure Under Regulation 30 Of The Securities And Exchange Board Of India (Listing Obligations And Disclosure Requirements) Regulations, 2015 | Disclosure",
+      "summary": "Jindal Poly Films Limited — Other Important Announcements disclosure collected from BSE Corporate Announcements.",
+      "event_category": "Other Important Announcements",
+      "classification_confidence": "NEEDS_REVIEW",
+      "needs_review": true,
+      "priority": "LOW PRIORITY",
+      "priority_score": 28,
+      "impact_classification": "INFORMATIONAL",
+      "event_date": "2026-12-13",
+      "published_at": "2026-12-13T00:29:24+05:30",
+      "collected_at": "2026-12-13T10:38:51+05:30",
+      "source_name": "BSE Corporate Announcements",
+      "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/efa634ed-d829-4324-ac6b-c7667614fbd8.pdf",
+      "alternate_sources": [
+        {
+          "exchange": "BSE",
+          "source_name": "BSE Corporate Announcements",
+          "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/efa634ed-d829-4324-ac6b-c7667614fbd8.pdf",
+          "published_at": "2026-12-13T00:29:24+05:30"
+        }
+      ],
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "DATA NOT VERIFIED",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "DATA NOT VERIFIED",
+        "promoter_holding_change": "DATA NOT VERIFIED",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "DATA NOT VERIFIED",
+        "counterparty": "DATA NOT VERIFIED",
+        "extracted_points": [
+          "Source: BSE Corporate Announcements (BSE)",
+          "Original disclosure category: Company Update / General"
+        ]
+      },
+      "high_priority_rationale": [
+        "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns."
+      ],
+      "interpretation": {
+        "methodology": "General Materiality Screen v1.0",
+        "rule_inputs": [
+          {
+            "label": "Classification Confidence",
+            "value": "NEEDS_REVIEW",
+            "status": "VERIFIED"
+          }
+        ],
+        "rule_notes": "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns.",
+        "what_to_monitor": [
+          "Verify attached filing PDF if further operational details are required."
+        ]
+      },
+      "positive_factors": [
+        "Formal exchange/regulator transparency preserved with direct source link."
+      ],
+      "risk_factors": [
+        "Full quantitative context should be verified directly in the attached source PDF."
+      ],
+      "unverified_fields": [
+        "Verified company-to-sector classification"
+      ],
+      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
+      "duplicate_group_id": "DUP-20261213-8B9C2B2D",
+      "last_updated": "2026-12-13T10:38:53+05:30"
+    }
+  ]
+}
