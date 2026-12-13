@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "dataset_mode": "LIVE",
-  "last_updated": "2026-12-13T10:38:53+05:30",
+  "last_updated": "2026-12-13T13:12:21+05:30",
   "active_reference_date": "2026-12-13",
   "rolling_window_totals": {
     "total_events": 250,
@@ -13,21 +13,22 @@
     "governance_alerts": 1,
     "shareholder_events": 1,
     "by_priority": {
+      "MODERATE": 45,
+      "LOW PRIORITY": 169,
       "HIGH ATTENTION": 15,
-      "MODERATE": 43,
-      "LOW PRIORITY": 171,
       "IMPORTANT": 21
     },
     "by_impact": {
+      "INFORMATIONAL": 215,
       "NEGATIVE RISK": 9,
       "MIXED IMPACT": 12,
-      "INFORMATIONAL": 215,
       "GOVERNANCE ALERT": 1,
       "DILUTION CHECK": 12,
       "SHAREHOLDER EVENT": 1
     },
     "by_sector": {
-      "Others": 231,
+      "Others": 230,
+      "Auto": 1,
       "Chemicals": 9,
       "Banking": 3,
       "Energy": 1,
@@ -50,7 +51,7 @@
   },
   "summaries_by_date": {
     "2026-12-13": {
-      "total_events": 7,
+      "total_events": 11,
       "high_attention": 3,
       "important": 0,
       "positive_candidates": 0,
@@ -59,17 +60,18 @@
       "governance_alerts": 0,
       "shareholder_events": 0,
       "by_priority": {
-        "HIGH ATTENTION": 3,
-        "MODERATE": 3,
-        "LOW PRIORITY": 1
+        "MODERATE": 5,
+        "LOW PRIORITY": 3,
+        "HIGH ATTENTION": 3
       },
       "by_impact": {
+        "INFORMATIONAL": 6,
         "NEGATIVE RISK": 4,
-        "MIXED IMPACT": 1,
-        "INFORMATIONAL": 2
+        "MIXED IMPACT": 1
       },
       "by_sector": {
-        "Others": 7
+        "Others": 10,
+        "Auto": 1
       },
       "top_important_event_ids": [
         "MITS-EVT-20261213-530095-EA1AB7A1",
@@ -77,8 +79,11 @@
         "MITS-EVT-20261213-531289-29200772",
         "MITS-EVT-20261213-JINDALPOLY-C6433F9C",
         "MITS-EVT-20261213-JINDALPOLY-4A41C33A",
+        "MITS-EVT-20261213-511764-63205375",
+        "MITS-EVT-20261213-IWP-DB19D725",
         "MITS-EVT-20261213-GLENMARK-58380667",
-        "MITS-EVT-20261213-JINDALPOLY-8B9C2B2D"
+        "MITS-EVT-20261213-PFOCUS-81176CC0",
+        "MITS-EVT-20261213-MARUTI-99D1644F"
       ]
     },
     "2026-12-12": {
