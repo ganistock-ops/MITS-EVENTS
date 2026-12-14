@@ -1,0 +1,1619 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_mode": "LIVE",
+  "notice": "LIVE PRODUCTION DATASET — Collected from verified official exchange/regulator feeds. Rule-based classifications are informational only and NOT investment advice.",
+  "generated_at": "2026-12-14T09:48:14+05:30",
+  "last_data_refresh_at": "2026-12-14T09:48:14+05:30",
+  "active_reference_date": "2026-12-14",
+  "events": [
+    {
+      "event_id": "MITS-EVT-20261214-SWANDEF-2F618BAF",
+      "is_demo": false,
+      "company_name": "Swan Defence and Heavy Industries Limited",
+      "symbol": "SWANDEF",
+      "bse_code": null,
+      "isin": "INE542F01020",
+      "mapping_status": "VERIFIED_NSE_MASTER",
+      "exchange": "NSE",
+      "sector": "Others",
+      "company_profile": {
+        "industry": "NSE RSS Disclosure",
+        "market_cap_tier": "DATA NOT VERIFIED",
+        "listing_exchange": "NSE"
+      },
+      "headline": "Regarding Cessation of Mr Arvind Jayasing Morbale as Whole-Time Director of the company w.e.f. the close of business hours on December 13, 2026.",
+      "original_announcement": "Swan Defence and Heavy Industries Limited has informed the Exchange regarding Cessation of Mr Arvind Jayasing Morbale as Whole-Time Director of the company w.e.f. the close of business hours on December 13, 2026. |SUBJECT: Cessation",
+      "summary": "Swan Defence and Heavy Industries Limited — Management Changes disclosure collected from NSE RSS Feeds.",
+      "event_category": "Management Changes",
+      "classification_confidence": "HIGH",
+      "needs_review": false,
+      "priority": "IMPORTANT",
+      "priority_score": 64,
+      "impact_classification": "GOVERNANCE ALERT",
+      "event_date": "2026-12-14",
+      "published_at": "2026-12-14T09:46:34+05:30",
+      "collected_at": "2026-12-14T09:48:13+05:30",
+      "source_name": "NSE RSS Feeds",
+      "source_url": "https://nsearchives.nseindia.in/corporate/SWANRNEL_14122026094539_Reg_30_WTD_-_Copy.pdf",
+      "alternate_sources": [
+        {
+          "exchange": "NSE",
+          "source_name": "NSE RSS Feeds",
+          "source_url": "https://nsearchives.nseindia.in/corporate/SWANRNEL_14122026094539_Reg_30_WTD_-_Copy.pdf",
+          "published_at": "2026-12-14T09:46:34+05:30"
+        }
+      ],
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "DATA NOT VERIFIED",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "DATA NOT VERIFIED",
+        "promoter_holding_change": "DATA NOT VERIFIED",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "DATA NOT VERIFIED",
+        "counterparty": "DATA NOT VERIFIED",
+        "extracted_points": [
+          "Source: NSE RSS Feeds (NSE)",
+          "Original disclosure category: NSE RSS Disclosure / Online Announcements"
+        ]
+      },
+      "high_priority_rationale": [
+        "Key executive / director resignation requires continuity assessment."
+      ],
+      "interpretation": {
+        "methodology": "Governance & Regulatory Analysis v1.0",
+        "rule_inputs": [
+          {
+            "label": "Financial Exposure",
+            "value": "DATA NOT VERIFIED",
+            "status": "UNVERIFIED"
+          },
+          {
+            "label": "Regulatory / Legal Signal",
+            "value": "GOVERNANCE ALERT",
+            "status": "VERIFIED"
+          }
+        ],
+        "rule_notes": "Key executive / director resignation requires continuity assessment.",
+        "what_to_monitor": [
+          "Full exchange PDF attachment, statutory annexures, and management response."
+        ]
+      },
+      "positive_factors": [
+        "Formal exchange/regulator transparency preserved with direct source link."
+      ],
+      "risk_factors": [
+        "Full quantitative context should be verified directly in the attached source PDF."
+      ],
+      "unverified_fields": [
+        "Verified company-to-sector classification"
+      ],
+      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
+      "duplicate_group_id": "DUP-20261214-2F618BAF",
+      "last_updated": "2026-12-14T09:48:14+05:30"
+    },
+    {
+      "event_id": "MITS-EVT-20261214-GFLLIMITED-20924A83",
+      "is_demo": false,
+      "company_name": "GFL Limited",
+      "symbol": "GFLLIMITED",
+      "bse_code": null,
+      "isin": "INE538A01037",
+      "mapping_status": "VERIFIED_NSE_MASTER",
+      "exchange": "NSE",
+      "sector": "Others",
+      "company_profile": {
+        "industry": "NSE RSS Disclosure",
+        "market_cap_tier": "DATA NOT VERIFIED",
+        "listing_exchange": "NSE"
+      },
+      "headline": "The Exchange has sought clarification from GFL Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requiremen...",
+      "original_announcement": "The Exchange has sought clarification from GFL Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company is required to clarify the following: The response of the Company is awaited. |SUBJECT: Clarification - Financial Results",
+      "summary": "GFL Limited — Other Important Announcements disclosure collected from NSE RSS Feeds.",
+      "event_category": "Other Important Announcements",
+      "classification_confidence": "NEEDS_REVIEW",
+      "needs_review": true,
+      "priority": "LOW PRIORITY",
+      "priority_score": 28,
+      "impact_classification": "INFORMATIONAL",
+      "event_date": "2026-12-14",
+      "published_at": "2026-12-14T09:46:20+05:30",
+      "collected_at": "2026-12-14T09:48:13+05:30",
+      "source_name": "NSE RSS Feeds",
+      "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
+      "alternate_sources": [
+        {
+          "exchange": "NSE",
+          "source_name": "NSE RSS Feeds",
+          "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
+          "published_at": "2026-12-14T09:46:20+05:30"
+        }
+      ],
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "DATA NOT VERIFIED",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "DATA NOT VERIFIED",
+        "promoter_holding_change": "DATA NOT VERIFIED",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "DATA NOT VERIFIED",
+        "counterparty": "DATA NOT VERIFIED",
+        "extracted_points": [
+          "Source: NSE RSS Feeds (NSE)",
+          "Original disclosure category: NSE RSS Disclosure / Online Announcements"
+        ]
+      },
+      "high_priority_rationale": [
+        "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns."
+      ],
+      "interpretation": {
+        "methodology": "General Materiality Screen v1.0",
+        "rule_inputs": [
+          {
+            "label": "Classification Confidence",
+            "value": "NEEDS_REVIEW",
+            "status": "VERIFIED"
+          }
+        ],
+        "rule_notes": "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns.",
+        "what_to_monitor": [
+          "Verify attached filing PDF if further operational details are required."
+        ]
+      },
+      "positive_factors": [
+        "Formal exchange/regulator transparency preserved with direct source link."
+      ],
+      "risk_factors": [
+        "Full quantitative context should be verified directly in the attached source PDF."
+      ],
+      "unverified_fields": [
+        "Verified company-to-sector classification"
+      ],
+      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
+      "duplicate_group_id": "DUP-20261214-20924A83",
+      "last_updated": "2026-12-14T09:48:14+05:30"
+    },
+    {
+      "event_id": "MITS-EVT-20261214-SHAHINVEST-DC399DF8",
+      "is_demo": false,
+      "company_name": "Shah Investor's Home Limited",
+      "symbol": "SHAHINVEST",
+      "bse_code": null,
+      "isin": "INE029N01014",
+      "mapping_status": "VERIFIED_NSE_MASTER",
+      "exchange": "NSE",
+      "sector": "Others",
+      "company_profile": {
+        "industry": "NSE RSS Disclosure",
+        "market_cap_tier": "DATA NOT VERIFIED",
+        "listing_exchange": "NSE"
+      },
+      "headline": "The Exchange has sought clarification from Shah Investor's Home Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disc...",
+      "original_announcement": "The Exchange has sought clarification from Shah Investor's Home Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company is required to clarify the following: The response of the Company is awaited. |SUBJECT: Clarification - Financial Results",
+      "summary": "Shah Investor's Home Limited — Other Important Announcements disclosure collected from NSE RSS Feeds.",
+      "event_category": "Other Important Announcements",
+      "classification_confidence": "NEEDS_REVIEW",
+      "needs_review": true,
+      "priority": "LOW PRIORITY",
+      "priority_score": 28,
+      "impact_classification": "INFORMATIONAL",
+      "event_date": "2026-12-14",
+      "published_at": "2026-12-14T09:43:23+05:30",
+      "collected_at": "2026-12-14T09:48:13+05:30",
+      "source_name": "NSE RSS Feeds",
+      "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
+      "alternate_sources": [
+        {
+          "exchange": "NSE",
+          "source_name": "NSE RSS Feeds",
+          "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
+          "published_at": "2026-12-14T09:43:23+05:30"
+        }
+      ],
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "DATA NOT VERIFIED",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "DATA NOT VERIFIED",
+        "promoter_holding_change": "DATA NOT VERIFIED",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "DATA NOT VERIFIED",
+        "counterparty": "DATA NOT VERIFIED",
+        "extracted_points": [
+          "Source: NSE RSS Feeds (NSE)",
+          "Original disclosure category: NSE RSS Disclosure / Online Announcements"
+        ]
+      },
+      "high_priority_rationale": [
+        "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns."
+      ],
+      "interpretation": {
+        "methodology": "General Materiality Screen v1.0",
+        "rule_inputs": [
+          {
+            "label": "Classification Confidence",
+            "value": "NEEDS_REVIEW",
+            "status": "VERIFIED"
+          }
+        ],
+        "rule_notes": "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns.",
+        "what_to_monitor": [
+          "Verify attached filing PDF if further operational details are required."
+        ]
+      },
+      "positive_factors": [
+        "Formal exchange/regulator transparency preserved with direct source link."
+      ],
+      "risk_factors": [
+        "Full quantitative context should be verified directly in the attached source PDF."
+      ],
+      "unverified_fields": [
+        "Verified company-to-sector classification"
+      ],
+      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
+      "duplicate_group_id": "DUP-20261214-DC399DF8",
+      "last_updated": "2026-12-14T09:48:14+05:30"
+    },
+    {
+      "event_id": "MITS-EVT-20261214-GUJAPOLLO-7F25A70C",
+      "is_demo": false,
+      "company_name": "Gujarat Apollo Industries Limited",
+      "symbol": "GUJAPOLLO",
+      "bse_code": null,
+      "isin": "INE826C01016",
+      "mapping_status": "VERIFIED_NSE_MASTER",
+      "exchange": "NSE",
+      "sector": "Others",
+      "company_profile": {
+        "industry": "NSE RSS Disclosure",
+        "market_cap_tier": "DATA NOT VERIFIED",
+        "listing_exchange": "NSE"
+      },
+      "headline": "The Exchange has sought clarification from Gujarat Apollo Industries Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and...",
+      "original_announcement": "The Exchange has sought clarification from Gujarat Apollo Industries Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company is required to clarify the following: The response of the Company is awaited. |SUBJECT: Clarification - Financial Results",
+      "summary": "Gujarat Apollo Industries Limited — Other Important Announcements disclosure collected from NSE RSS Feeds.",
+      "event_category": "Other Important Announcements",
+      "classification_confidence": "NEEDS_REVIEW",
+      "needs_review": true,
+      "priority": "LOW PRIORITY",
+      "priority_score": 28,
+      "impact_classification": "INFORMATIONAL",
+      "event_date": "2026-12-14",
+      "published_at": "2026-12-14T09:40:27+05:30",
+      "collected_at": "2026-12-14T09:48:13+05:30",
+      "source_name": "NSE RSS Feeds",
+      "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
+      "alternate_sources": [
+        {
+          "exchange": "NSE",
+          "source_name": "NSE RSS Feeds",
+          "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
+          "published_at": "2026-12-14T09:40:27+05:30"
+        }
+      ],
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "DATA NOT VERIFIED",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "DATA NOT VERIFIED",
+        "promoter_holding_change": "DATA NOT VERIFIED",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "DATA NOT VERIFIED",
+        "counterparty": "DATA NOT VERIFIED",
+        "extracted_points": [
+          "Source: NSE RSS Feeds (NSE)",
+          "Original disclosure category: NSE RSS Disclosure / Online Announcements"
+        ]
+      },
+      "high_priority_rationale": [
+        "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns."
+      ],
+      "interpretation": {
+        "methodology": "General Materiality Screen v1.0",
+        "rule_inputs": [
+          {
+            "label": "Classification Confidence",
+            "value": "NEEDS_REVIEW",
+            "status": "VERIFIED"
+          }
+        ],
+        "rule_notes": "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns.",
+        "what_to_monitor": [
+          "Verify attached filing PDF if further operational details are required."
+        ]
+      },
+      "positive_factors": [
+        "Formal exchange/regulator transparency preserved with direct source link."
+      ],
+      "risk_factors": [
+        "Full quantitative context should be verified directly in the attached source PDF."
+      ],
+      "unverified_fields": [
+        "Verified company-to-sector classification"
+      ],
+      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
+      "duplicate_group_id": "DUP-20261214-7F25A70C",
+      "last_updated": "2026-12-14T09:48:14+05:30"
+    },
+    {
+      "event_id": "MITS-EVT-20261214-VIKRAMSOLR-E32C7930",
+      "is_demo": false,
+      "company_name": "Vikram Solar Limited",
+      "symbol": "VIKRAMSOLR",
+      "bse_code": null,
+      "isin": "INE078V01014",
+      "mapping_status": "VERIFIED_NSE_MASTER",
+      "exchange": "NSE",
+      "sector": "Others",
+      "company_profile": {
+        "industry": "NSE RSS Disclosure",
+        "market_cap_tier": "DATA NOT VERIFIED",
+        "listing_exchange": "NSE"
+      },
+      "headline": "The Exchange has sought clarification from Vikram Solar Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure R...",
+      "original_announcement": "The Exchange has sought clarification from Vikram Solar Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company is required to clarify the following: The response of the Company is awaited. |SUBJECT: Clarification - Financial Results",
+      "summary": "Vikram Solar Limited — Other Important Announcements disclosure collected from NSE RSS Feeds.",
+      "event_category": "Other Important Announcements",
+      "classification_confidence": "NEEDS_REVIEW",
+      "needs_review": true,
+      "priority": "LOW PRIORITY",
+      "priority_score": 28,
+      "impact_classification": "INFORMATIONAL",
+      "event_date": "2026-12-14",
+      "published_at": "2026-12-14T09:38:47+05:30",
+      "collected_at": "2026-12-14T09:48:13+05:30",
+      "source_name": "NSE RSS Feeds",
+      "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
+      "alternate_sources": [
+        {
+          "exchange": "NSE",
+          "source_name": "NSE RSS Feeds",
+          "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
+          "published_at": "2026-12-14T09:38:47+05:30"
+        }
+      ],
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "DATA NOT VERIFIED",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "DATA NOT VERIFIED",
+        "promoter_holding_change": "DATA NOT VERIFIED",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "DATA NOT VERIFIED",
+        "counterparty": "DATA NOT VERIFIED",
+        "extracted_points": [
+          "Source: NSE RSS Feeds (NSE)",
+          "Original disclosure category: NSE RSS Disclosure / Online Announcements"
+        ]
+      },
+      "high_priority_rationale": [
+        "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns."
+      ],
+      "interpretation": {
+        "methodology": "General Materiality Screen v1.0",
+        "rule_inputs": [
+          {
+            "label": "Classification Confidence",
+            "value": "NEEDS_REVIEW",
+            "status": "VERIFIED"
+          }
+        ],
+        "rule_notes": "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns.",
+        "what_to_monitor": [
+          "Verify attached filing PDF if further operational details are required."
+        ]
+      },
+      "positive_factors": [
+        "Formal exchange/regulator transparency preserved with direct source link."
+      ],
+      "risk_factors": [
+        "Full quantitative context should be verified directly in the attached source PDF."
+      ],
+      "unverified_fields": [
+        "Verified company-to-sector classification"
+      ],
+      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
+      "duplicate_group_id": "DUP-20261214-E32C7930",
+      "last_updated": "2026-12-14T09:48:14+05:30"
+    },
+    {
+      "event_id": "MITS-EVT-20261214-IZMO-7DC5ACF1",
+      "is_demo": false,
+      "company_name": "IZMO Limited",
+      "symbol": "IZMO",
+      "bse_code": "532341",
+      "isin": "INE848A01014",
+      "mapping_status": "VERIFIED_NSE_MASTER",
+      "exchange": "NSE & BSE",
+      "sector": "Others",
+      "company_profile": {
+        "industry": "Company Update",
+        "market_cap_tier": "DATA NOT VERIFIED",
+        "listing_exchange": "NSE & BSE"
+      },
+      "headline": "Management Update to Shareholders",
+      "original_announcement": "IZMO Ltd-$ - 532341 - Management Update To Shareholders | Management Update to Shareholders",
+      "summary": "IZMO Limited — Other Important Announcements disclosure collected from BSE Corporate Announcements.",
+      "event_category": "Other Important Announcements",
+      "classification_confidence": "NEEDS_REVIEW",
+      "needs_review": true,
+      "priority": "LOW PRIORITY",
+      "priority_score": 28,
+      "impact_classification": "INFORMATIONAL",
+      "event_date": "2026-12-14",
+      "published_at": "2026-12-14T09:35:39+05:30",
+      "collected_at": "2026-12-14T09:48:12+05:30",
+      "source_name": "BSE Corporate Announcements",
+      "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/54cc8b44-d97f-448e-a8cd-c7c3793d76a3.pdf",
+      "alternate_sources": [
+        {
+          "exchange": "BSE",
+          "source_name": "BSE Corporate Announcements",
+          "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/54cc8b44-d97f-448e-a8cd-c7c3793d76a3.pdf",
+          "published_at": "2026-12-14T09:35:39+05:30"
+        },
+        {
+          "exchange": "NSE",
+          "source_name": "NSE RSS Feeds",
+          "source_url": "https://nsearchives.nseindia.in/corporate/IZMO_14122026093318_Intimation.pdf",
+          "published_at": "2026-12-14T09:35:48+05:30"
+        }
+      ],
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "DATA NOT VERIFIED",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "DATA NOT VERIFIED",
+        "promoter_holding_change": "DATA NOT VERIFIED",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "DATA NOT VERIFIED",
+        "counterparty": "DATA NOT VERIFIED",
+        "extracted_points": [
+          "Source: BSE Corporate Announcements (NSE & BSE)",
+          "Original disclosure category: Company Update / General"
+        ]
+      },
+      "high_priority_rationale": [
+        "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns."
+      ],
+      "interpretation": {
+        "methodology": "General Materiality Screen v1.0",
+        "rule_inputs": [
+          {
+            "label": "Classification Confidence",
+            "value": "NEEDS_REVIEW",
+            "status": "VERIFIED"
+          }
+        ],
+        "rule_notes": "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns.",
+        "what_to_monitor": [
+          "Verify attached filing PDF if further operational details are required."
+        ]
+      },
+      "positive_factors": [
+        "Formal exchange/regulator transparency preserved with direct source link."
+      ],
+      "risk_factors": [
+        "Full quantitative context should be verified directly in the attached source PDF."
+      ],
+      "unverified_fields": [
+        "Verified company-to-sector classification"
+      ],
+      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
+      "duplicate_group_id": "DUP-20261214-7DC5ACF1",
+      "last_updated": "2026-12-14T09:48:14+05:30"
+    },
+    {
+      "event_id": "MITS-EVT-20261214-EASEMYTRIP-AFFAA5DE",
+      "is_demo": false,
+      "company_name": "Easy Trip Planners Limited",
+      "symbol": "EASEMYTRIP",
+      "bse_code": null,
+      "isin": "INE07O001026",
+      "mapping_status": "VERIFIED_NSE_MASTER",
+      "exchange": "NSE",
+      "sector": "Others",
+      "company_profile": {
+        "industry": "NSE RSS Disclosure",
+        "market_cap_tier": "DATA NOT VERIFIED",
+        "listing_exchange": "NSE"
+      },
+      "headline": "The Exchange has sought clarification from Easy Trip Planners Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclo...",
+      "original_announcement": "The Exchange has sought clarification from Easy Trip Planners Limited for the quarter ended 30-Sep-2026 with respect to Regulation 33 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. On basis of above the Company is required to clarify the following: The response of the Company is awaited. |SUBJECT: Clarification - Financial Results",
+      "summary": "Easy Trip Planners Limited — Other Important Announcements disclosure collected from NSE RSS Feeds.",
+      "event_category": "Other Important Announcements",
+      "classification_confidence": "NEEDS_REVIEW",
+      "needs_review": true,
+      "priority": "LOW PRIORITY",
+      "priority_score": 28,
+      "impact_classification": "INFORMATIONAL",
+      "event_date": "2026-12-14",
+      "published_at": "2026-12-14T09:33:50+05:30",
+      "collected_at": "2026-12-14T09:48:13+05:30",
+      "source_name": "NSE RSS Feeds",
+      "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
+      "alternate_sources": [
+        {
+          "exchange": "NSE",
+          "source_name": "NSE RSS Feeds",
+          "source_url": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
+          "published_at": "2026-12-14T09:33:50+05:30"
+        }
+      ],
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "DATA NOT VERIFIED",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "DATA NOT VERIFIED",
+        "promoter_holding_change": "DATA NOT VERIFIED",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "DATA NOT VERIFIED",
+        "counterparty": "DATA NOT VERIFIED",
+        "extracted_points": [
+          "Source: NSE RSS Feeds (NSE)",
+          "Original disclosure category: NSE RSS Disclosure / Online Announcements"
+        ]
+      },
+      "high_priority_rationale": [
+        "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns."
+      ],
+      "interpretation": {
+        "methodology": "General Materiality Screen v1.0",
+        "rule_inputs": [
+          {
+            "label": "Classification Confidence",
+            "value": "NEEDS_REVIEW",
+            "status": "VERIFIED"
+          }
+        ],
+        "rule_notes": "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns.",
+        "what_to_monitor": [
+          "Verify attached filing PDF if further operational details are required."
+        ]
+      },
+      "positive_factors": [
+        "Formal exchange/regulator transparency preserved with direct source link."
+      ],
+      "risk_factors": [
+        "Full quantitative context should be verified directly in the attached source PDF."
+      ],
+      "unverified_fields": [
+        "Verified company-to-sector classification"
+      ],
+      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
+      "duplicate_group_id": "DUP-20261214-AFFAA5DE",
+      "last_updated": "2026-12-14T09:48:14+05:30"
+    },
+    {
+      "event_id": "MITS-EVT-20261214-KRISHNADEF-99D428C5",
+      "is_demo": false,
+      "company_name": "Krishna Defence And Allied Industries Limited",
+      "symbol": "KRISHNADEF",
+      "bse_code": null,
+      "isin": "INE0J5601015",
+      "mapping_status": "VERIFIED_NSE_MASTER",
+      "exchange": "NSE",
+      "sector": "Others",
+      "company_profile": {
+        "industry": "NSE RSS Disclosure",
+        "market_cap_tier": "DATA NOT VERIFIED",
+        "listing_exchange": "NSE"
+      },
+      "headline": "About Schedule of Analysts or Institutional Investors Meet",
+      "original_announcement": "Krishna Defence and Allied Industries Limited has informed the Exchange about Schedule of Analysts or Institutional Investors Meet |SUBJECT: Analyst/Investor Meet Para A-XBRL",
+      "summary": "Krishna Defence And Allied Industries Limited — Other Important Announcements disclosure collected from NSE RSS Feeds.",
+      "event_category": "Other Important Announcements",
+      "classification_confidence": "NEEDS_REVIEW",
+      "needs_review": true,
+      "priority": "LOW PRIORITY",
+      "priority_score": 28,
+      "impact_classification": "INFORMATIONAL",
+      "event_date": "2026-12-14",
+      "published_at": "2026-12-14T09:31:50+05:30",
+      "collected_at": "2026-12-14T09:48:13+05:30",
+      "source_name": "NSE RSS Feeds",
+      "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/SAIIM_20466_WebXMLFile_20261214_093148858.xml",
+      "alternate_sources": [
+        {
+          "exchange": "NSE",
+          "source_name": "NSE RSS Feeds",
+          "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/SAIIM_20466_WebXMLFile_20261214_093148858.xml",
+          "published_at": "2026-12-14T09:31:50+05:30"
+        }
+      ],
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "DATA NOT VERIFIED",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "DATA NOT VERIFIED",
+        "promoter_holding_change": "DATA NOT VERIFIED",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "DATA NOT VERIFIED",
+        "counterparty": "DATA NOT VERIFIED",
+        "extracted_points": [
+          "Source: NSE RSS Feeds (NSE)",
+          "Original disclosure category: NSE RSS Disclosure / Online Announcements"
+        ]
+      },
+      "high_priority_rationale": [
+        "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns."
+      ],
+      "interpretation": {
+        "methodology": "General Materiality Screen v1.0",
+        "rule_inputs": [
+          {
+            "label": "Classification Confidence",
+            "value": "NEEDS_REVIEW",
+            "status": "VERIFIED"
+          }
+        ],
+        "rule_notes": "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns.",
+        "what_to_monitor": [
+          "Verify attached filing PDF if further operational details are required."
+        ]
+      },
+      "positive_factors": [
+        "Formal exchange/regulator transparency preserved with direct source link."
+      ],
+      "risk_factors": [
+        "Full quantitative context should be verified directly in the attached source PDF."
+      ],
+      "unverified_fields": [
+        "Verified company-to-sector classification"
+      ],
+      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
+      "duplicate_group_id": "DUP-20261214-99D428C5",
+      "last_updated": "2026-12-14T09:48:14+05:30"
+    },
+    {
+      "event_id": "MITS-EVT-20261214-KRISHNADEF-9FB50DA3",
+      "is_demo": false,
+      "company_name": "Krishna Defence And Allied Industries Limited",
+      "symbol": "KRISHNADEF",
+      "bse_code": null,
+      "isin": "INE0J5601015",
+      "mapping_status": "VERIFIED_NSE_MASTER",
+      "exchange": "NSE",
+      "sector": "Others",
+      "company_profile": {
+        "industry": "NSE RSS Disclosure",
+        "market_cap_tier": "DATA NOT VERIFIED",
+        "listing_exchange": "NSE"
+      },
+      "headline": "About Schedule of meet",
+      "original_announcement": "Krishna Defence And Allied Industries Limited has informed the Exchange about Schedule of meet |SUBJECT: Analysts/Institutional Investor Meet/Con. Call Updates",
+      "summary": "Krishna Defence And Allied Industries Limited — Other Important Announcements disclosure collected from NSE RSS Feeds.",
+      "event_category": "Other Important Announcements",
+      "classification_confidence": "NEEDS_REVIEW",
+      "needs_review": true,
+      "priority": "LOW PRIORITY",
+      "priority_score": 28,
+      "impact_classification": "INFORMATIONAL",
+      "event_date": "2026-12-14",
+      "published_at": "2026-12-14T09:26:21+05:30",
+      "collected_at": "2026-12-14T09:48:13+05:30",
+      "source_name": "NSE RSS Feeds",
+      "source_url": "https://nsearchives.nseindia.in/corporate/KRISHNA_14122026092537_Reg_30_Intimation_Investor_Conference_Participation_18122026_SIGNED.pdf",
+      "alternate_sources": [
+        {
+          "exchange": "NSE",
+          "source_name": "NSE RSS Feeds",
+          "source_url": "https://nsearchives.nseindia.in/corporate/KRISHNA_14122026092537_Reg_30_Intimation_Investor_Conference_Participation_18122026_SIGNED.pdf",
+          "published_at": "2026-12-14T09:26:21+05:30"
+        }
+      ],
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "DATA NOT VERIFIED",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "DATA NOT VERIFIED",
+        "promoter_holding_change": "DATA NOT VERIFIED",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "DATA NOT VERIFIED",
+        "counterparty": "DATA NOT VERIFIED",
+        "extracted_points": [
+          "Source: NSE RSS Feeds (NSE)",
+          "Original disclosure category: NSE RSS Disclosure / Online Announcements"
+        ]
+      },
+      "high_priority_rationale": [
+        "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns."
+      ],
+      "interpretation": {
+        "methodology": "General Materiality Screen v1.0",
+        "rule_inputs": [
+          {
+            "label": "Classification Confidence",
+            "value": "NEEDS_REVIEW",
+            "status": "VERIFIED"
+          }
+        ],
+        "rule_notes": "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns.",
+        "what_to_monitor": [
+          "Verify attached filing PDF if further operational details are required."
+        ]
+      },
+      "positive_factors": [
+        "Formal exchange/regulator transparency preserved with direct source link."
+      ],
+      "risk_factors": [
+        "Full quantitative context should be verified directly in the attached source PDF."
+      ],
+      "unverified_fields": [
+        "Verified company-to-sector classification"
+      ],
+      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
+      "duplicate_group_id": "DUP-20261214-9FB50DA3",
+      "last_updated": "2026-12-14T09:48:14+05:30"
+    },
+    {
+      "event_id": "MITS-EVT-20261214-APOLLO-64760C29",
+      "is_demo": false,
+      "company_name": "Apollo Micro Systems Limited",
+      "symbol": "APOLLO",
+      "bse_code": null,
+      "isin": "INE713T01028",
+      "mapping_status": "VERIFIED_NSE_MASTER",
+      "exchange": "NSE",
+      "sector": "Others",
+      "company_profile": {
+        "industry": "NSE RSS Disclosure",
+        "market_cap_tier": "DATA NOT VERIFIED",
+        "listing_exchange": "NSE"
+      },
+      "headline": "About General Updates",
+      "original_announcement": "Apollo Micro Systems Limited has informed the Exchange about General Updates |SUBJECT: General Updates",
+      "summary": "Apollo Micro Systems Limited — Other Important Announcements disclosure collected from NSE RSS Feeds.",
+      "event_category": "Other Important Announcements",
+      "classification_confidence": "NEEDS_REVIEW",
+      "needs_review": true,
+      "priority": "LOW PRIORITY",
+      "priority_score": 28,
+      "impact_classification": "INFORMATIONAL",
+      "event_date": "2026-12-14",
+      "published_at": "2026-12-14T09:21:17+05:30",
+      "collected_at": "2026-12-14T09:48:13+05:30",
+      "source_name": "NSE RSS Feeds",
+      "source_url": "https://nsearchives.nseindia.in/corporate/APOLLO_14122026092056_Apollo_Micro_Systems_Limited_update_on_Preferential_Issue.pdf",
+      "alternate_sources": [
+        {
+          "exchange": "NSE",
+          "source_name": "NSE RSS Feeds",
+          "source_url": "https://nsearchives.nseindia.in/corporate/APOLLO_14122026092056_Apollo_Micro_Systems_Limited_update_on_Preferential_Issue.pdf",
+          "published_at": "2026-12-14T09:21:17+05:30"
+        }
+      ],
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "DATA NOT VERIFIED",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "DATA NOT VERIFIED",
+        "promoter_holding_change": "DATA NOT VERIFIED",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "DATA NOT VERIFIED",
+        "counterparty": "DATA NOT VERIFIED",
+        "extracted_points": [
+          "Source: NSE RSS Feeds (NSE)",
+          "Original disclosure category: NSE RSS Disclosure / Online Announcements"
+        ]
+      },
+      "high_priority_rationale": [
+        "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns."
+      ],
+      "interpretation": {
+        "methodology": "General Materiality Screen v1.0",
+        "rule_inputs": [
+          {
+            "label": "Classification Confidence",
+            "value": "NEEDS_REVIEW",
+            "status": "VERIFIED"
+          }
+        ],
+        "rule_notes": "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns.",
+        "what_to_monitor": [
+          "Verify attached filing PDF if further operational details are required."
+        ]
+      },
+      "positive_factors": [
+        "Formal exchange/regulator transparency preserved with direct source link."
+      ],
+      "risk_factors": [
+        "Full quantitative context should be verified directly in the attached source PDF."
+      ],
+      "unverified_fields": [
+        "Verified company-to-sector classification"
+      ],
+      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
+      "duplicate_group_id": "DUP-20261214-64760C29",
+      "last_updated": "2026-12-14T09:48:14+05:30"
+    },
+    {
+      "event_id": "MITS-EVT-20261214-KWIL-90352343",
+      "is_demo": false,
+      "company_name": "Kwality Wall's (India) Limited",
+      "symbol": "KWIL",
+      "bse_code": null,
+      "isin": "INE2KCE01013",
+      "mapping_status": "VERIFIED_NSE_MASTER",
+      "exchange": "NSE",
+      "sector": "Others",
+      "company_profile": {
+        "industry": "NSE RSS Disclosure",
+        "market_cap_tier": "DATA NOT VERIFIED",
+        "listing_exchange": "NSE"
+      },
+      "headline": "The Exchange has sought clarification from Kwality Wall's (India) Limited with respect to recent news item captioned Kwality Wall share price jumps 6% on Go Zero acquisition buz...",
+      "original_announcement": "The Exchange has sought clarification from Kwality Wall's (India) Limited with respect to recent news item captioned Kwality Wall share price jumps 6% on Go Zero acquisition buzz; stock surges 20% in 6 months What lies ahead?. The response from the Company is attached. |SUBJECT: News Verification",
+      "summary": "Kwality Wall's (India) Limited — Corporate Governance disclosure collected from NSE RSS Feeds.",
+      "event_category": "Corporate Governance",
+      "classification_confidence": "HIGH",
+      "needs_review": false,
+      "priority": "MODERATE",
+      "priority_score": 42,
+      "impact_classification": "INFORMATIONAL",
+      "event_date": "2026-12-14",
+      "published_at": "2026-12-14T09:17:03+05:30",
+      "collected_at": "2026-12-14T09:48:13+05:30",
+      "source_name": "NSE RSS Feeds",
+      "source_url": "https://nsearchives.nseindia.in/corporate/Magnum_14122026085638_SEIntimationNSEClarificationonnewssigned.pdf",
+      "alternate_sources": [
+        {
+          "exchange": "NSE",
+          "source_name": "NSE RSS Feeds",
+          "source_url": "https://nsearchives.nseindia.in/corporate/Magnum_14122026085638_SEIntimationNSEClarificationonnewssigned.pdf",
+          "published_at": "2026-12-14T09:17:03+05:30"
+        }
+      ],
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "DATA NOT VERIFIED",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "DATA NOT VERIFIED",
+        "promoter_holding_change": "DATA NOT VERIFIED",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "6 months",
+        "counterparty": "DATA NOT VERIFIED",
+        "extracted_points": [
+          "Source: NSE RSS Feeds (NSE)",
+          "Original disclosure category: NSE RSS Disclosure / Online Announcements"
+        ]
+      },
+      "high_priority_rationale": [
+        "Governance/regulatory disclosure logged under Corporate Governance."
+      ],
+      "interpretation": {
+        "methodology": "Governance & Regulatory Analysis v1.0",
+        "rule_inputs": [
+          {
+            "label": "Financial Exposure",
+            "value": "DATA NOT VERIFIED",
+            "status": "UNVERIFIED"
+          },
+          {
+            "label": "Regulatory / Legal Signal",
+            "value": "INFORMATIONAL",
+            "status": "VERIFIED"
+          }
+        ],
+        "rule_notes": "Governance/regulatory disclosure logged under Corporate Governance.",
+        "what_to_monitor": [
+          "Full exchange PDF attachment, statutory annexures, and management response."
+        ]
+      },
+      "positive_factors": [
+        "Formal exchange/regulator transparency preserved with direct source link."
+      ],
+      "risk_factors": [
+        "Full quantitative context should be verified directly in the attached source PDF."
+      ],
+      "unverified_fields": [
+        "Verified company-to-sector classification"
+      ],
+      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
+      "duplicate_group_id": "DUP-20261214-90352343",
+      "last_updated": "2026-12-14T09:48:14+05:30"
+    },
+    {
+      "event_id": "MITS-EVT-20261214-APOLLO-BB9D98B0",
+      "is_demo": false,
+      "company_name": "Apollo Micro Systems Limited",
+      "symbol": "APOLLO",
+      "bse_code": "540879",
+      "isin": "INE713T01028",
+      "mapping_status": "VERIFIED_NSE_MASTER",
+      "exchange": "BSE",
+      "sector": "Others",
+      "company_profile": {
+        "industry": "Company Update",
+        "market_cap_tier": "DATA NOT VERIFIED",
+        "listing_exchange": "BSE"
+      },
+      "headline": "AMS Update on Prefernetial issue",
+      "original_announcement": "Apollo Micro Systems Ltd - 540879 - AMS Update On Preferential Issue Of Equity Shares And Convertible Warrants | AMS Update on Prefernetial issue",
+      "summary": "Apollo Micro Systems Limited — Preferential Allotment disclosure collected from BSE Corporate Announcements.",
+      "event_category": "Preferential Allotment",
+      "classification_confidence": "HIGH",
+      "needs_review": false,
+      "priority": "IMPORTANT",
+      "priority_score": 68,
+      "impact_classification": "DILUTION CHECK",
+      "event_date": "2026-12-14",
+      "published_at": "2026-12-14T09:14:41+05:30",
+      "collected_at": "2026-12-14T09:48:12+05:30",
+      "source_name": "BSE Corporate Announcements",
+      "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/d4768980-9e50-4a36-9724-53ff7c48f003.pdf",
+      "alternate_sources": [
+        {
+          "exchange": "BSE",
+          "source_name": "BSE Corporate Announcements",
+          "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/d4768980-9e50-4a36-9724-53ff7c48f003.pdf",
+          "published_at": "2026-12-14T09:14:41+05:30"
+        }
+      ],
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "DATA NOT VERIFIED",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "DATA NOT VERIFIED",
+        "promoter_holding_change": "DATA NOT VERIFIED",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "DATA NOT VERIFIED",
+        "counterparty": "DATA NOT VERIFIED",
+        "extracted_points": [
+          "Source: BSE Corporate Announcements (BSE)",
+          "Original disclosure category: Company Update / General"
+        ]
+      },
+      "high_priority_rationale": [
+        "Equity-linked capital raising requires Dilution Check against issue price & use of proceeds."
+      ],
+      "interpretation": {
+        "methodology": "Fund Raising & Dilution Analysis v1.0",
+        "rule_inputs": [
+          {
+            "label": "Issue Size",
+            "value": "DATA NOT VERIFIED",
+            "status": "UNVERIFIED"
+          },
+          {
+            "label": "Instrument Type",
+            "value": "Equity / Convertible",
+            "status": "VERIFIED"
+          },
+          {
+            "label": "Estimated Dilution %",
+            "value": "DATA NOT VERIFIED",
+            "status": "UNVERIFIED"
+          }
+        ],
+        "rule_notes": "Equity-linked capital raising requires Dilution Check against issue price & use of proceeds.",
+        "what_to_monitor": [
+          "Final issue price, allocation document, and capital deployment schedule."
+        ]
+      },
+      "positive_factors": [
+        "Capital infusion may strengthen liquidity or fund expansion if deployed productively."
+      ],
+      "risk_factors": [
+        "Potential equity dilution depending on final issue pricing."
+      ],
+      "unverified_fields": [
+        "Exact post-issue share count dilution percentage",
+        "Verified company-to-sector classification"
+      ],
+      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
+      "duplicate_group_id": "DUP-20261214-BB9D98B0",
+      "last_updated": "2026-12-14T09:48:14+05:30"
+    },
+    {
+      "event_id": "MITS-EVT-20261214-544622-3FAE118D",
+      "is_demo": false,
+      "company_name": "Kwality Walls (India) Ltd",
+      "symbol": null,
+      "bse_code": "544622",
+      "isin": null,
+      "mapping_status": "BSE_SCRIP_ONLY",
+      "exchange": "BSE",
+      "sector": "Others",
+      "company_profile": {
+        "industry": "Company Update",
+        "market_cap_tier": "DATA NOT VERIFIED",
+        "listing_exchange": "BSE"
+      },
+      "headline": "Clarification on news item appearing in Media/Publication",
+      "original_announcement": "Kwality Walls (India) Ltd - 544622 - Clarification On News Item Appearing In Media/Publication | Clarification on news item appearing in Media/Publication",
+      "summary": "Kwality Walls (India) Ltd — Corporate Governance disclosure collected from BSE Corporate Announcements.",
+      "event_category": "Corporate Governance",
+      "classification_confidence": "HIGH",
+      "needs_review": false,
+      "priority": "MODERATE",
+      "priority_score": 42,
+      "impact_classification": "INFORMATIONAL",
+      "event_date": "2026-12-14",
+      "published_at": "2026-12-14T09:09:04+05:30",
+      "collected_at": "2026-12-14T09:48:12+05:30",
+      "source_name": "BSE Corporate Announcements",
+      "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/6995722d-f316-4694-bb4c-8ccfbd38e115.pdf",
+      "alternate_sources": [
+        {
+          "exchange": "BSE",
+          "source_name": "BSE Corporate Announcements",
+          "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/6995722d-f316-4694-bb4c-8ccfbd38e115.pdf",
+          "published_at": "2026-12-14T09:09:04+05:30"
+        }
+      ],
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "DATA NOT VERIFIED",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "DATA NOT VERIFIED",
+        "promoter_holding_change": "DATA NOT VERIFIED",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "DATA NOT VERIFIED",
+        "counterparty": "DATA NOT VERIFIED",
+        "extracted_points": [
+          "Source: BSE Corporate Announcements (BSE)",
+          "Original disclosure category: Company Update / General"
+        ]
+      },
+      "high_priority_rationale": [
+        "Governance/regulatory disclosure logged under Corporate Governance."
+      ],
+      "interpretation": {
+        "methodology": "Governance & Regulatory Analysis v1.0",
+        "rule_inputs": [
+          {
+            "label": "Financial Exposure",
+            "value": "DATA NOT VERIFIED",
+            "status": "UNVERIFIED"
+          },
+          {
+            "label": "Regulatory / Legal Signal",
+            "value": "INFORMATIONAL",
+            "status": "VERIFIED"
+          }
+        ],
+        "rule_notes": "Governance/regulatory disclosure logged under Corporate Governance.",
+        "what_to_monitor": [
+          "Full exchange PDF attachment, statutory annexures, and management response."
+        ]
+      },
+      "positive_factors": [
+        "Formal exchange/regulator transparency preserved with direct source link."
+      ],
+      "risk_factors": [
+        "Full quantitative context should be verified directly in the attached source PDF."
+      ],
+      "unverified_fields": [
+        "Verified NSE trading symbol (BSE code or unmapped entity only)",
+        "Verified company-to-sector classification"
+      ],
+      "data_verification_status": "PARTIAL_DATA_NOT_VERIFIED",
+      "duplicate_group_id": "DUP-20261214-3FAE118D",
+      "last_updated": "2026-12-14T09:48:14+05:30"
+    },
+    {
+      "event_id": "MITS-EVT-20261214-AURIONPRO-36E0E9EF",
+      "is_demo": false,
+      "company_name": "Aurionpro Solutions Limited",
+      "symbol": "AURIONPRO",
+      "bse_code": "532668",
+      "isin": "INE132H01018",
+      "mapping_status": "VERIFIED_NSE_MASTER",
+      "exchange": "NSE & BSE",
+      "sector": "Others",
+      "company_profile": {
+        "industry": "Company Update",
+        "market_cap_tier": "DATA NOT VERIFIED",
+        "listing_exchange": "NSE & BSE"
+      },
+      "headline": "Aurionpro secures US$7 Million Order from a Leading Southeast Asian Bank to Transform its Corporate Banking Platform",
+      "original_announcement": "Aurionpro Solutions Ltd - 532668 - Announcement under Regulation 30 (LODR)-Press Release / Media Release | Aurionpro secures US$7 Million Order from a Leading Southeast Asian Bank to Transform its Corporate Banking Platform",
+      "summary": "Aurionpro Solutions Limited — Major Business Developments disclosure collected from BSE Corporate Announcements.",
+      "event_category": "Major Business Developments",
+      "classification_confidence": "HIGH",
+      "needs_review": false,
+      "priority": "MODERATE",
+      "priority_score": 42,
+      "impact_classification": "INFORMATIONAL",
+      "event_date": "2026-12-14",
+      "published_at": "2026-12-14T09:02:33+05:30",
+      "collected_at": "2026-12-14T09:48:12+05:30",
+      "source_name": "BSE Corporate Announcements",
+      "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/2006b93a-d3b0-44de-9c29-ab736f481f3a.pdf",
+      "alternate_sources": [
+        {
+          "exchange": "BSE",
+          "source_name": "BSE Corporate Announcements",
+          "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/2006b93a-d3b0-44de-9c29-ab736f481f3a.pdf",
+          "published_at": "2026-12-14T09:02:33+05:30"
+        },
+        {
+          "exchange": "NSE",
+          "source_name": "NSE RSS Feeds",
+          "source_url": "https://nsearchives.nseindia.in/corporate/AURIONPRO_14122026085807_SE.pdf",
+          "published_at": "2026-12-14T08:58:18+05:30"
+        }
+      ],
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "DATA NOT VERIFIED",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "DATA NOT VERIFIED",
+        "promoter_holding_change": "DATA NOT VERIFIED",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "DATA NOT VERIFIED",
+        "counterparty": "DATA NOT VERIFIED",
+        "extracted_points": [
+          "Source: BSE Corporate Announcements (NSE & BSE)",
+          "Original disclosure category: Company Update / Press Release / Media Release"
+        ]
+      },
+      "high_priority_rationale": [
+        "Routine or non-quantified corporate disclosure retained for completeness."
+      ],
+      "interpretation": {
+        "methodology": "General Materiality Screen v1.0",
+        "rule_inputs": [
+          {
+            "label": "Classification Confidence",
+            "value": "HIGH",
+            "status": "VERIFIED"
+          }
+        ],
+        "rule_notes": "Routine or non-quantified corporate disclosure retained for completeness.",
+        "what_to_monitor": [
+          "Verify attached filing PDF if further operational details are required."
+        ]
+      },
+      "positive_factors": [
+        "Formal exchange/regulator transparency preserved with direct source link."
+      ],
+      "risk_factors": [
+        "Full quantitative context should be verified directly in the attached source PDF."
+      ],
+      "unverified_fields": [
+        "Verified company-to-sector classification"
+      ],
+      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
+      "duplicate_group_id": "DUP-20261214-36E0E9EF",
+      "last_updated": "2026-12-14T09:48:14+05:30"
+    },
+    {
+      "event_id": "MITS-EVT-20261214-TRANSRAILL-67EC4FEA",
+      "is_demo": false,
+      "company_name": "Transrail Lighting Limited",
+      "symbol": "TRANSRAILL",
+      "bse_code": "544317",
+      "isin": "INE454P01035",
+      "mapping_status": "VERIFIED_NSE_MASTER",
+      "exchange": "NSE & BSE",
+      "sector": "Others",
+      "company_profile": {
+        "industry": "Company Update",
+        "market_cap_tier": "DATA NOT VERIFIED",
+        "listing_exchange": "NSE & BSE"
+      },
+      "headline": "Change in Management",
+      "original_announcement": "Transrail Lighting Ltd - 544317 - Announcement under Regulation 30 (LODR)-Change in Management | Change in Management",
+      "summary": "Transrail Lighting Limited — Other Important Announcements disclosure collected from BSE Corporate Announcements.",
+      "event_category": "Other Important Announcements",
+      "classification_confidence": "NEEDS_REVIEW",
+      "needs_review": true,
+      "priority": "LOW PRIORITY",
+      "priority_score": 28,
+      "impact_classification": "INFORMATIONAL",
+      "event_date": "2026-12-14",
+      "published_at": "2026-12-14T09:01:55+05:30",
+      "collected_at": "2026-12-14T09:48:12+05:30",
+      "source_name": "BSE Corporate Announcements",
+      "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/dfc7f28d-303e-4146-b299-dc4e815ecc6a.pdf",
+      "alternate_sources": [
+        {
+          "exchange": "BSE",
+          "source_name": "BSE Corporate Announcements",
+          "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/dfc7f28d-303e-4146-b299-dc4e815ecc6a.pdf",
+          "published_at": "2026-12-14T09:01:55+05:30"
+        },
+        {
+          "exchange": "NSE",
+          "source_name": "NSE RSS Feeds",
+          "source_url": "https://nsearchives.nseindia.in/corporate/TRANSRAIL_14122026090111_IntimationtoSEforApptSMPCessationofDirectors.pdf",
+          "published_at": "2026-12-14T09:01:45+05:30"
+        }
+      ],
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "DATA NOT VERIFIED",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "DATA NOT VERIFIED",
+        "promoter_holding_change": "DATA NOT VERIFIED",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "DATA NOT VERIFIED",
+        "counterparty": "DATA NOT VERIFIED",
+        "extracted_points": [
+          "Source: BSE Corporate Announcements (NSE & BSE)",
+          "Original disclosure category: Company Update / Change in Management"
+        ]
+      },
+      "high_priority_rationale": [
+        "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns."
+      ],
+      "interpretation": {
+        "methodology": "General Materiality Screen v1.0",
+        "rule_inputs": [
+          {
+            "label": "Classification Confidence",
+            "value": "NEEDS_REVIEW",
+            "status": "VERIFIED"
+          }
+        ],
+        "rule_notes": "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns.",
+        "what_to_monitor": [
+          "Verify attached filing PDF if further operational details are required."
+        ]
+      },
+      "positive_factors": [
+        "Formal exchange/regulator transparency preserved with direct source link."
+      ],
+      "risk_factors": [
+        "Full quantitative context should be verified directly in the attached source PDF."
+      ],
+      "unverified_fields": [
+        "Verified company-to-sector classification"
+      ],
+      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
+      "duplicate_group_id": "DUP-20261214-67EC4FEA",
+      "last_updated": "2026-12-14T09:48:14+05:30"
+    },
+    {
+      "event_id": "MITS-EVT-20261214-RADICO-7A783594",
+      "is_demo": false,
+      "company_name": "Radico Khaitan Limited",
+      "symbol": "RADICO",
+      "bse_code": "532497",
+      "isin": "INE944F01028",
+      "mapping_status": "VERIFIED_NSE_MASTER",
+      "exchange": "NSE & BSE",
+      "sector": "Others",
+      "company_profile": {
+        "industry": "Company Update",
+        "market_cap_tier": "DATA NOT VERIFIED",
+        "listing_exchange": "NSE & BSE"
+      },
+      "headline": "Press Release titled: Magic Moments corsses last year\"s 8.6 million cases within nine months.",
+      "original_announcement": "Radico Khaitan Ltd - 532497 - Announcement under Regulation 30 (LODR)-Press Release / Media Release | Press Release titled: Magic Moments corsses last year\"s 8.6 million cases within nine months.",
+      "summary": "Radico Khaitan Limited — Major Business Developments disclosure collected from BSE Corporate Announcements.",
+      "event_category": "Major Business Developments",
+      "classification_confidence": "HIGH",
+      "needs_review": false,
+      "priority": "MODERATE",
+      "priority_score": 42,
+      "impact_classification": "INFORMATIONAL",
+      "event_date": "2026-12-14",
+      "published_at": "2026-12-14T08:36:12+05:30",
+      "collected_at": "2026-12-14T09:48:12+05:30",
+      "source_name": "BSE Corporate Announcements",
+      "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/123977bb-26ba-4384-ae48-db39e57bcbd4.pdf",
+      "alternate_sources": [
+        {
+          "exchange": "BSE",
+          "source_name": "BSE Corporate Announcements",
+          "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/123977bb-26ba-4384-ae48-db39e57bcbd4.pdf",
+          "published_at": "2026-12-14T08:36:12+05:30"
+        },
+        {
+          "exchange": "NSE",
+          "source_name": "NSE RSS Feeds",
+          "source_url": "https://nsearchives.nseindia.in/corporate/RADICO_14122026083327_PressRelease141226.pdf",
+          "published_at": "2026-12-14T08:36:26+05:30"
+        }
+      ],
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "DATA NOT VERIFIED",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "DATA NOT VERIFIED",
+        "promoter_holding_change": "DATA NOT VERIFIED",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "DATA NOT VERIFIED",
+        "counterparty": "DATA NOT VERIFIED",
+        "extracted_points": [
+          "Source: BSE Corporate Announcements (NSE & BSE)",
+          "Original disclosure category: Company Update / Press Release / Media Release"
+        ]
+      },
+      "high_priority_rationale": [
+        "Routine or non-quantified corporate disclosure retained for completeness."
+      ],
+      "interpretation": {
+        "methodology": "General Materiality Screen v1.0",
+        "rule_inputs": [
+          {
+            "label": "Classification Confidence",
+            "value": "HIGH",
+            "status": "VERIFIED"
+          }
+        ],
+        "rule_notes": "Routine or non-quantified corporate disclosure retained for completeness.",
+        "what_to_monitor": [
+          "Verify attached filing PDF if further operational details are required."
+        ]
+      },
+      "positive_factors": [
+        "Formal exchange/regulator transparency preserved with direct source link."
+      ],
+      "risk_factors": [
+        "Full quantitative context should be verified directly in the attached source PDF."
+      ],
+      "unverified_fields": [
+        "Verified company-to-sector classification"
+      ],
+      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
+      "duplicate_group_id": "DUP-20261214-7A783594",
+      "last_updated": "2026-12-14T09:48:14+05:30"
+    },
+    {
+      "event_id": "MITS-EVT-20261214-543997-91BED7ED",
+      "is_demo": false,
+      "company_name": "Organic Recycling Systems Ltd",
+      "symbol": null,
+      "bse_code": "543997",
+      "isin": null,
+      "mapping_status": "BSE_SCRIP_ONLY",
+      "exchange": "BSE",
+      "sector": "Others",
+      "company_profile": {
+        "industry": "Company Update",
+        "market_cap_tier": "DATA NOT VERIFIED",
+        "listing_exchange": "BSE"
+      },
+      "headline": "Pursuant to Regulation 30 of SEBI (LODR) Regulations 2015, Kindly find enclosed Press Release by Company.",
+      "original_announcement": "Organic Recycling Systems Ltd - 543997 - Announcement under Regulation 30 (LODR)-Press Release / Media Release | Pursuant to Regulation 30 of SEBI (LODR) Regulations 2015, Kindly find enclosed Press Release by Company.",
+      "summary": "Organic Recycling Systems Ltd — Major Business Developments disclosure collected from BSE Corporate Announcements.",
+      "event_category": "Major Business Developments",
+      "classification_confidence": "HIGH",
+      "needs_review": false,
+      "priority": "MODERATE",
+      "priority_score": 42,
+      "impact_classification": "INFORMATIONAL",
+      "event_date": "2026-12-14",
+      "published_at": "2026-12-14T08:29:00+05:30",
+      "collected_at": "2026-12-14T09:48:12+05:30",
+      "source_name": "BSE Corporate Announcements",
+      "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/d1eeeaa2-c8c8-4b34-8b8f-766f36733dbc.pdf",
+      "alternate_sources": [
+        {
+          "exchange": "BSE",
+          "source_name": "BSE Corporate Announcements",
+          "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/d1eeeaa2-c8c8-4b34-8b8f-766f36733dbc.pdf",
+          "published_at": "2026-12-14T08:29:00+05:30"
+        }
+      ],
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "DATA NOT VERIFIED",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "DATA NOT VERIFIED",
+        "promoter_holding_change": "DATA NOT VERIFIED",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "DATA NOT VERIFIED",
+        "counterparty": "DATA NOT VERIFIED",
+        "extracted_points": [
+          "Source: BSE Corporate Announcements (BSE)",
+          "Original disclosure category: Company Update / Press Release / Media Release"
+        ]
+      },
+      "high_priority_rationale": [
+        "Routine or non-quantified corporate disclosure retained for completeness."
+      ],
+      "interpretation": {
+        "methodology": "General Materiality Screen v1.0",
+        "rule_inputs": [
+          {
+            "label": "Classification Confidence",
+            "value": "HIGH",
+            "status": "VERIFIED"
+          }
+        ],
+        "rule_notes": "Routine or non-quantified corporate disclosure retained for completeness.",
+        "what_to_monitor": [
+          "Verify attached filing PDF if further operational details are required."
+        ]
+      },
+      "positive_factors": [
+        "Formal exchange/regulator transparency preserved with direct source link."
+      ],
+      "risk_factors": [
+        "Full quantitative context should be verified directly in the attached source PDF."
+      ],
+      "unverified_fields": [
+        "Verified NSE trading symbol (BSE code or unmapped entity only)",
+        "Verified company-to-sector classification"
+      ],
+      "data_verification_status": "PARTIAL_DATA_NOT_VERIFIED",
+      "duplicate_group_id": "DUP-20261214-91BED7ED",
+      "last_updated": "2026-12-14T09:48:14+05:30"
+    },
+    {
+      "event_id": "MITS-EVT-20261214-BBOX-863BE1AA",
+      "is_demo": false,
+      "company_name": "Black Box Limited",
+      "symbol": "BBOX",
+      "bse_code": "500463",
+      "isin": "INE676A01027",
+      "mapping_status": "VERIFIED_NSE_MASTER",
+      "exchange": "NSE & BSE",
+      "sector": "Others",
+      "company_profile": {
+        "industry": "Company Update",
+        "market_cap_tier": "DATA NOT VERIFIED",
+        "listing_exchange": "NSE & BSE"
+      },
+      "headline": "Press release on receipt of large customer order",
+      "original_announcement": "Black Box Ltd - 500463 - Announcement under Regulation 30 (LODR)-Press Release / Media Release (Revised) | Press release on receipt of large customer order",
+      "summary": "Black Box Limited — Major Business Developments disclosure collected from BSE Corporate Announcements.",
+      "event_category": "Major Business Developments",
+      "classification_confidence": "HIGH",
+      "needs_review": false,
+      "priority": "MODERATE",
+      "priority_score": 42,
+      "impact_classification": "INFORMATIONAL",
+      "event_date": "2026-12-14",
+      "published_at": "2026-12-14T02:54:29+05:30",
+      "collected_at": "2026-12-14T09:48:12+05:30",
+      "source_name": "BSE Corporate Announcements",
+      "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/ad313266-9744-4f52-aaa5-631ee5d81d8a.pdf",
+      "alternate_sources": [
+        {
+          "exchange": "BSE",
+          "source_name": "BSE Corporate Announcements",
+          "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/ad313266-9744-4f52-aaa5-631ee5d81d8a.pdf",
+          "published_at": "2026-12-14T02:54:29+05:30"
+        },
+        {
+          "exchange": "BSE",
+          "source_name": "BSE Corporate Announcements",
+          "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/4e95db53-43ca-4227-a61f-70faa80367f8.pdf",
+          "published_at": "2026-12-14T02:30:19+05:30"
+        },
+        {
+          "exchange": "NSE",
+          "source_name": "NSE RSS Feeds",
+          "source_url": "https://nsearchives.nseindia.in/corporate/BBOX_14122026025559_PR_Disclosure.pdf",
+          "published_at": "2026-12-14T02:56:10+05:30"
+        }
+      ],
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "DATA NOT VERIFIED",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "DATA NOT VERIFIED",
+        "promoter_holding_change": "DATA NOT VERIFIED",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "DATA NOT VERIFIED",
+        "counterparty": "DATA NOT VERIFIED",
+        "extracted_points": [
+          "Source: BSE Corporate Announcements (NSE & BSE)",
+          "Original disclosure category: Company Update / Press Release / Media Release (Revised)"
+        ]
+      },
+      "high_priority_rationale": [
+        "Routine or non-quantified corporate disclosure retained for completeness."
+      ],
+      "interpretation": {
+        "methodology": "General Materiality Screen v1.0",
+        "rule_inputs": [
+          {
+            "label": "Classification Confidence",
+            "value": "HIGH",
+            "status": "VERIFIED"
+          }
+        ],
+        "rule_notes": "Routine or non-quantified corporate disclosure retained for completeness.",
+        "what_to_monitor": [
+          "Verify attached filing PDF if further operational details are required."
+        ]
+      },
+      "positive_factors": [
+        "Formal exchange/regulator transparency preserved with direct source link."
+      ],
+      "risk_factors": [
+        "Full quantitative context should be verified directly in the attached source PDF."
+      ],
+      "unverified_fields": [
+        "Verified company-to-sector classification"
+      ],
+      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
+      "duplicate_group_id": "DUP-20261214-863BE1AA",
+      "last_updated": "2026-12-14T09:48:14+05:30"
+    },
+    {
+      "event_id": "MITS-EVT-20261214-500285-F8889532",
+      "is_demo": false,
+      "company_name": "Spicejet Ltd",
+      "symbol": null,
+      "bse_code": "500285",
+      "isin": null,
+      "mapping_status": "BSE_SCRIP_ONLY",
+      "exchange": "BSE",
+      "sector": "Others",
+      "company_profile": {
+        "industry": "Company Update",
+        "market_cap_tier": "DATA NOT VERIFIED",
+        "listing_exchange": "BSE"
+      },
+      "headline": "Please see attached Intimation.",
+      "original_announcement": "Spicejet Ltd - 500285 - Announcement under Regulation 30 (LODR)-Appointment of Statutory Auditor/s | Please see attached Intimation.",
+      "summary": "Spicejet Ltd — Auditor Resignation or Appointment disclosure collected from BSE Corporate Announcements.",
+      "event_category": "Auditor Resignation or Appointment",
+      "classification_confidence": "HIGH",
+      "needs_review": false,
+      "priority": "MODERATE",
+      "priority_score": 42,
+      "impact_classification": "INFORMATIONAL",
+      "event_date": "2026-12-14",
+      "published_at": "2026-12-14T00:18:59+05:30",
+      "collected_at": "2026-12-14T09:48:12+05:30",
+      "source_name": "BSE Corporate Announcements",
+      "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/d900a2a2-4879-41ae-9e1e-2e047ac5a7ae.pdf",
+      "alternate_sources": [
+        {
+          "exchange": "BSE",
+          "source_name": "BSE Corporate Announcements",
+          "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/d900a2a2-4879-41ae-9e1e-2e047ac5a7ae.pdf",
+          "published_at": "2026-12-14T00:18:59+05:30"
+        }
+      ],
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "DATA NOT VERIFIED",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "DATA NOT VERIFIED",
+        "promoter_holding_change": "DATA NOT VERIFIED",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "DATA NOT VERIFIED",
+        "counterparty": "DATA NOT VERIFIED",
+        "extracted_points": [
+          "Source: BSE Corporate Announcements (BSE)",
+          "Original disclosure category: Company Update / Appointment of Statutory Auditor/s"
+        ]
+      },
+      "high_priority_rationale": [
+        "Governance/regulatory disclosure logged under Auditor Resignation or Appointment."
+      ],
+      "interpretation": {
+        "methodology": "Governance & Regulatory Analysis v1.0",
+        "rule_inputs": [
+          {
+            "label": "Financial Exposure",
+            "value": "DATA NOT VERIFIED",
+            "status": "UNVERIFIED"
+          },
+          {
+            "label": "Regulatory / Legal Signal",
+            "value": "INFORMATIONAL",
+            "status": "VERIFIED"
+          }
+        ],
+        "rule_notes": "Governance/regulatory disclosure logged under Auditor Resignation or Appointment.",
+        "what_to_monitor": [
+          "Full exchange PDF attachment, statutory annexures, and management response."
+        ]
+      },
+      "positive_factors": [
+        "Formal exchange/regulator transparency preserved with direct source link."
+      ],
+      "risk_factors": [
+        "Full quantitative context should be verified directly in the attached source PDF."
+      ],
+      "unverified_fields": [
+        "Verified NSE trading symbol (BSE code or unmapped entity only)",
+        "Verified company-to-sector classification"
+      ],
+      "data_verification_status": "PARTIAL_DATA_NOT_VERIFIED",
+      "duplicate_group_id": "DUP-20261214-F8889532",
+      "last_updated": "2026-12-14T09:48:14+05:30"
+    }
+  ]
+}
