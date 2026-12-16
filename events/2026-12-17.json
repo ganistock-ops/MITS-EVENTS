@@ -1,0 +1,97 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_mode": "LIVE",
+  "notice": "LIVE PRODUCTION DATASET — Collected from verified official exchange/regulator feeds. Rule-based classifications are informational only and NOT investment advice.",
+  "generated_at": "2026-12-17T03:06:41+05:30",
+  "last_data_refresh_at": "2026-12-17T03:06:41+05:30",
+  "active_reference_date": "2026-12-17",
+  "events": [
+    {
+      "event_id": "MITS-EVT-20261217-CESC-C94C2BCC",
+      "is_demo": false,
+      "company_name": "CESC Limited",
+      "symbol": "CESC",
+      "bse_code": "500084",
+      "isin": "INE486A01021",
+      "mapping_status": "VERIFIED_NSE_MASTER",
+      "exchange": "NSE & BSE",
+      "sector": "Others",
+      "company_profile": {
+        "industry": "Company Update",
+        "market_cap_tier": "DATA NOT VERIFIED",
+        "listing_exchange": "NSE & BSE"
+      },
+      "headline": "Intimation is attached",
+      "original_announcement": "CESC Ltd - 500084 - Intimation Under Regulation 30 Of SEBI (Listing Obligations And Disclosures Requirements) Regulations, 2015 | Intimation is attached",
+      "summary": "CESC Limited — Other Important Announcements disclosure collected from BSE Corporate Announcements.",
+      "event_category": "Other Important Announcements",
+      "classification_confidence": "NEEDS_REVIEW",
+      "needs_review": true,
+      "priority": "LOW PRIORITY",
+      "priority_score": 28,
+      "impact_classification": "INFORMATIONAL",
+      "event_date": "2026-12-17",
+      "published_at": "2026-12-17T00:30:35+05:30",
+      "collected_at": "2026-12-17T03:06:39+05:30",
+      "source_name": "BSE Corporate Announcements",
+      "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/241e3b73-e43e-49bf-a10d-88f7f9f4fed4.pdf",
+      "alternate_sources": [
+        {
+          "exchange": "BSE",
+          "source_name": "BSE Corporate Announcements",
+          "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/241e3b73-e43e-49bf-a10d-88f7f9f4fed4.pdf",
+          "published_at": "2026-12-17T00:30:35+05:30"
+        },
+        {
+          "exchange": "NSE",
+          "source_name": "NSE RSS Feeds",
+          "source_url": "https://nsearchives.nseindia.in/corporate/CESC_17122026003923_1.pdf",
+          "published_at": "2026-12-17T00:39:43+05:30"
+        }
+      ],
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "DATA NOT VERIFIED",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "DATA NOT VERIFIED",
+        "promoter_holding_change": "DATA NOT VERIFIED",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "DATA NOT VERIFIED",
+        "counterparty": "DATA NOT VERIFIED",
+        "extracted_points": [
+          "Source: BSE Corporate Announcements (NSE & BSE)",
+          "Original disclosure category: Company Update / General"
+        ]
+      },
+      "high_priority_rationale": [
+        "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns."
+      ],
+      "interpretation": {
+        "methodology": "General Materiality Screen v1.0",
+        "rule_inputs": [
+          {
+            "label": "Classification Confidence",
+            "value": "NEEDS_REVIEW",
+            "status": "VERIFIED"
+          }
+        ],
+        "rule_notes": "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns.",
+        "what_to_monitor": [
+          "Verify attached filing PDF if further operational details are required."
+        ]
+      },
+      "positive_factors": [
+        "Formal exchange/regulator transparency preserved with direct source link."
+      ],
+      "risk_factors": [
+        "Full quantitative context should be verified directly in the attached source PDF."
+      ],
+      "unverified_fields": [
+        "Verified company-to-sector classification"
+      ],
+      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
+      "duplicate_group_id": "DUP-20261217-C94C2BCC",
+      "last_updated": "2026-12-17T03:06:41+05:30"
+    }
+  ]
+}
