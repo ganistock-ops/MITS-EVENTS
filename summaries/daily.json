@@ -1,86 +1,95 @@
 {
   "schema_version": "1.0.0",
   "dataset_mode": "LIVE",
-  "last_updated": "2026-12-16T11:55:26+05:30",
+  "last_updated": "2026-12-16T14:17:57+05:30",
   "active_reference_date": "2026-12-16",
   "rolling_window_totals": {
     "total_events": 250,
-    "high_attention": 33,
-    "important": 16,
+    "high_attention": 38,
+    "important": 12,
     "positive_candidates": 0,
-    "negative_risks": 4,
-    "dilution_checks": 14,
-    "governance_alerts": 0,
-    "shareholder_events": 1,
+    "negative_risks": 3,
+    "dilution_checks": 6,
+    "governance_alerts": 1,
+    "shareholder_events": 2,
     "by_priority": {
-      "LOW PRIORITY": 172,
-      "HIGH ATTENTION": 33,
-      "MODERATE": 29,
-      "IMPORTANT": 16
+      "LOW PRIORITY": 158,
+      "HIGH ATTENTION": 38,
+      "MODERATE": 42,
+      "IMPORTANT": 12
     },
     "by_impact": {
-      "INFORMATIONAL": 200,
-      "MIXED IMPACT": 31,
-      "DILUTION CHECK": 14,
-      "SHAREHOLDER EVENT": 1,
-      "NEGATIVE RISK": 4
+      "INFORMATIONAL": 201,
+      "NEGATIVE RISK": 3,
+      "MIXED IMPACT": 37,
+      "DILUTION CHECK": 6,
+      "SHAREHOLDER EVENT": 2,
+      "GOVERNANCE ALERT": 1
     },
     "by_sector": {
-      "Others": 247,
-      "IT": 1,
-      "Banking": 2
+      "Banking": 4,
+      "Capital Goods": 2,
+      "Others": 240,
+      "Auto": 2,
+      "Energy": 1,
+      "IT": 1
     },
     "top_important_event_ids": [
-      "MITS-EVT-20261216-532336-BF2EC7CD",
-      "MITS-EVT-20261215-SHRENIK-337F1975",
-      "MITS-EVT-20261215-SHRENIK-6BB9BFB8",
-      "MITS-EVT-20261216-MOTHERSON-E198FC50",
-      "MITS-EVT-20261216-MOTHERSON-1EEBCC73",
-      "MITS-EVT-20261216-NCLIND-49BF9E23",
-      "MITS-EVT-20261216-TCI-D81FE6DD",
-      "MITS-EVT-20261216-538212-A16755AB",
-      "MITS-EVT-20261216-IKS-F7CDEB35",
-      "MITS-EVT-20261216-IKS-756356C3"
+      "MITS-EVT-20261216-SECURKLOUD-C3BB7104",
+      "MITS-EVT-20261216-AJAXENGG-8B201474",
+      "MITS-EVT-20261216-JKPAPER-B56258EC",
+      "MITS-EVT-20261216-MROTEK-7CDC9F69",
+      "MITS-EVT-20261216-543616-EE056396",
+      "MITS-EVT-20261216-543616-2EC215F1",
+      "MITS-EVT-20261216-531862-85BAAC94",
+      "MITS-EVT-20261216-USHAMART-05F22CD8",
+      "MITS-EVT-20261216-538556-07F6036A",
+      "MITS-EVT-20261216-KESORAMIND-E8229451"
     ]
   },
   "summaries_by_date": {
     "2026-12-16": {
-      "total_events": 166,
-      "high_attention": 28,
-      "important": 7,
+      "total_events": 355,
+      "high_attention": 54,
+      "important": 16,
       "positive_candidates": 0,
-      "negative_risks": 1,
-      "dilution_checks": 6,
-      "governance_alerts": 0,
-      "shareholder_events": 1,
+      "negative_risks": 4,
+      "dilution_checks": 9,
+      "governance_alerts": 1,
+      "shareholder_events": 3,
       "by_priority": {
-        "LOW PRIORITY": 113,
-        "HIGH ATTENTION": 28,
-        "MODERATE": 18,
-        "IMPORTANT": 7
+        "LOW PRIORITY": 232,
+        "HIGH ATTENTION": 54,
+        "MODERATE": 53,
+        "IMPORTANT": 16
       },
       "by_impact": {
-        "INFORMATIONAL": 130,
-        "MIXED IMPACT": 28,
-        "DILUTION CHECK": 6,
-        "SHAREHOLDER EVENT": 1,
-        "NEGATIVE RISK": 1
+        "INFORMATIONAL": 285,
+        "NEGATIVE RISK": 4,
+        "MIXED IMPACT": 53,
+        "DILUTION CHECK": 9,
+        "SHAREHOLDER EVENT": 3,
+        "GOVERNANCE ALERT": 1
       },
       "by_sector": {
-        "Others": 165,
+        "Banking": 4,
+        "Capital Goods": 2,
+        "Others": 345,
+        "Auto": 2,
+        "Energy": 1,
         "IT": 1
       },
       "top_important_event_ids": [
+        "MITS-EVT-20261216-SECURKLOUD-C3BB7104",
         "MITS-EVT-20261216-532336-BF2EC7CD",
-        "MITS-EVT-20261216-MOTHERSON-E198FC50",
-        "MITS-EVT-20261216-MOTHERSON-1EEBCC73",
-        "MITS-EVT-20261216-NCLIND-49BF9E23",
-        "MITS-EVT-20261216-TCI-D81FE6DD",
-        "MITS-EVT-20261216-538212-A16755AB",
-        "MITS-EVT-20261216-IKS-F7CDEB35",
-        "MITS-EVT-20261216-IKS-756356C3",
-        "MITS-EVT-20261216-531626-A58E5E5B",
-        "MITS-EVT-20261216-539314-7E075A94"
+        "MITS-EVT-20261216-AJAXENGG-8B201474",
+        "MITS-EVT-20261216-JKPAPER-B56258EC",
+        "MITS-EVT-20261216-MROTEK-7CDC9F69",
+        "MITS-EVT-20261216-543616-EE056396",
+        "MITS-EVT-20261216-543616-2EC215F1",
+        "MITS-EVT-20261216-531862-85BAAC94",
+        "MITS-EVT-20261216-USHAMART-05F22CD8",
+        "MITS-EVT-20261216-538556-07F6036A"
       ]
     },
     "2026-12-15": {
