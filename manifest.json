@@ -3,11 +3,12 @@
   "product": "MITS CORPORATE INTELLIGENCE",
   "brand": "MITS 360°",
   "dataset_mode": "LIVE",
-  "last_updated": "2026-12-15T19:50:30+05:30",
+  "last_updated": "2026-12-16T11:55:26+05:30",
   "latest_events_path": "events/latest.json",
   "sources_metadata_path": "metadata/sources.json",
   "daily_summary_path": "summaries/daily.json",
   "available_dates": [
+    "2026-12-16",
     "2026-12-15",
     "2026-12-14",
     "2026-12-13",
@@ -17,9 +18,9 @@
   ],
   "counts": {
     "total_events": 250,
-    "high_attention": 10,
-    "important": 18,
+    "high_attention": 33,
+    "important": 16,
     "sources_connected": 3,
-    "review_queue_count": 173
+    "review_queue_count": 40
   }
 }
