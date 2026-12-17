@@ -1,73 +1,98 @@
 {
   "schema_version": "1.0.0",
   "dataset_mode": "LIVE",
-  "last_updated": "2026-12-17T06:01:53+05:30",
+  "last_updated": "2026-12-17T18:06:09+05:30",
   "active_reference_date": "2026-12-17",
   "rolling_window_totals": {
     "total_events": 250,
-    "high_attention": 38,
-    "important": 12,
+    "high_attention": 7,
+    "important": 16,
     "positive_candidates": 0,
     "negative_risks": 3,
-    "dilution_checks": 6,
-    "governance_alerts": 1,
-    "shareholder_events": 2,
+    "dilution_checks": 7,
+    "governance_alerts": 2,
+    "shareholder_events": 4,
     "by_priority": {
-      "LOW PRIORITY": 158,
-      "HIGH ATTENTION": 38,
-      "MODERATE": 42,
-      "IMPORTANT": 12
+      "LOW PRIORITY": 187,
+      "IMPORTANT": 16,
+      "MODERATE": 40,
+      "HIGH ATTENTION": 7
     },
     "by_impact": {
-      "INFORMATIONAL": 201,
+      "INFORMATIONAL": 228,
+      "DILUTION CHECK": 7,
       "NEGATIVE RISK": 3,
-      "MIXED IMPACT": 37,
-      "DILUTION CHECK": 6,
-      "SHAREHOLDER EVENT": 2,
-      "GOVERNANCE ALERT": 1
+      "SHAREHOLDER EVENT": 4,
+      "MIXED IMPACT": 6,
+      "GOVERNANCE ALERT": 2
     },
     "by_sector": {
       "Others": 240,
-      "Banking": 4,
-      "Capital Goods": 2,
-      "Auto": 2,
-      "Energy": 1,
-      "IT": 1
+      "Capital Goods": 4,
+      "IT": 1,
+      "Banking": 2,
+      "Chemicals": 3
     },
     "top_important_event_ids": [
-      "MITS-EVT-20261216-SECURKLOUD-C3BB7104",
-      "MITS-EVT-20261216-AJAXENGG-8B201474",
-      "MITS-EVT-20261216-JKPAPER-B56258EC",
-      "MITS-EVT-20261216-MROTEK-7CDC9F69",
-      "MITS-EVT-20261216-543616-EE056396",
-      "MITS-EVT-20261216-543616-2EC215F1",
-      "MITS-EVT-20261216-531862-85BAAC94",
-      "MITS-EVT-20261216-USHAMART-05F22CD8",
-      "MITS-EVT-20261216-538556-07F6036A",
-      "MITS-EVT-20261216-KESORAMIND-E8229451"
+      "MITS-EVT-20261217-BILVYAPAR-F5DCE83D",
+      "MITS-EVT-20261217-BILVYAPAR-94D66DB0",
+      "MITS-EVT-20261217-SUDARCOLOR-3729D507",
+      "MITS-EVT-20261217-VSTTILLERS-0A740C3B",
+      "MITS-EVT-20261217-RAYMOND-719142A6",
+      "MITS-EVT-20261217-SUNRAKSHAK-5AC23483",
+      "MITS-EVT-20261217-MEGASTAR-4893F0EE",
+      "MITS-EVT-20261217-ONELIFECAP-A4779E58",
+      "MITS-EVT-20261217-PANAMAPET-5997C717",
+      "MITS-EVT-20261217-AADHARHFC-D2B45732"
     ]
   },
   "summaries_by_date": {
     "2026-12-17": {
-      "total_events": 1,
-      "high_attention": 0,
-      "important": 0,
+      "total_events": 545,
+      "high_attention": 23,
+      "important": 33,
       "positive_candidates": 0,
-      "negative_risks": 0,
-      "dilution_checks": 0,
-      "governance_alerts": 0,
-      "shareholder_events": 0,
+      "negative_risks": 9,
+      "dilution_checks": 15,
+      "governance_alerts": 4,
+      "shareholder_events": 7,
       "by_priority": {
-        "LOW PRIORITY": 1
+        "LOW PRIORITY": 387,
+        "IMPORTANT": 33,
+        "MODERATE": 102,
+        "HIGH ATTENTION": 23
       },
       "by_impact": {
-        "INFORMATIONAL": 1
+        "INFORMATIONAL": 489,
+        "DILUTION CHECK": 15,
+        "NEGATIVE RISK": 9,
+        "SHAREHOLDER EVENT": 7,
+        "MIXED IMPACT": 21,
+        "GOVERNANCE ALERT": 4
       },
       "by_sector": {
-        "Others": 1
+        "Others": 509,
+        "Capital Goods": 6,
+        "IT": 1,
+        "Banking": 8,
+        "Chemicals": 3,
+        "Energy": 10,
+        "Realty": 1,
+        "Pharmaceuticals": 3,
+        "FMCG": 3,
+        "Auto": 1
       },
       "top_important_event_ids": [
-        "MITS-EVT-20261217-CESC-C94C2BCC"
+        "MITS-EVT-20261217-BILVYAPAR-F5DCE83D",
+        "MITS-EVT-20261217-BILVYAPAR-94D66DB0",
+        "MITS-EVT-20261217-OSIAHYPER-DD3754C5",
+        "MITS-EVT-20261217-OSIAHYPER-94E50F46",
+        "MITS-EVT-20261217-OSIAHYPER-A4154715",
+        "MITS-EVT-20261217-OSIAHYPER-45571FEC",
+        "MITS-EVT-20261217-SUDARCOLOR-3729D507",
+        "MITS-EVT-20261217-VSTTILLERS-0A740C3B",
+        "MITS-EVT-20261217-RAYMOND-719142A6",
+        "MITS-EVT-20261217-SUNRAKSHAK-5AC23483"
       ]
     },
     "2026-12-16": {
