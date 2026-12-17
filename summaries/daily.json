@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "dataset_mode": "LIVE",
-  "last_updated": "2026-12-17T03:06:41+05:30",
+  "last_updated": "2026-12-17T06:01:53+05:30",
   "active_reference_date": "2026-12-17",
   "rolling_window_totals": {
     "total_events": 250,

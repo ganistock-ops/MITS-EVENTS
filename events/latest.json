@@ -2,8 +2,8 @@
   "schema_version": "1.0.0",
   "dataset_mode": "LIVE",
   "notice": "LIVE PRODUCTION DATASET — Collected from verified official exchange/regulator feeds. Rule-based classifications are informational only and NOT investment advice.",
-  "generated_at": "2026-12-17T03:06:41+05:30",
-  "last_data_refresh_at": "2026-12-17T03:06:41+05:30",
+  "generated_at": "2026-12-17T06:01:53+05:30",
+  "last_data_refresh_at": "2026-12-17T06:01:53+05:30",
   "active_reference_date": "2026-12-17",
   "events": [
     {
@@ -32,7 +32,7 @@
       "impact_classification": "INFORMATIONAL",
       "event_date": "2026-12-17",
       "published_at": "2026-12-17T00:30:35+05:30",
-      "collected_at": "2026-12-17T03:06:39+05:30",
+      "collected_at": "2026-12-17T06:01:50+05:30",
       "source_name": "BSE Corporate Announcements",
       "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/241e3b73-e43e-49bf-a10d-88f7f9f4fed4.pdf",
       "alternate_sources": [
@@ -91,7 +91,7 @@
       ],
       "data_verification_status": "VERIFIED_EXCHANGE_FILING",
       "duplicate_group_id": "DUP-20261217-C94C2BCC",
-      "last_updated": "2026-12-17T03:06:41+05:30"
+      "last_updated": "2026-12-17T06:01:53+05:30"
     },
     {
       "event_id": "MITS-EVT-20261216-HDFCBANK-796ADEB1",
