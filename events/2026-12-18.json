@@ -1,0 +1,508 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_mode": "LIVE",
+  "notice": "LIVE PRODUCTION DATASET — Collected from verified official exchange/regulator feeds. Rule-based classifications are informational only and NOT investment advice.",
+  "generated_at": "2026-12-18T03:54:02+05:30",
+  "last_data_refresh_at": "2026-12-18T03:54:02+05:30",
+  "active_reference_date": "2026-12-18",
+  "events": [
+    {
+      "event_id": "MITS-EVT-20261218-ORCHPHARMA-75AC0201",
+      "is_demo": false,
+      "company_name": "Orchid Pharma Limited",
+      "symbol": "ORCHPHARMA",
+      "bse_code": null,
+      "isin": "INE191A01027",
+      "mapping_status": "VERIFIED_NSE_MASTER",
+      "exchange": "NSE",
+      "sector": "Others",
+      "company_profile": {
+        "industry": "NSE RSS Disclosure",
+        "market_cap_tier": "DATA NOT VERIFIED",
+        "listing_exchange": "NSE"
+      },
+      "headline": "Regarding 'Intimation of submission of in-principle approval application to stock exchanges in relation to thepreferential allotment by Orchid Pharma Limited.'.",
+      "original_announcement": "Orchid Pharma Limited has informed the Exchange regarding 'Intimation of submission of in-principle approval application to stock exchanges in relation to thepreferential allotment by Orchid Pharma Limited.'. |SUBJECT: Updates",
+      "summary": "Orchid Pharma Limited — Other Important Announcements disclosure collected from NSE RSS Feeds.",
+      "event_category": "Other Important Announcements",
+      "classification_confidence": "NEEDS_REVIEW",
+      "needs_review": true,
+      "priority": "LOW PRIORITY",
+      "priority_score": 28,
+      "impact_classification": "INFORMATIONAL",
+      "event_date": "2026-12-18",
+      "published_at": "2026-12-18T03:19:46+05:30",
+      "collected_at": "2026-12-18T03:54:01+05:30",
+      "source_name": "NSE RSS Feeds",
+      "source_url": "https://nsearchives.nseindia.in/corporate/ORCHPHARMA_18122026031926_Stx_Intimation_In_Principle_sd.pdf",
+      "alternate_sources": [
+        {
+          "exchange": "NSE",
+          "source_name": "NSE RSS Feeds",
+          "source_url": "https://nsearchives.nseindia.in/corporate/ORCHPHARMA_18122026031926_Stx_Intimation_In_Principle_sd.pdf",
+          "published_at": "2026-12-18T03:19:46+05:30"
+        }
+      ],
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "DATA NOT VERIFIED",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "DATA NOT VERIFIED",
+        "promoter_holding_change": "DATA NOT VERIFIED",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "DATA NOT VERIFIED",
+        "counterparty": "DATA NOT VERIFIED",
+        "extracted_points": [
+          "Source: NSE RSS Feeds (NSE)",
+          "Original disclosure category: NSE RSS Disclosure / Online Announcements"
+        ]
+      },
+      "high_priority_rationale": [
+        "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns."
+      ],
+      "interpretation": {
+        "methodology": "General Materiality Screen v1.0",
+        "rule_inputs": [
+          {
+            "label": "Classification Confidence",
+            "value": "NEEDS_REVIEW",
+            "status": "VERIFIED"
+          }
+        ],
+        "rule_notes": "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns.",
+        "what_to_monitor": [
+          "Verify attached filing PDF if further operational details are required."
+        ]
+      },
+      "positive_factors": [
+        "Formal exchange/regulator transparency preserved with direct source link."
+      ],
+      "risk_factors": [
+        "Full quantitative context should be verified directly in the attached source PDF."
+      ],
+      "unverified_fields": [
+        "Verified company-to-sector classification"
+      ],
+      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
+      "duplicate_group_id": "DUP-20261218-75AC0201",
+      "last_updated": "2026-12-18T03:54:02+05:30"
+    },
+    {
+      "event_id": "MITS-EVT-20261218-ORCHPHARMA-805A6B25",
+      "is_demo": false,
+      "company_name": "Orchid Pharma Limited",
+      "symbol": "ORCHPHARMA",
+      "bse_code": null,
+      "isin": "INE191A01027",
+      "mapping_status": "VERIFIED_NSE_MASTER",
+      "exchange": "NSE",
+      "sector": "Others",
+      "company_profile": {
+        "industry": "NSE RSS Disclosure",
+        "market_cap_tier": "DATA NOT VERIFIED",
+        "listing_exchange": "NSE"
+      },
+      "headline": "Regarding Notice of Extraordinary General Meeting to be held on January 08, 2027",
+      "original_announcement": "Orchid Pharma Limited has informed the Exchange regarding Notice of Extraordinary General Meeting to be held on January 08, 2027 |SUBJECT: Shareholders meeting",
+      "summary": "Orchid Pharma Limited — Other Important Announcements disclosure collected from NSE RSS Feeds.",
+      "event_category": "Other Important Announcements",
+      "classification_confidence": "NEEDS_REVIEW",
+      "needs_review": true,
+      "priority": "LOW PRIORITY",
+      "priority_score": 28,
+      "impact_classification": "INFORMATIONAL",
+      "event_date": "2026-12-18",
+      "published_at": "2026-12-18T03:16:21+05:30",
+      "collected_at": "2026-12-18T03:54:01+05:30",
+      "source_name": "NSE RSS Feeds",
+      "source_url": "https://nsearchives.nseindia.in/corporate/ORCHPHARMA_18122026030959_Stx_Intimation_NoticeEGM_sd.pdf",
+      "alternate_sources": [
+        {
+          "exchange": "NSE",
+          "source_name": "NSE RSS Feeds",
+          "source_url": "https://nsearchives.nseindia.in/corporate/ORCHPHARMA_18122026030959_Stx_Intimation_NoticeEGM_sd.pdf",
+          "published_at": "2026-12-18T03:16:21+05:30"
+        }
+      ],
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "DATA NOT VERIFIED",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "DATA NOT VERIFIED",
+        "promoter_holding_change": "DATA NOT VERIFIED",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "DATA NOT VERIFIED",
+        "counterparty": "DATA NOT VERIFIED",
+        "extracted_points": [
+          "Source: NSE RSS Feeds (NSE)",
+          "Original disclosure category: NSE RSS Disclosure / Online Announcements"
+        ]
+      },
+      "high_priority_rationale": [
+        "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns."
+      ],
+      "interpretation": {
+        "methodology": "General Materiality Screen v1.0",
+        "rule_inputs": [
+          {
+            "label": "Classification Confidence",
+            "value": "NEEDS_REVIEW",
+            "status": "VERIFIED"
+          }
+        ],
+        "rule_notes": "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns.",
+        "what_to_monitor": [
+          "Verify attached filing PDF if further operational details are required."
+        ]
+      },
+      "positive_factors": [
+        "Formal exchange/regulator transparency preserved with direct source link."
+      ],
+      "risk_factors": [
+        "Full quantitative context should be verified directly in the attached source PDF."
+      ],
+      "unverified_fields": [
+        "Verified company-to-sector classification"
+      ],
+      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
+      "duplicate_group_id": "DUP-20261218-805A6B25",
+      "last_updated": "2026-12-18T03:54:02+05:30"
+    },
+    {
+      "event_id": "MITS-EVT-20261218-ORCHPHARMA-E75D5D13",
+      "is_demo": false,
+      "company_name": "Orchid Pharma Limited",
+      "symbol": "ORCHPHARMA",
+      "bse_code": null,
+      "isin": "INE191A01027",
+      "mapping_status": "VERIFIED_NSE_MASTER",
+      "exchange": "NSE",
+      "sector": "Others",
+      "company_profile": {
+        "industry": "NSE RSS Disclosure",
+        "market_cap_tier": "DATA NOT VERIFIED",
+        "listing_exchange": "NSE"
+      },
+      "headline": "About Notice of Shareholders Meeting for Extra-ordinary Meeting to be held on 08-Jan-2027",
+      "original_announcement": "Orchid Pharma Limited has informed the Exchange about Notice of Shareholders Meeting for Extra-ordinary Meeting to be held on 08-Jan-2027 |SUBJECT: Notice Of Shareholders Meetings-XBRL",
+      "summary": "Orchid Pharma Limited — Other Important Announcements disclosure collected from NSE RSS Feeds.",
+      "event_category": "Other Important Announcements",
+      "classification_confidence": "NEEDS_REVIEW",
+      "needs_review": true,
+      "priority": "LOW PRIORITY",
+      "priority_score": 28,
+      "impact_classification": "INFORMATIONAL",
+      "event_date": "2026-12-18",
+      "published_at": "2026-12-18T02:35:50+05:30",
+      "collected_at": "2026-12-18T03:54:01+05:30",
+      "source_name": "NSE RSS Feeds",
+      "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/NOTICE_OF_SHAREHOLDERS_MEETINGS_18871_WebXMLFile_20261218_023548870.xml",
+      "alternate_sources": [
+        {
+          "exchange": "NSE",
+          "source_name": "NSE RSS Feeds",
+          "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/NOTICE_OF_SHAREHOLDERS_MEETINGS_18871_WebXMLFile_20261218_023548870.xml",
+          "published_at": "2026-12-18T02:35:50+05:30"
+        }
+      ],
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "DATA NOT VERIFIED",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "DATA NOT VERIFIED",
+        "promoter_holding_change": "DATA NOT VERIFIED",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "DATA NOT VERIFIED",
+        "counterparty": "DATA NOT VERIFIED",
+        "extracted_points": [
+          "Source: NSE RSS Feeds (NSE)",
+          "Original disclosure category: NSE RSS Disclosure / Online Announcements"
+        ]
+      },
+      "high_priority_rationale": [
+        "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns."
+      ],
+      "interpretation": {
+        "methodology": "General Materiality Screen v1.0",
+        "rule_inputs": [
+          {
+            "label": "Classification Confidence",
+            "value": "NEEDS_REVIEW",
+            "status": "VERIFIED"
+          }
+        ],
+        "rule_notes": "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns.",
+        "what_to_monitor": [
+          "Verify attached filing PDF if further operational details are required."
+        ]
+      },
+      "positive_factors": [
+        "Formal exchange/regulator transparency preserved with direct source link."
+      ],
+      "risk_factors": [
+        "Full quantitative context should be verified directly in the attached source PDF."
+      ],
+      "unverified_fields": [
+        "Verified company-to-sector classification"
+      ],
+      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
+      "duplicate_group_id": "DUP-20261218-E75D5D13",
+      "last_updated": "2026-12-18T03:54:02+05:30"
+    },
+    {
+      "event_id": "MITS-EVT-20261218-ORCHPHARMA-04D06B87",
+      "is_demo": false,
+      "company_name": "Orchid Pharma Limited",
+      "symbol": "ORCHPHARMA",
+      "bse_code": "524372",
+      "isin": "INE191A01027",
+      "mapping_status": "VERIFIED_NSE_MASTER",
+      "exchange": "BSE",
+      "sector": "Others",
+      "company_profile": {
+        "industry": "Company Update",
+        "market_cap_tier": "DATA NOT VERIFIED",
+        "listing_exchange": "BSE"
+      },
+      "headline": "Intimation of submission of In-Principle Application for Preferential Issue of Equity shares.",
+      "original_announcement": "Orchid Pharma Ltd - 524372 - Intimation Of Submission Of In-Principle Application For Preferential Issue Of Equity Shares | Intimation of submission of In-Principle Application for Preferential Issue of Equity shares.",
+      "summary": "Orchid Pharma Limited — Preferential Allotment disclosure collected from BSE Corporate Announcements.",
+      "event_category": "Preferential Allotment",
+      "classification_confidence": "HIGH",
+      "needs_review": false,
+      "priority": "IMPORTANT",
+      "priority_score": 68,
+      "impact_classification": "DILUTION CHECK",
+      "event_date": "2026-12-18",
+      "published_at": "2026-12-18T02:33:54+05:30",
+      "collected_at": "2026-12-18T03:53:59+05:30",
+      "source_name": "BSE Corporate Announcements",
+      "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/aa89ac1c-e9e9-44ed-bfd7-ec5a974fdaa9.pdf",
+      "alternate_sources": [
+        {
+          "exchange": "BSE",
+          "source_name": "BSE Corporate Announcements",
+          "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/aa89ac1c-e9e9-44ed-bfd7-ec5a974fdaa9.pdf",
+          "published_at": "2026-12-18T02:33:54+05:30"
+        }
+      ],
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "DATA NOT VERIFIED",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "DATA NOT VERIFIED",
+        "promoter_holding_change": "DATA NOT VERIFIED",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "DATA NOT VERIFIED",
+        "counterparty": "DATA NOT VERIFIED",
+        "extracted_points": [
+          "Source: BSE Corporate Announcements (BSE)",
+          "Original disclosure category: Company Update / General"
+        ]
+      },
+      "high_priority_rationale": [
+        "Equity-linked capital raising requires Dilution Check against issue price & use of proceeds."
+      ],
+      "interpretation": {
+        "methodology": "Fund Raising & Dilution Analysis v1.0",
+        "rule_inputs": [
+          {
+            "label": "Issue Size",
+            "value": "DATA NOT VERIFIED",
+            "status": "UNVERIFIED"
+          },
+          {
+            "label": "Instrument Type",
+            "value": "Equity / Convertible",
+            "status": "VERIFIED"
+          },
+          {
+            "label": "Estimated Dilution %",
+            "value": "DATA NOT VERIFIED",
+            "status": "UNVERIFIED"
+          }
+        ],
+        "rule_notes": "Equity-linked capital raising requires Dilution Check against issue price & use of proceeds.",
+        "what_to_monitor": [
+          "Final issue price, allocation document, and capital deployment schedule."
+        ]
+      },
+      "positive_factors": [
+        "Capital infusion may strengthen liquidity or fund expansion if deployed productively."
+      ],
+      "risk_factors": [
+        "Potential equity dilution depending on final issue pricing."
+      ],
+      "unverified_fields": [
+        "Exact post-issue share count dilution percentage",
+        "Verified company-to-sector classification"
+      ],
+      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
+      "duplicate_group_id": "DUP-20261218-04D06B87",
+      "last_updated": "2026-12-18T03:54:02+05:30"
+    },
+    {
+      "event_id": "MITS-EVT-20261218-ORCHPHARMA-3DCECFF6",
+      "is_demo": false,
+      "company_name": "Orchid Pharma Limited",
+      "symbol": "ORCHPHARMA",
+      "bse_code": "524372",
+      "isin": "INE191A01027",
+      "mapping_status": "VERIFIED_NSE_MASTER",
+      "exchange": "BSE",
+      "sector": "Others",
+      "company_profile": {
+        "industry": "AGM/EGM",
+        "market_cap_tier": "DATA NOT VERIFIED",
+        "listing_exchange": "BSE"
+      },
+      "headline": "Extra-Ordinary General Meeting of the Company is scheduled to be held on January 08, 2027 at 11:30 AM to consider and approve the business items included in the Notice circulated to the Members.",
+      "original_announcement": "Orchid Pharma Ltd - 524372 - Intimation Of Extra-Ordinary General Meeting Scheduled To Be Held On January 08, 2027 | Extra-Ordinary General Meeting of the Company is scheduled to be held on January 08, 2027 at 11:30 AM to consider and approve the business items included in the Notice circulated to the Members.",
+      "summary": "Orchid Pharma Limited — Other Important Announcements disclosure collected from BSE Corporate Announcements.",
+      "event_category": "Other Important Announcements",
+      "classification_confidence": "NEEDS_REVIEW",
+      "needs_review": true,
+      "priority": "LOW PRIORITY",
+      "priority_score": 28,
+      "impact_classification": "INFORMATIONAL",
+      "event_date": "2026-12-18",
+      "published_at": "2026-12-18T02:27:52+05:30",
+      "collected_at": "2026-12-18T03:53:59+05:30",
+      "source_name": "BSE Corporate Announcements",
+      "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/d99e2bc7-d74a-4b3c-8229-50cfb324c3d5.pdf",
+      "alternate_sources": [
+        {
+          "exchange": "BSE",
+          "source_name": "BSE Corporate Announcements",
+          "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/d99e2bc7-d74a-4b3c-8229-50cfb324c3d5.pdf",
+          "published_at": "2026-12-18T02:27:52+05:30"
+        }
+      ],
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "DATA NOT VERIFIED",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "DATA NOT VERIFIED",
+        "promoter_holding_change": "DATA NOT VERIFIED",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "DATA NOT VERIFIED",
+        "counterparty": "DATA NOT VERIFIED",
+        "extracted_points": [
+          "Source: BSE Corporate Announcements (BSE)",
+          "Original disclosure category: AGM/EGM / EGM"
+        ]
+      },
+      "high_priority_rationale": [
+        "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns."
+      ],
+      "interpretation": {
+        "methodology": "General Materiality Screen v1.0",
+        "rule_inputs": [
+          {
+            "label": "Classification Confidence",
+            "value": "NEEDS_REVIEW",
+            "status": "VERIFIED"
+          }
+        ],
+        "rule_notes": "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns.",
+        "what_to_monitor": [
+          "Verify attached filing PDF if further operational details are required."
+        ]
+      },
+      "positive_factors": [
+        "Formal exchange/regulator transparency preserved with direct source link."
+      ],
+      "risk_factors": [
+        "Full quantitative context should be verified directly in the attached source PDF."
+      ],
+      "unverified_fields": [
+        "Verified company-to-sector classification"
+      ],
+      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
+      "duplicate_group_id": "DUP-20261218-3DCECFF6",
+      "last_updated": "2026-12-18T03:54:02+05:30"
+    },
+    {
+      "event_id": "MITS-EVT-20261218-540189-5E3217DD",
+      "is_demo": false,
+      "company_name": "Unipro Technologies Ltd",
+      "symbol": null,
+      "bse_code": "540189",
+      "isin": null,
+      "mapping_status": "BSE_SCRIP_ONLY",
+      "exchange": "BSE",
+      "sector": "Others",
+      "company_profile": {
+        "industry": "Company Update",
+        "market_cap_tier": "DATA NOT VERIFIED",
+        "listing_exchange": "BSE"
+      },
+      "headline": "Accordingly, the recent significant movement in the price and volume of our company\"s equity shares appears to be purely market-driven and beyond the control of the company.",
+      "original_announcement": "Unipro Technologies Ltd - 540189 - Reply To The Clarification Sought On Price Movement On Equity Shares Of Unipro Technologies Ltd (540189) | Accordingly, the recent significant movement in the price and volume of our company\"s equity shares appears to be purely market-driven and beyond the control of the company.",
+      "summary": "Unipro Technologies Ltd — Other Important Announcements disclosure collected from BSE Corporate Announcements.",
+      "event_category": "Other Important Announcements",
+      "classification_confidence": "NEEDS_REVIEW",
+      "needs_review": true,
+      "priority": "LOW PRIORITY",
+      "priority_score": 28,
+      "impact_classification": "INFORMATIONAL",
+      "event_date": "2026-12-18",
+      "published_at": "2026-12-18T00:11:25+05:30",
+      "collected_at": "2026-12-18T03:53:59+05:30",
+      "source_name": "BSE Corporate Announcements",
+      "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/6480af2c-9e58-4875-a5db-6b0490f52f24.pdf",
+      "alternate_sources": [
+        {
+          "exchange": "BSE",
+          "source_name": "BSE Corporate Announcements",
+          "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/6480af2c-9e58-4875-a5db-6b0490f52f24.pdf",
+          "published_at": "2026-12-18T00:11:25+05:30"
+        }
+      ],
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "DATA NOT VERIFIED",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "DATA NOT VERIFIED",
+        "promoter_holding_change": "DATA NOT VERIFIED",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "DATA NOT VERIFIED",
+        "counterparty": "DATA NOT VERIFIED",
+        "extracted_points": [
+          "Source: BSE Corporate Announcements (BSE)",
+          "Original disclosure category: Company Update / General"
+        ]
+      },
+      "high_priority_rationale": [
+        "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns."
+      ],
+      "interpretation": {
+        "methodology": "General Materiality Screen v1.0",
+        "rule_inputs": [
+          {
+            "label": "Classification Confidence",
+            "value": "NEEDS_REVIEW",
+            "status": "VERIFIED"
+          }
+        ],
+        "rule_notes": "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns.",
+        "what_to_monitor": [
+          "Verify attached filing PDF if further operational details are required."
+        ]
+      },
+      "positive_factors": [
+        "Formal exchange/regulator transparency preserved with direct source link."
+      ],
+      "risk_factors": [
+        "Full quantitative context should be verified directly in the attached source PDF."
+      ],
+      "unverified_fields": [
+        "Verified NSE trading symbol (BSE code or unmapped entity only)",
+        "Verified company-to-sector classification"
+      ],
+      "data_verification_status": "PARTIAL_DATA_NOT_VERIFIED",
+      "duplicate_group_id": "DUP-20261218-5E3217DD",
+      "last_updated": "2026-12-18T03:54:02+05:30"
+    }
+  ]
+}

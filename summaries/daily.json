@@ -1,27 +1,27 @@
 {
   "schema_version": "1.0.0",
   "dataset_mode": "LIVE",
-  "last_updated": "2026-12-17T23:46:17+05:30",
-  "active_reference_date": "2026-12-17",
+  "last_updated": "2026-12-18T03:54:02+05:30",
+  "active_reference_date": "2026-12-18",
   "rolling_window_totals": {
     "total_events": 250,
-    "high_attention": 17,
-    "important": 25,
+    "high_attention": 15,
+    "important": 26,
     "positive_candidates": 1,
     "negative_risks": 2,
-    "dilution_checks": 18,
+    "dilution_checks": 19,
     "governance_alerts": 1,
     "shareholder_events": 3,
     "by_priority": {
-      "LOW PRIORITY": 160,
-      "IMPORTANT": 25,
-      "HIGH ATTENTION": 17,
-      "MODERATE": 48
+      "LOW PRIORITY": 163,
+      "IMPORTANT": 26,
+      "HIGH ATTENTION": 15,
+      "MODERATE": 46
     },
     "by_impact": {
-      "INFORMATIONAL": 207,
-      "DILUTION CHECK": 18,
-      "MIXED IMPACT": 18,
+      "INFORMATIONAL": 208,
+      "DILUTION CHECK": 19,
+      "MIXED IMPACT": 16,
       "POSITIVE CANDIDATE": 1,
       "SHAREHOLDER EVENT": 3,
       "NEGATIVE RISK": 2,
@@ -49,6 +49,35 @@
     ]
   },
   "summaries_by_date": {
+    "2026-12-18": {
+      "total_events": 6,
+      "high_attention": 0,
+      "important": 1,
+      "positive_candidates": 0,
+      "negative_risks": 0,
+      "dilution_checks": 1,
+      "governance_alerts": 0,
+      "shareholder_events": 0,
+      "by_priority": {
+        "LOW PRIORITY": 5,
+        "IMPORTANT": 1
+      },
+      "by_impact": {
+        "INFORMATIONAL": 5,
+        "DILUTION CHECK": 1
+      },
+      "by_sector": {
+        "Others": 6
+      },
+      "top_important_event_ids": [
+        "MITS-EVT-20261218-ORCHPHARMA-04D06B87",
+        "MITS-EVT-20261218-ORCHPHARMA-75AC0201",
+        "MITS-EVT-20261218-ORCHPHARMA-805A6B25",
+        "MITS-EVT-20261218-ORCHPHARMA-E75D5D13",
+        "MITS-EVT-20261218-ORCHPHARMA-3DCECFF6",
+        "MITS-EVT-20261218-540189-5E3217DD"
+      ]
+    },
     "2026-12-17": {
       "total_events": 868,
       "high_attention": 43,
