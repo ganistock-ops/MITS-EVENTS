@@ -1,31 +1,31 @@
 {
   "schema_version": "1.0.0",
   "dataset_mode": "LIVE",
-  "last_updated": "2026-12-18T23:30:47+05:30",
-  "active_reference_date": "2026-12-18",
+  "last_updated": "2026-12-19T03:51:35+05:30",
+  "active_reference_date": "2026-12-19",
   "rolling_window_totals": {
     "total_events": 250,
     "high_attention": 17,
-    "important": 19,
-    "positive_candidates": 2,
+    "important": 18,
+    "positive_candidates": 1,
     "negative_risks": 3,
     "dilution_checks": 12,
     "governance_alerts": 1,
     "shareholder_events": 3,
     "by_priority": {
-      "LOW PRIORITY": 140,
+      "LOW PRIORITY": 143,
       "HIGH ATTENTION": 17,
-      "MODERATE": 74,
-      "IMPORTANT": 19
+      "MODERATE": 72,
+      "IMPORTANT": 18
     },
     "by_impact": {
-      "INFORMATIONAL": 210,
+      "INFORMATIONAL": 211,
       "MIXED IMPACT": 19,
       "NEGATIVE RISK": 3,
       "SHAREHOLDER EVENT": 3,
       "DILUTION CHECK": 12,
       "GOVERNANCE ALERT": 1,
-      "POSITIVE CANDIDATE": 2
+      "POSITIVE CANDIDATE": 1
     },
     "by_sector": {
       "Others": 237,
@@ -50,6 +50,32 @@
     ]
   },
   "summaries_by_date": {
+    "2026-12-19": {
+      "total_events": 5,
+      "high_attention": 0,
+      "important": 0,
+      "positive_candidates": 0,
+      "negative_risks": 0,
+      "dilution_checks": 0,
+      "governance_alerts": 0,
+      "shareholder_events": 0,
+      "by_priority": {
+        "LOW PRIORITY": 5
+      },
+      "by_impact": {
+        "INFORMATIONAL": 5
+      },
+      "by_sector": {
+        "Others": 5
+      },
+      "top_important_event_ids": [
+        "MITS-EVT-20261219-AXISCADES-23CC4E4A",
+        "MITS-EVT-20261219-PRISMOYO-DE8C5140",
+        "MITS-EVT-20261219-PRISMOYO-DCDF91DA",
+        "MITS-EVT-20261219-PRISMOYO-FBFFF8CF",
+        "MITS-EVT-20261219-PRISMOYO-3A897080"
+      ]
+    },
     "2026-12-18": {
       "total_events": 749,
       "high_attention": 40,
