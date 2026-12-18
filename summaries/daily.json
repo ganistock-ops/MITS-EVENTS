@@ -1,81 +1,105 @@
 {
   "schema_version": "1.0.0",
   "dataset_mode": "LIVE",
-  "last_updated": "2026-12-18T03:54:02+05:30",
+  "last_updated": "2026-12-18T23:30:47+05:30",
   "active_reference_date": "2026-12-18",
   "rolling_window_totals": {
     "total_events": 250,
-    "high_attention": 15,
-    "important": 26,
-    "positive_candidates": 1,
-    "negative_risks": 2,
-    "dilution_checks": 19,
+    "high_attention": 17,
+    "important": 19,
+    "positive_candidates": 2,
+    "negative_risks": 3,
+    "dilution_checks": 12,
     "governance_alerts": 1,
     "shareholder_events": 3,
     "by_priority": {
-      "LOW PRIORITY": 163,
-      "IMPORTANT": 26,
-      "HIGH ATTENTION": 15,
-      "MODERATE": 46
+      "LOW PRIORITY": 140,
+      "HIGH ATTENTION": 17,
+      "MODERATE": 74,
+      "IMPORTANT": 19
     },
     "by_impact": {
-      "INFORMATIONAL": 208,
-      "DILUTION CHECK": 19,
-      "MIXED IMPACT": 16,
-      "POSITIVE CANDIDATE": 1,
+      "INFORMATIONAL": 210,
+      "MIXED IMPACT": 19,
+      "NEGATIVE RISK": 3,
       "SHAREHOLDER EVENT": 3,
-      "NEGATIVE RISK": 2,
-      "GOVERNANCE ALERT": 1
+      "DILUTION CHECK": 12,
+      "GOVERNANCE ALERT": 1,
+      "POSITIVE CANDIDATE": 2
     },
     "by_sector": {
-      "Others": 236,
-      "Realty": 1,
-      "Banking": 7,
-      "Pharmaceuticals": 2,
-      "Metals": 3,
-      "FMCG": 1
+      "Others": 237,
+      "Energy": 4,
+      "Banking": 3,
+      "Infrastructure": 1,
+      "Pharmaceuticals": 1,
+      "IT": 2,
+      "Auto": 2
     },
     "top_important_event_ids": [
-      "MITS-EVT-20261217-544958-7605092E",
-      "MITS-EVT-20261217-EPL-C9392725",
-      "MITS-EVT-20261217-531994-0C593AFB",
-      "MITS-EVT-20261217-SHALPAINTS-18B91FA8",
-      "MITS-EVT-20261217-LATENTVIEW-7026DC03",
-      "MITS-EVT-20261217-SHALPAINTS-63CCBF61",
-      "MITS-EVT-20261217-JSLL-CC4FFF07",
-      "MITS-EVT-20261217-TATASTEEL-F967A654",
-      "MITS-EVT-20261217-530581-F9189B88",
-      "MITS-EVT-20261217-PRADPME-B06BA916"
+      "MITS-EVT-20261218-545015-9DA0A0D7",
+      "MITS-EVT-20261218-BLUSPRING-F8822260",
+      "MITS-EVT-20261218-BLUSPRING-5CCB54C3",
+      "MITS-EVT-20261218-AJAXENGG-9018C22D",
+      "MITS-EVT-20261218-UJJIVANSFB-310C23C6",
+      "MITS-EVT-20261218-543444-96262ED6",
+      "MITS-EVT-20261218-MARICO-769834C9",
+      "MITS-EVT-20261218-ONGC-FFC4749C",
+      "MITS-EVT-20261218-WIPRO-108BCE13",
+      "MITS-EVT-20261218-UGROCAP-D81F18A2"
     ]
   },
   "summaries_by_date": {
     "2026-12-18": {
-      "total_events": 6,
-      "high_attention": 0,
-      "important": 1,
-      "positive_candidates": 0,
-      "negative_risks": 0,
-      "dilution_checks": 1,
-      "governance_alerts": 0,
-      "shareholder_events": 0,
+      "total_events": 749,
+      "high_attention": 40,
+      "important": 47,
+      "positive_candidates": 2,
+      "negative_risks": 17,
+      "dilution_checks": 29,
+      "governance_alerts": 1,
+      "shareholder_events": 11,
       "by_priority": {
-        "LOW PRIORITY": 5,
-        "IMPORTANT": 1
+        "LOW PRIORITY": 496,
+        "HIGH ATTENTION": 40,
+        "MODERATE": 166,
+        "IMPORTANT": 47
       },
       "by_impact": {
-        "INFORMATIONAL": 5,
-        "DILUTION CHECK": 1
+        "INFORMATIONAL": 648,
+        "MIXED IMPACT": 41,
+        "NEGATIVE RISK": 17,
+        "SHAREHOLDER EVENT": 11,
+        "DILUTION CHECK": 29,
+        "GOVERNANCE ALERT": 1,
+        "POSITIVE CANDIDATE": 2
       },
       "by_sector": {
-        "Others": 6
+        "Others": 718,
+        "Energy": 6,
+        "Banking": 7,
+        "Infrastructure": 1,
+        "Pharmaceuticals": 3,
+        "IT": 4,
+        "Auto": 2,
+        "FMCG": 1,
+        "Metals": 2,
+        "Realty": 1,
+        "Chemicals": 1,
+        "Capital Goods": 1,
+        "Telecom": 2
       },
       "top_important_event_ids": [
-        "MITS-EVT-20261218-ORCHPHARMA-04D06B87",
-        "MITS-EVT-20261218-ORCHPHARMA-75AC0201",
-        "MITS-EVT-20261218-ORCHPHARMA-805A6B25",
-        "MITS-EVT-20261218-ORCHPHARMA-E75D5D13",
-        "MITS-EVT-20261218-ORCHPHARMA-3DCECFF6",
-        "MITS-EVT-20261218-540189-5E3217DD"
+        "MITS-EVT-20261218-545015-9DA0A0D7",
+        "MITS-EVT-20261218-ARSHIYA-46C8A23E",
+        "MITS-EVT-20261218-ARSHIYA-9D1BCF9A",
+        "MITS-EVT-20261218-GVKPIL-754A5F70",
+        "MITS-EVT-20261218-BLUSPRING-F8822260",
+        "MITS-EVT-20261218-BLUSPRING-5CCB54C3",
+        "MITS-EVT-20261218-AJAXENGG-9018C22D",
+        "MITS-EVT-20261218-UJJIVANSFB-310C23C6",
+        "MITS-EVT-20261218-543444-96262ED6",
+        "MITS-EVT-20261218-MARICO-769834C9"
       ]
     },
     "2026-12-17": {
