@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "dataset_mode": "LIVE",
-  "last_updated": "2026-12-19T23:00:13+05:30",
-  "active_reference_date": "2026-12-19",
+  "last_updated": "2026-12-20T03:07:24+05:30",
+  "active_reference_date": "2026-12-20",
   "rolling_window_totals": {
     "total_events": 250,
     "high_attention": 21,
@@ -14,8 +14,8 @@
     "shareholder_events": 2,
     "by_priority": {
       "LOW PRIORITY": 166,
-      "HIGH ATTENTION": 21,
       "MODERATE": 51,
+      "HIGH ATTENTION": 21,
       "IMPORTANT": 12
     },
     "by_impact": {
@@ -44,6 +44,30 @@
     ]
   },
   "summaries_by_date": {
+    "2026-12-20": {
+      "total_events": 2,
+      "high_attention": 0,
+      "important": 0,
+      "positive_candidates": 0,
+      "negative_risks": 0,
+      "dilution_checks": 0,
+      "governance_alerts": 0,
+      "shareholder_events": 0,
+      "by_priority": {
+        "LOW PRIORITY": 1,
+        "MODERATE": 1
+      },
+      "by_impact": {
+        "INFORMATIONAL": 2
+      },
+      "by_sector": {
+        "Others": 2
+      },
+      "top_important_event_ids": [
+        "MITS-EVT-20261220-BNAGROCHEM-7703029B",
+        "MITS-EVT-20261220-RAILTEL-746D6373"
+      ]
+    },
     "2026-12-19": {
       "total_events": 432,
       "high_attention": 42,
