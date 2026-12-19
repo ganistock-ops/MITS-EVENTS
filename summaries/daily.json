@@ -1,79 +1,90 @@
 {
   "schema_version": "1.0.0",
   "dataset_mode": "LIVE",
-  "last_updated": "2026-12-19T03:51:35+05:30",
+  "last_updated": "2026-12-19T23:00:13+05:30",
   "active_reference_date": "2026-12-19",
   "rolling_window_totals": {
     "total_events": 250,
-    "high_attention": 17,
-    "important": 18,
-    "positive_candidates": 1,
-    "negative_risks": 3,
-    "dilution_checks": 12,
-    "governance_alerts": 1,
-    "shareholder_events": 3,
+    "high_attention": 21,
+    "important": 12,
+    "positive_candidates": 2,
+    "negative_risks": 13,
+    "dilution_checks": 7,
+    "governance_alerts": 3,
+    "shareholder_events": 2,
     "by_priority": {
-      "LOW PRIORITY": 143,
-      "HIGH ATTENTION": 17,
-      "MODERATE": 72,
-      "IMPORTANT": 18
+      "LOW PRIORITY": 166,
+      "HIGH ATTENTION": 21,
+      "MODERATE": 51,
+      "IMPORTANT": 12
     },
     "by_impact": {
-      "INFORMATIONAL": 211,
-      "MIXED IMPACT": 19,
-      "NEGATIVE RISK": 3,
-      "SHAREHOLDER EVENT": 3,
-      "DILUTION CHECK": 12,
-      "GOVERNANCE ALERT": 1,
-      "POSITIVE CANDIDATE": 1
+      "INFORMATIONAL": 209,
+      "MIXED IMPACT": 14,
+      "NEGATIVE RISK": 13,
+      "GOVERNANCE ALERT": 3,
+      "DILUTION CHECK": 7,
+      "SHAREHOLDER EVENT": 2,
+      "POSITIVE CANDIDATE": 2
     },
     "by_sector": {
-      "Others": 237,
-      "Energy": 4,
-      "Banking": 3,
-      "Infrastructure": 1,
-      "Pharmaceuticals": 1,
-      "IT": 2,
-      "Auto": 2
+      "Others": 250
     },
     "top_important_event_ids": [
-      "MITS-EVT-20261218-545015-9DA0A0D7",
-      "MITS-EVT-20261218-BLUSPRING-F8822260",
-      "MITS-EVT-20261218-BLUSPRING-5CCB54C3",
-      "MITS-EVT-20261218-AJAXENGG-9018C22D",
-      "MITS-EVT-20261218-UJJIVANSFB-310C23C6",
-      "MITS-EVT-20261218-543444-96262ED6",
-      "MITS-EVT-20261218-MARICO-769834C9",
-      "MITS-EVT-20261218-ONGC-FFC4749C",
-      "MITS-EVT-20261218-WIPRO-108BCE13",
-      "MITS-EVT-20261218-UGROCAP-D81F18A2"
+      "MITS-EVT-20261219-544958-43153A5F",
+      "MITS-EVT-20261219-532336-CFFE7A19",
+      "MITS-EVT-20261219-SIMBHALS-3A00DF35",
+      "MITS-EVT-20261219-SIMBHALS-780841BC",
+      "MITS-EVT-20261219-ARSHIYA-2A8D4055",
+      "MITS-EVT-20261219-ARSHIYA-EAFF7054",
+      "MITS-EVT-20261219-SHRENIK-81C84D78",
+      "MITS-EVT-20261219-SHRENIK-2624DF2E",
+      "MITS-EVT-20261219-ARSHIYA-433A6FBB",
+      "MITS-EVT-20261219-EPL-A79D7B2F"
     ]
   },
   "summaries_by_date": {
     "2026-12-19": {
-      "total_events": 5,
-      "high_attention": 0,
-      "important": 0,
-      "positive_candidates": 0,
-      "negative_risks": 0,
-      "dilution_checks": 0,
-      "governance_alerts": 0,
-      "shareholder_events": 0,
+      "total_events": 432,
+      "high_attention": 42,
+      "important": 20,
+      "positive_candidates": 3,
+      "negative_risks": 19,
+      "dilution_checks": 9,
+      "governance_alerts": 3,
+      "shareholder_events": 2,
       "by_priority": {
-        "LOW PRIORITY": 5
+        "LOW PRIORITY": 282,
+        "HIGH ATTENTION": 42,
+        "MODERATE": 88,
+        "IMPORTANT": 20
       },
       "by_impact": {
-        "INFORMATIONAL": 5
+        "INFORMATIONAL": 363,
+        "MIXED IMPACT": 33,
+        "NEGATIVE RISK": 19,
+        "GOVERNANCE ALERT": 3,
+        "DILUTION CHECK": 9,
+        "SHAREHOLDER EVENT": 2,
+        "POSITIVE CANDIDATE": 3
       },
       "by_sector": {
-        "Others": 5
+        "Others": 421,
+        "Banking": 8,
+        "Pharmaceuticals": 1,
+        "IT": 2
       },
       "top_important_event_ids": [
-        "MITS-EVT-20261219-AXISCADES-23CC4E4A",
-        "MITS-EVT-20261219-PRISMOYO-DE8C5140",
-        "MITS-EVT-20261219-PRISMOYO-DCDF91DA",
-        "MITS-EVT-20261219-PRISMOYO-FBFFF8CF",
-        "MITS-EVT-20261219-PRISMOYO-3A897080"
+        "MITS-EVT-20261219-544958-43153A5F",
+        "MITS-EVT-20261219-532336-CFFE7A19",
+        "MITS-EVT-20261219-SIMBHALS-3A00DF35",
+        "MITS-EVT-20261219-SIMBHALS-780841BC",
+        "MITS-EVT-20261219-ARSHIYA-2A8D4055",
+        "MITS-EVT-20261219-ARSHIYA-EAFF7054",
+        "MITS-EVT-20261219-SHRENIK-81C84D78",
+        "MITS-EVT-20261219-SHRENIK-2624DF2E",
+        "MITS-EVT-20261219-ARSHIYA-433A6FBB",
+        "MITS-EVT-20261219-ASTRON-8D592293"
       ]
     },
     "2026-12-18": {
