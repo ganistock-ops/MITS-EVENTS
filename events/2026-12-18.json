@@ -2,8 +2,8 @@
   "schema_version": "1.0.0",
   "dataset_mode": "LIVE",
   "notice": "LIVE PRODUCTION DATASET — Collected from verified official exchange/regulator feeds. Rule-based classifications are informational only and NOT investment advice.",
-  "generated_at": "2026-12-20T03:07:24+05:30",
-  "last_data_refresh_at": "2026-12-20T03:07:24+05:30",
+  "generated_at": "2026-12-20T23:09:53+05:30",
+  "last_data_refresh_at": "2026-12-20T23:09:53+05:30",
   "active_reference_date": "2026-12-18",
   "events": [
     {

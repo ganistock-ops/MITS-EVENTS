@@ -1,37 +1,36 @@
 {
   "schema_version": "1.0.0",
   "dataset_mode": "LIVE",
-  "last_updated": "2026-12-20T03:07:24+05:30",
+  "last_updated": "2026-12-20T23:09:53+05:30",
   "active_reference_date": "2026-12-20",
   "rolling_window_totals": {
     "total_events": 250,
-    "high_attention": 21,
-    "important": 12,
-    "positive_candidates": 2,
-    "negative_risks": 13,
+    "high_attention": 22,
+    "important": 11,
+    "positive_candidates": 0,
+    "negative_risks": 12,
     "dilution_checks": 7,
-    "governance_alerts": 3,
+    "governance_alerts": 2,
     "shareholder_events": 2,
     "by_priority": {
-      "LOW PRIORITY": 166,
-      "MODERATE": 51,
-      "HIGH ATTENTION": 21,
-      "IMPORTANT": 12
+      "LOW PRIORITY": 172,
+      "HIGH ATTENTION": 22,
+      "MODERATE": 45,
+      "IMPORTANT": 11
     },
     "by_impact": {
-      "INFORMATIONAL": 209,
-      "MIXED IMPACT": 14,
-      "NEGATIVE RISK": 13,
-      "GOVERNANCE ALERT": 3,
+      "INFORMATIONAL": 211,
+      "MIXED IMPACT": 16,
       "DILUTION CHECK": 7,
-      "SHAREHOLDER EVENT": 2,
-      "POSITIVE CANDIDATE": 2
+      "NEGATIVE RISK": 12,
+      "GOVERNANCE ALERT": 2,
+      "SHAREHOLDER EVENT": 2
     },
     "by_sector": {
-      "Others": 250
+      "Others": 245,
+      "Metals": 5
     },
     "top_important_event_ids": [
-      "MITS-EVT-20261219-544958-43153A5F",
       "MITS-EVT-20261219-532336-CFFE7A19",
       "MITS-EVT-20261219-SIMBHALS-3A00DF35",
       "MITS-EVT-20261219-SIMBHALS-780841BC",
@@ -40,32 +39,46 @@
       "MITS-EVT-20261219-SHRENIK-81C84D78",
       "MITS-EVT-20261219-SHRENIK-2624DF2E",
       "MITS-EVT-20261219-ARSHIYA-433A6FBB",
-      "MITS-EVT-20261219-EPL-A79D7B2F"
+      "MITS-EVT-20261220-AFFLE-D1A06487",
+      "MITS-EVT-20261220-AFFLE-B39BF8D6"
     ]
   },
   "summaries_by_date": {
     "2026-12-20": {
-      "total_events": 2,
-      "high_attention": 0,
-      "important": 0,
+      "total_events": 58,
+      "high_attention": 4,
+      "important": 2,
       "positive_candidates": 0,
       "negative_risks": 0,
-      "dilution_checks": 0,
+      "dilution_checks": 2,
       "governance_alerts": 0,
       "shareholder_events": 0,
       "by_priority": {
-        "LOW PRIORITY": 1,
-        "MODERATE": 1
+        "LOW PRIORITY": 45,
+        "HIGH ATTENTION": 4,
+        "MODERATE": 7,
+        "IMPORTANT": 2
       },
       "by_impact": {
-        "INFORMATIONAL": 2
+        "INFORMATIONAL": 52,
+        "MIXED IMPACT": 4,
+        "DILUTION CHECK": 2
       },
       "by_sector": {
-        "Others": 2
+        "Others": 53,
+        "Metals": 5
       },
       "top_important_event_ids": [
-        "MITS-EVT-20261220-BNAGROCHEM-7703029B",
-        "MITS-EVT-20261220-RAILTEL-746D6373"
+        "MITS-EVT-20261220-AFFLE-D1A06487",
+        "MITS-EVT-20261220-AFFLE-B39BF8D6",
+        "MITS-EVT-20261220-MINALIND-09C24DE5",
+        "MITS-EVT-20261220-AUROPHARMA-ADE920A3",
+        "MITS-EVT-20261220-531049-301BE26C",
+        "MITS-EVT-20261220-506122-C9FD3FE9",
+        "MITS-EVT-20261220-531049-308356EE",
+        "MITS-EVT-20261220-J&KBANK-983523C3",
+        "MITS-EVT-20261220-J&KBANK-0651F13B",
+        "MITS-EVT-20261220-JSWSTEEL-18393BEF"
       ]
     },
     "2026-12-19": {
