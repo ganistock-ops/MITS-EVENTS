@@ -2,10 +2,427 @@
   "schema_version": "1.0.0",
   "dataset_mode": "LIVE",
   "notice": "LIVE PRODUCTION DATASET — Collected from verified official exchange/regulator feeds. Rule-based classifications are informational only and NOT investment advice.",
-  "generated_at": "2026-12-21T03:23:01+05:30",
-  "last_data_refresh_at": "2026-12-21T03:23:01+05:30",
-  "active_reference_date": "2026-12-21",
+  "generated_at": "2026-12-22T03:05:34+05:30",
+  "last_data_refresh_at": "2026-12-22T03:05:34+05:30",
+  "active_reference_date": "2026-12-22",
   "events": [
+    {
+      "event_id": "MITS-EVT-20261222-TRAVELPLUS-887D62CD",
+      "is_demo": false,
+      "company_name": "Travelstack Tech Limited",
+      "symbol": "TRAVELPLUS",
+      "bse_code": "545051",
+      "isin": "INE077301021",
+      "mapping_status": "VERIFIED_NSE_MASTER",
+      "exchange": "NSE & BSE",
+      "sector": "Others",
+      "company_profile": {
+        "industry": "Company Update",
+        "market_cap_tier": "DATA NOT VERIFIED",
+        "listing_exchange": "NSE & BSE"
+      },
+      "headline": "Travelstack Tech Limited has informed the Exchange about Investor Presentation on the unaudited financial results for the quarter and half-year ended September 30, 2026",
+      "original_announcement": "Travelstack Tech Ltd - 545051 - Announcement Under Regulation 30 (LODR)-Investor Presentation | Travelstack Tech Limited has informed the Exchange about Investor Presentation on the unaudited financial results for the quarter and half-year ended September 30, 2026",
+      "summary": "Travelstack Tech Limited — Material Financial Results disclosure collected from BSE Corporate Announcements.",
+      "event_category": "Material Financial Results",
+      "classification_confidence": "HIGH",
+      "needs_review": false,
+      "priority": "LOW PRIORITY",
+      "priority_score": 28,
+      "impact_classification": "INFORMATIONAL",
+      "event_date": "2026-12-22",
+      "published_at": "2026-12-22T00:56:46+05:30",
+      "collected_at": "2026-12-22T03:05:32+05:30",
+      "source_name": "BSE Corporate Announcements",
+      "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/10a6a52c-4f6a-40c9-ac76-f14865ad5e1f.pdf",
+      "alternate_sources": [
+        {
+          "exchange": "BSE",
+          "source_name": "BSE Corporate Announcements",
+          "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/10a6a52c-4f6a-40c9-ac76-f14865ad5e1f.pdf",
+          "published_at": "2026-12-22T00:56:46+05:30"
+        },
+        {
+          "exchange": "NSE",
+          "source_name": "NSE RSS Feeds",
+          "source_url": "https://nsearchives.nseindia.in/corporate/TRAVELSTACKIPO_22122026005134_TravelPlus21stDec2026Investorpresentation.pdf",
+          "published_at": "2026-12-22T00:56:29+05:30"
+        },
+        {
+          "exchange": "NSE",
+          "source_name": "NSE RSS Feeds",
+          "source_url": "https://nsearchives.nseindia.in/corporate/TRAVELSTACKIPO_22122026001331_TravelPlus21stDec2026BoardMeetingoutcomequarterlyresults.pdf",
+          "published_at": "2026-12-22T00:19:43+05:30"
+        }
+      ],
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "DATA NOT VERIFIED",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "DATA NOT VERIFIED",
+        "promoter_holding_change": "DATA NOT VERIFIED",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "DATA NOT VERIFIED",
+        "counterparty": "DATA NOT VERIFIED",
+        "extracted_points": [
+          "Source: BSE Corporate Announcements (NSE & BSE)",
+          "Original disclosure category: Company Update / General"
+        ]
+      },
+      "high_priority_rationale": [
+        "Routine or non-quantified corporate disclosure retained for completeness."
+      ],
+      "interpretation": {
+        "methodology": "General Materiality Screen v1.0",
+        "rule_inputs": [
+          {
+            "label": "Classification Confidence",
+            "value": "HIGH",
+            "status": "VERIFIED"
+          }
+        ],
+        "rule_notes": "Routine or non-quantified corporate disclosure retained for completeness.",
+        "what_to_monitor": [
+          "Verify attached filing PDF if further operational details are required."
+        ]
+      },
+      "positive_factors": [
+        "Formal exchange/regulator transparency preserved with direct source link."
+      ],
+      "risk_factors": [
+        "Full quantitative context should be verified directly in the attached source PDF."
+      ],
+      "unverified_fields": [
+        "Verified company-to-sector classification"
+      ],
+      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
+      "duplicate_group_id": "DUP-20261222-887D62CD",
+      "last_updated": "2026-12-22T03:05:34+05:30"
+    },
+    {
+      "event_id": "MITS-EVT-20261222-REPRO-729ECA97",
+      "is_demo": false,
+      "company_name": "Repro India Limited",
+      "symbol": "REPRO",
+      "bse_code": null,
+      "isin": "INE461B01014",
+      "mapping_status": "VERIFIED_NSE_MASTER",
+      "exchange": "NSE",
+      "sector": "Others",
+      "company_profile": {
+        "industry": "NSE RSS Disclosure",
+        "market_cap_tier": "DATA NOT VERIFIED",
+        "listing_exchange": "NSE"
+      },
+      "headline": "About Closure of Trading Window",
+      "original_announcement": "REPRO INDIA LIMITED has informed the Exchange about Closure of Trading Window |SUBJECT: Trading Window-XBRL",
+      "summary": "Repro India Limited — Other Important Announcements disclosure collected from NSE RSS Feeds.",
+      "event_category": "Other Important Announcements",
+      "classification_confidence": "NEEDS_REVIEW",
+      "needs_review": true,
+      "priority": "LOW PRIORITY",
+      "priority_score": 28,
+      "impact_classification": "INFORMATIONAL",
+      "event_date": "2026-12-22",
+      "published_at": "2026-12-22T00:43:28+05:30",
+      "collected_at": "2026-12-22T03:05:32+05:30",
+      "source_name": "NSE RSS Feeds",
+      "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/CLOSURE_TRADING_WINDOW_1916_WebXMLFile_20261222_004327177.xml",
+      "alternate_sources": [
+        {
+          "exchange": "NSE",
+          "source_name": "NSE RSS Feeds",
+          "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/CLOSURE_TRADING_WINDOW_1916_WebXMLFile_20261222_004327177.xml",
+          "published_at": "2026-12-22T00:43:28+05:30"
+        }
+      ],
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "DATA NOT VERIFIED",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "DATA NOT VERIFIED",
+        "promoter_holding_change": "DATA NOT VERIFIED",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "DATA NOT VERIFIED",
+        "counterparty": "DATA NOT VERIFIED",
+        "extracted_points": [
+          "Source: NSE RSS Feeds (NSE)",
+          "Original disclosure category: NSE RSS Disclosure / Online Announcements"
+        ]
+      },
+      "high_priority_rationale": [
+        "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns."
+      ],
+      "interpretation": {
+        "methodology": "General Materiality Screen v1.0",
+        "rule_inputs": [
+          {
+            "label": "Classification Confidence",
+            "value": "NEEDS_REVIEW",
+            "status": "VERIFIED"
+          }
+        ],
+        "rule_notes": "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns.",
+        "what_to_monitor": [
+          "Verify attached filing PDF if further operational details are required."
+        ]
+      },
+      "positive_factors": [
+        "Formal exchange/regulator transparency preserved with direct source link."
+      ],
+      "risk_factors": [
+        "Full quantitative context should be verified directly in the attached source PDF."
+      ],
+      "unverified_fields": [
+        "Verified company-to-sector classification"
+      ],
+      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
+      "duplicate_group_id": "DUP-20261222-729ECA97",
+      "last_updated": "2026-12-22T03:05:34+05:30"
+    },
+    {
+      "event_id": "MITS-EVT-20261222-TRAVELPLUS-8641492D",
+      "is_demo": false,
+      "company_name": "Travelstack Tech Limited",
+      "symbol": "TRAVELPLUS",
+      "bse_code": "545051",
+      "isin": "INE077301021",
+      "mapping_status": "VERIFIED_NSE_MASTER",
+      "exchange": "BSE",
+      "sector": "Others",
+      "company_profile": {
+        "industry": "Result",
+        "market_cap_tier": "DATA NOT VERIFIED",
+        "listing_exchange": "BSE"
+      },
+      "headline": "Travelstack Tech Limited has informed the Exchange regarding Financial Results for the period ended September 30, 2026.",
+      "original_announcement": "Travelstack Tech Ltd - 545051 - Financial Results For The Period Ended September 30, 2026 | Travelstack Tech Limited has informed the Exchange regarding Financial Results for the period ended September 30, 2026.",
+      "summary": "Travelstack Tech Limited — Material Financial Results disclosure collected from BSE Corporate Announcements.",
+      "event_category": "Material Financial Results",
+      "classification_confidence": "HIGH",
+      "needs_review": false,
+      "priority": "LOW PRIORITY",
+      "priority_score": 28,
+      "impact_classification": "INFORMATIONAL",
+      "event_date": "2026-12-22",
+      "published_at": "2026-12-22T00:27:07+05:30",
+      "collected_at": "2026-12-22T03:05:32+05:30",
+      "source_name": "BSE Corporate Announcements",
+      "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/b8fab019-e9b0-4d80-b6d6-86d25345820d.pdf",
+      "alternate_sources": [
+        {
+          "exchange": "BSE",
+          "source_name": "BSE Corporate Announcements",
+          "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/b8fab019-e9b0-4d80-b6d6-86d25345820d.pdf",
+          "published_at": "2026-12-22T00:27:07+05:30"
+        }
+      ],
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "DATA NOT VERIFIED",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "DATA NOT VERIFIED",
+        "promoter_holding_change": "DATA NOT VERIFIED",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "DATA NOT VERIFIED",
+        "counterparty": "DATA NOT VERIFIED",
+        "extracted_points": [
+          "Source: BSE Corporate Announcements (BSE)",
+          "Original disclosure category: Result / Financial Results"
+        ]
+      },
+      "high_priority_rationale": [
+        "Routine or non-quantified corporate disclosure retained for completeness."
+      ],
+      "interpretation": {
+        "methodology": "General Materiality Screen v1.0",
+        "rule_inputs": [
+          {
+            "label": "Classification Confidence",
+            "value": "HIGH",
+            "status": "VERIFIED"
+          }
+        ],
+        "rule_notes": "Routine or non-quantified corporate disclosure retained for completeness.",
+        "what_to_monitor": [
+          "Verify attached filing PDF if further operational details are required."
+        ]
+      },
+      "positive_factors": [
+        "Formal exchange/regulator transparency preserved with direct source link."
+      ],
+      "risk_factors": [
+        "Full quantitative context should be verified directly in the attached source PDF."
+      ],
+      "unverified_fields": [
+        "Verified company-to-sector classification"
+      ],
+      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
+      "duplicate_group_id": "DUP-20261222-8641492D",
+      "last_updated": "2026-12-22T03:05:34+05:30"
+    },
+    {
+      "event_id": "MITS-EVT-20261222-TRAVELPLUS-89B4C4B5",
+      "is_demo": false,
+      "company_name": "Travelstack Tech Limited",
+      "symbol": "TRAVELPLUS",
+      "bse_code": "545051",
+      "isin": "INE077301021",
+      "mapping_status": "VERIFIED_NSE_MASTER",
+      "exchange": "BSE",
+      "sector": "Others",
+      "company_profile": {
+        "industry": "Board Meeting",
+        "market_cap_tier": "DATA NOT VERIFIED",
+        "listing_exchange": "BSE"
+      },
+      "headline": "Travelstack Tech Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+      "original_announcement": "Travelstack Tech Ltd - 545051 - Board Meeting Outcome for Outcome Of The Board Meeting | Travelstack Tech Limited has submitted to the Exchange, the financial results for the period ended September 30, 2026.",
+      "summary": "Travelstack Tech Limited — Material Financial Results disclosure collected from BSE Corporate Announcements.",
+      "event_category": "Material Financial Results",
+      "classification_confidence": "HIGH",
+      "needs_review": false,
+      "priority": "LOW PRIORITY",
+      "priority_score": 28,
+      "impact_classification": "INFORMATIONAL",
+      "event_date": "2026-12-22",
+      "published_at": "2026-12-22T00:17:36+05:30",
+      "collected_at": "2026-12-22T03:05:32+05:30",
+      "source_name": "BSE Corporate Announcements",
+      "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/074aef1f-4c4a-4405-96c9-2d92d83154dc.pdf",
+      "alternate_sources": [
+        {
+          "exchange": "BSE",
+          "source_name": "BSE Corporate Announcements",
+          "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/074aef1f-4c4a-4405-96c9-2d92d83154dc.pdf",
+          "published_at": "2026-12-22T00:17:36+05:30"
+        }
+      ],
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "DATA NOT VERIFIED",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "DATA NOT VERIFIED",
+        "promoter_holding_change": "DATA NOT VERIFIED",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "DATA NOT VERIFIED",
+        "counterparty": "DATA NOT VERIFIED",
+        "extracted_points": [
+          "Source: BSE Corporate Announcements (BSE)",
+          "Original disclosure category: Board Meeting / Outcome of Board Meeting"
+        ]
+      },
+      "high_priority_rationale": [
+        "Routine or non-quantified corporate disclosure retained for completeness."
+      ],
+      "interpretation": {
+        "methodology": "General Materiality Screen v1.0",
+        "rule_inputs": [
+          {
+            "label": "Classification Confidence",
+            "value": "HIGH",
+            "status": "VERIFIED"
+          }
+        ],
+        "rule_notes": "Routine or non-quantified corporate disclosure retained for completeness.",
+        "what_to_monitor": [
+          "Verify attached filing PDF if further operational details are required."
+        ]
+      },
+      "positive_factors": [
+        "Formal exchange/regulator transparency preserved with direct source link."
+      ],
+      "risk_factors": [
+        "Full quantitative context should be verified directly in the attached source PDF."
+      ],
+      "unverified_fields": [
+        "Verified company-to-sector classification"
+      ],
+      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
+      "duplicate_group_id": "DUP-20261222-89B4C4B5",
+      "last_updated": "2026-12-22T03:05:34+05:30"
+    },
+    {
+      "event_id": "MITS-EVT-20261222-VIVIANA-96B5066B",
+      "is_demo": false,
+      "company_name": "Viviana Power Tech Limited",
+      "symbol": "VIVIANA",
+      "bse_code": null,
+      "isin": "INE0MEG01014",
+      "mapping_status": "VERIFIED_NSE_MASTER",
+      "exchange": "NSE",
+      "sector": "Others",
+      "company_profile": {
+        "industry": "NSE RSS Disclosure",
+        "market_cap_tier": "DATA NOT VERIFIED",
+        "listing_exchange": "NSE"
+      },
+      "headline": "Record Date Updates",
+      "original_announcement": "Record Date Updates |SUBJECT: Record Date Updates",
+      "summary": "Viviana Power Tech Limited — Other Important Announcements disclosure collected from NSE RSS Feeds.",
+      "event_category": "Other Important Announcements",
+      "classification_confidence": "NEEDS_REVIEW",
+      "needs_review": true,
+      "priority": "LOW PRIORITY",
+      "priority_score": 28,
+      "impact_classification": "INFORMATIONAL",
+      "event_date": "2026-12-22",
+      "published_at": "2026-12-22T00:06:28+05:30",
+      "collected_at": "2026-12-22T03:05:32+05:30",
+      "source_name": "NSE RSS Feeds",
+      "source_url": "https://nsearchives.nseindia.in/content/debt/WDM/VIVIANA_22122026000616_NSE_INTIMATION_FOR_RECORD_DATE_21012027.pdf",
+      "alternate_sources": [
+        {
+          "exchange": "NSE",
+          "source_name": "NSE RSS Feeds",
+          "source_url": "https://nsearchives.nseindia.in/content/debt/WDM/VIVIANA_22122026000616_NSE_INTIMATION_FOR_RECORD_DATE_21012027.pdf",
+          "published_at": "2026-12-22T00:06:28+05:30"
+        }
+      ],
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "DATA NOT VERIFIED",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "DATA NOT VERIFIED",
+        "promoter_holding_change": "DATA NOT VERIFIED",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "DATA NOT VERIFIED",
+        "counterparty": "DATA NOT VERIFIED",
+        "extracted_points": [
+          "Source: NSE RSS Feeds (NSE)",
+          "Original disclosure category: NSE RSS Disclosure / Online Announcements"
+        ]
+      },
+      "high_priority_rationale": [
+        "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns."
+      ],
+      "interpretation": {
+        "methodology": "General Materiality Screen v1.0",
+        "rule_inputs": [
+          {
+            "label": "Classification Confidence",
+            "value": "NEEDS_REVIEW",
+            "status": "VERIFIED"
+          }
+        ],
+        "rule_notes": "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns.",
+        "what_to_monitor": [
+          "Verify attached filing PDF if further operational details are required."
+        ]
+      },
+      "positive_factors": [
+        "Formal exchange/regulator transparency preserved with direct source link."
+      ],
+      "risk_factors": [
+        "Full quantitative context should be verified directly in the attached source PDF."
+      ],
+      "unverified_fields": [
+        "Verified company-to-sector classification"
+      ],
+      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
+      "duplicate_group_id": "DUP-20261222-96B5066B",
+      "last_updated": "2026-12-22T03:05:34+05:30"
+    },
     {
       "event_id": "MITS-EVT-20261221-BCG-331D9058",
       "is_demo": false,
@@ -20642,435 +21059,6 @@
       ],
       "data_verification_status": "VERIFIED_EXCHANGE_FILING",
       "duplicate_group_id": "DUP-20261219-E5AB0028",
-      "last_updated": "2026-12-19T23:00:13+05:30"
-    },
-    {
-      "event_id": "MITS-EVT-20261219-544648-F7C8321F",
-      "is_demo": false,
-      "company_name": "Unisem Agritech Ltd",
-      "symbol": null,
-      "bse_code": "544648",
-      "isin": null,
-      "mapping_status": "BSE_SCRIP_ONLY",
-      "exchange": "BSE",
-      "sector": "Others",
-      "company_profile": {
-        "industry": "Result",
-        "market_cap_tier": "DATA NOT VERIFIED",
-        "listing_exchange": "BSE"
-      },
-      "headline": "With reference to BSE observation regarding the clarity of the Standalone Financial Results for the Half year ended as on September 30, 2026, we wish to inform you that the company has ....",
-      "original_announcement": "Unisem Agritech Ltd - 544648 - Re-Submission Of Financial Results For The Half Year Ended September 30, 2026 Pursuant To BSE Observation Ref: Email Communication Received From BSE (Dated: 18.12.2026) Regarding Discrepancies In Financial Results Submitted Under Regulation 33 Of SEBI (LODR) Regulations, 2015 | With reference to BSE observation regarding the clarity of the Standalone Financial Results for the Half year ended as on September 30, 2026, we wish to inform you that the company has .... | With reference to BSE observation regarding the clarity of the Standalone Financial Results for the Half year ended as on September 30, 2026, we wish to inform you that the company has taken note of the same. We further confirm that there is no change in the financial figures/ results already approved by the Board of Directors and filed with the Exchange. The present submission is being made solely for compliance with the aforesaid observation of the Exchange.",
-      "summary": "Unisem Agritech Ltd — Material Financial Results disclosure collected from BSE Corporate Announcements.",
-      "event_category": "Material Financial Results",
-      "classification_confidence": "HIGH",
-      "needs_review": false,
-      "priority": "LOW PRIORITY",
-      "priority_score": 28,
-      "impact_classification": "INFORMATIONAL",
-      "event_date": "2026-12-19",
-      "published_at": "2026-12-19T16:56:37+05:30",
-      "collected_at": "2026-12-19T23:00:07+05:30",
-      "source_name": "BSE Corporate Announcements",
-      "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/5a58cb7c-86d8-4424-8214-f8a101872ed0.pdf",
-      "alternate_sources": [
-        {
-          "exchange": "BSE",
-          "source_name": "BSE Corporate Announcements",
-          "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/5a58cb7c-86d8-4424-8214-f8a101872ed0.pdf",
-          "published_at": "2026-12-19T16:56:37+05:30"
-        }
-      ],
-      "facts": {
-        "deal_value": "DATA NOT VERIFIED",
-        "order_value": "DATA NOT VERIFIED",
-        "revenue_comparison": "DATA NOT VERIFIED",
-        "equity_dilution_pct": "DATA NOT VERIFIED",
-        "promoter_holding_change": "DATA NOT VERIFIED",
-        "financial_exposure": "DATA NOT VERIFIED",
-        "execution_timeline": "DATA NOT VERIFIED",
-        "counterparty": "DATA NOT VERIFIED",
-        "extracted_points": [
-          "Source: BSE Corporate Announcements (BSE)",
-          "Original disclosure category: Result / Financial Results"
-        ]
-      },
-      "high_priority_rationale": [
-        "Routine or non-quantified corporate disclosure retained for completeness."
-      ],
-      "interpretation": {
-        "methodology": "General Materiality Screen v1.0",
-        "rule_inputs": [
-          {
-            "label": "Classification Confidence",
-            "value": "HIGH",
-            "status": "VERIFIED"
-          }
-        ],
-        "rule_notes": "Routine or non-quantified corporate disclosure retained for completeness.",
-        "what_to_monitor": [
-          "Verify attached filing PDF if further operational details are required."
-        ]
-      },
-      "positive_factors": [
-        "Formal exchange/regulator transparency preserved with direct source link."
-      ],
-      "risk_factors": [
-        "Full quantitative context should be verified directly in the attached source PDF."
-      ],
-      "unverified_fields": [
-        "Verified NSE trading symbol (BSE code or unmapped entity only)",
-        "Verified company-to-sector classification"
-      ],
-      "data_verification_status": "PARTIAL_DATA_NOT_VERIFIED",
-      "duplicate_group_id": "DUP-20261219-F7C8321F",
-      "last_updated": "2026-12-19T23:00:13+05:30"
-    },
-    {
-      "event_id": "MITS-EVT-20261219-MARKOLINES-8343E53C",
-      "is_demo": false,
-      "company_name": "Markolines Pavement Technologies Limited",
-      "symbol": "MARKOLINES",
-      "bse_code": "543364",
-      "isin": "INE0FW001016",
-      "mapping_status": "VERIFIED_NSE_MASTER",
-      "exchange": "NSE & BSE",
-      "sector": "Others",
-      "company_profile": {
-        "industry": "Company Update",
-        "market_cap_tier": "DATA NOT VERIFIED",
-        "listing_exchange": "NSE & BSE"
-      },
-      "headline": "Please find enclosed herewith a press release titled \"Markolines strengthnes Marine Infrastructure Focus , Targets Rs. 1,000 Crore Revenue in Next Three Years with High-Quality Margins\". ....",
-      "original_announcement": "Markolines Pavement Technologies Ltd - 543364 - General-Press Release | Please find enclosed herewith a press release titled \"Markolines strengthnes Marine Infrastructure Focus , Targets Rs. 1,000 Crore Revenue in Next Three Years with High-Quality Margins\". .... | Please find enclosed herewith a press release titled \"Markolines strengthnes Marine Infrastructure Focus , Targets Rs. 1,000 Crore Revenue in Next Three Years with High-Quality Margins\". You are requested to take above information on record.",
-      "summary": "Markolines Pavement Technologies Limited — Major Business Developments disclosure collected from BSE Corporate Announcements.",
-      "event_category": "Major Business Developments",
-      "classification_confidence": "HIGH",
-      "needs_review": false,
-      "priority": "MODERATE",
-      "priority_score": 42,
-      "impact_classification": "INFORMATIONAL",
-      "event_date": "2026-12-19",
-      "published_at": "2026-12-19T16:56:25+05:30",
-      "collected_at": "2026-12-19T23:00:07+05:30",
-      "source_name": "BSE Corporate Announcements",
-      "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/d27df3b4-f852-40df-9090-d71a8fead770.pdf",
-      "alternate_sources": [
-        {
-          "exchange": "BSE",
-          "source_name": "BSE Corporate Announcements",
-          "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/d27df3b4-f852-40df-9090-d71a8fead770.pdf",
-          "published_at": "2026-12-19T16:56:25+05:30"
-        },
-        {
-          "exchange": "NSE",
-          "source_name": "NSE RSS Feeds",
-          "source_url": "https://nsearchives.nseindia.in/corporate/MPTL2002_19122026164558_AnnouncementPressRelease191226.pdf",
-          "published_at": "2026-12-19T16:46:09+05:30"
-        }
-      ],
-      "facts": {
-        "deal_value": "DATA NOT VERIFIED",
-        "order_value": "DATA NOT VERIFIED",
-        "revenue_comparison": "DATA NOT VERIFIED",
-        "equity_dilution_pct": "DATA NOT VERIFIED",
-        "promoter_holding_change": "DATA NOT VERIFIED",
-        "financial_exposure": "DATA NOT VERIFIED",
-        "execution_timeline": "DATA NOT VERIFIED",
-        "counterparty": "DATA NOT VERIFIED",
-        "extracted_points": [
-          "Source: BSE Corporate Announcements (NSE & BSE)",
-          "Original disclosure category: Company Update / General"
-        ]
-      },
-      "high_priority_rationale": [
-        "Routine or non-quantified corporate disclosure retained for completeness."
-      ],
-      "interpretation": {
-        "methodology": "General Materiality Screen v1.0",
-        "rule_inputs": [
-          {
-            "label": "Classification Confidence",
-            "value": "HIGH",
-            "status": "VERIFIED"
-          }
-        ],
-        "rule_notes": "Routine or non-quantified corporate disclosure retained for completeness.",
-        "what_to_monitor": [
-          "Verify attached filing PDF if further operational details are required."
-        ]
-      },
-      "positive_factors": [
-        "Formal exchange/regulator transparency preserved with direct source link."
-      ],
-      "risk_factors": [
-        "Full quantitative context should be verified directly in the attached source PDF."
-      ],
-      "unverified_fields": [
-        "Verified company-to-sector classification"
-      ],
-      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
-      "duplicate_group_id": "DUP-20261219-8343E53C",
-      "last_updated": "2026-12-19T23:00:13+05:30"
-    },
-    {
-      "event_id": "MITS-EVT-20261219-HALEOSLABS-3918F498",
-      "is_demo": false,
-      "company_name": "HALEOS LABS LIMITED",
-      "symbol": "HALEOSLABS",
-      "bse_code": null,
-      "isin": "INE320X01016",
-      "mapping_status": "VERIFIED_NSE_MASTER",
-      "exchange": "NSE",
-      "sector": "Others",
-      "company_profile": {
-        "industry": "NSE RSS Disclosure",
-        "market_cap_tier": "DATA NOT VERIFIED",
-        "listing_exchange": "NSE"
-      },
-      "headline": "About Closure of Trading Window",
-      "original_announcement": "Haleos Labs Limited has informed the Exchange about Closure of Trading Window |SUBJECT: Trading Window-XBRL",
-      "summary": "HALEOS LABS LIMITED — Other Important Announcements disclosure collected from NSE RSS Feeds.",
-      "event_category": "Other Important Announcements",
-      "classification_confidence": "NEEDS_REVIEW",
-      "needs_review": true,
-      "priority": "LOW PRIORITY",
-      "priority_score": 28,
-      "impact_classification": "INFORMATIONAL",
-      "event_date": "2026-12-19",
-      "published_at": "2026-12-19T16:56:15+05:30",
-      "collected_at": "2026-12-19T23:00:11+05:30",
-      "source_name": "NSE RSS Feeds",
-      "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/CLOSURE_TRADING_WINDOW_15407_WebXMLFile_20261219_165614665.xml",
-      "alternate_sources": [
-        {
-          "exchange": "NSE",
-          "source_name": "NSE RSS Feeds",
-          "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/CLOSURE_TRADING_WINDOW_15407_WebXMLFile_20261219_165614665.xml",
-          "published_at": "2026-12-19T16:56:15+05:30"
-        }
-      ],
-      "facts": {
-        "deal_value": "DATA NOT VERIFIED",
-        "order_value": "DATA NOT VERIFIED",
-        "revenue_comparison": "DATA NOT VERIFIED",
-        "equity_dilution_pct": "DATA NOT VERIFIED",
-        "promoter_holding_change": "DATA NOT VERIFIED",
-        "financial_exposure": "DATA NOT VERIFIED",
-        "execution_timeline": "DATA NOT VERIFIED",
-        "counterparty": "DATA NOT VERIFIED",
-        "extracted_points": [
-          "Source: NSE RSS Feeds (NSE)",
-          "Original disclosure category: NSE RSS Disclosure / Online Announcements"
-        ]
-      },
-      "high_priority_rationale": [
-        "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns."
-      ],
-      "interpretation": {
-        "methodology": "General Materiality Screen v1.0",
-        "rule_inputs": [
-          {
-            "label": "Classification Confidence",
-            "value": "NEEDS_REVIEW",
-            "status": "VERIFIED"
-          }
-        ],
-        "rule_notes": "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns.",
-        "what_to_monitor": [
-          "Verify attached filing PDF if further operational details are required."
-        ]
-      },
-      "positive_factors": [
-        "Formal exchange/regulator transparency preserved with direct source link."
-      ],
-      "risk_factors": [
-        "Full quantitative context should be verified directly in the attached source PDF."
-      ],
-      "unverified_fields": [
-        "Verified company-to-sector classification"
-      ],
-      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
-      "duplicate_group_id": "DUP-20261219-3918F498",
-      "last_updated": "2026-12-19T23:00:13+05:30"
-    },
-    {
-      "event_id": "MITS-EVT-20261219-DPABHUSHAN-0C1167D5",
-      "is_demo": false,
-      "company_name": "D. P. Abhushan Limited",
-      "symbol": "DPABHUSHAN",
-      "bse_code": "544161",
-      "isin": "INE266Y01019",
-      "mapping_status": "VERIFIED_NSE_MASTER",
-      "exchange": "NSE & BSE",
-      "sector": "Others",
-      "company_profile": {
-        "industry": "Company Update",
-        "market_cap_tier": "DATA NOT VERIFIED",
-        "listing_exchange": "NSE & BSE"
-      },
-      "headline": "We herby submit Press release titled, \"D. P. Abhushan Limited successfully raises Rs. 232.43 Crore in first tranche of Rs. 558.01 Crore Preferential Issue.\"",
-      "original_announcement": "D.P. Abhushan Ltd - 544161 - Announcement under Regulation 30 (LODR)-Press Release / Media Release | We herby submit Press release titled, \"D. P. Abhushan Limited successfully raises Rs. 232.43 Crore in first tranche of Rs. 558.01 Crore Preferential Issue.\"",
-      "summary": "D. P. Abhushan Limited — Preferential Allotment disclosure collected from BSE Corporate Announcements.",
-      "event_category": "Preferential Allotment",
-      "classification_confidence": "HIGH",
-      "needs_review": false,
-      "priority": "IMPORTANT",
-      "priority_score": 68,
-      "impact_classification": "DILUTION CHECK",
-      "event_date": "2026-12-19",
-      "published_at": "2026-12-19T16:54:58+05:30",
-      "collected_at": "2026-12-19T23:00:07+05:30",
-      "source_name": "BSE Corporate Announcements",
-      "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/009d9ab4-4ff6-47c1-a40c-d537da34159c.pdf",
-      "alternate_sources": [
-        {
-          "exchange": "BSE",
-          "source_name": "BSE Corporate Announcements",
-          "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/009d9ab4-4ff6-47c1-a40c-d537da34159c.pdf",
-          "published_at": "2026-12-19T16:54:58+05:30"
-        },
-        {
-          "exchange": "NSE",
-          "source_name": "NSE RSS Feeds",
-          "source_url": "https://nsearchives.nseindia.in/corporate/DPABHUSHAN_19122026165750_D_P_Abhushan_Limited_PR_Preferential_Issue.pdf",
-          "published_at": "2026-12-19T16:57:58+05:30"
-        }
-      ],
-      "facts": {
-        "deal_value": "Rs. 232.43 Crore",
-        "order_value": "DATA NOT VERIFIED",
-        "revenue_comparison": "DATA NOT VERIFIED",
-        "equity_dilution_pct": "DATA NOT VERIFIED",
-        "promoter_holding_change": "DATA NOT VERIFIED",
-        "financial_exposure": "Rs. 232.43 Crore",
-        "execution_timeline": "DATA NOT VERIFIED",
-        "counterparty": "DATA NOT VERIFIED",
-        "extracted_points": [
-          "Source: BSE Corporate Announcements (NSE & BSE)",
-          "Original disclosure category: Company Update / Press Release / Media Release"
-        ]
-      },
-      "high_priority_rationale": [
-        "Equity-linked capital raising requires Dilution Check against issue price & use of proceeds."
-      ],
-      "interpretation": {
-        "methodology": "Fund Raising & Dilution Analysis v1.0",
-        "rule_inputs": [
-          {
-            "label": "Issue Size",
-            "value": "Rs. 232.43 Crore",
-            "status": "VERIFIED"
-          },
-          {
-            "label": "Instrument Type",
-            "value": "Equity / Convertible",
-            "status": "VERIFIED"
-          },
-          {
-            "label": "Estimated Dilution %",
-            "value": "DATA NOT VERIFIED",
-            "status": "UNVERIFIED"
-          }
-        ],
-        "rule_notes": "Equity-linked capital raising requires Dilution Check against issue price & use of proceeds.",
-        "what_to_monitor": [
-          "Final issue price, allocation document, and capital deployment schedule."
-        ]
-      },
-      "positive_factors": [
-        "Capital infusion may strengthen liquidity or fund expansion if deployed productively."
-      ],
-      "risk_factors": [
-        "Potential equity dilution depending on final issue pricing."
-      ],
-      "unverified_fields": [
-        "Exact post-issue share count dilution percentage",
-        "Verified company-to-sector classification"
-      ],
-      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
-      "duplicate_group_id": "DUP-20261219-0C1167D5",
-      "last_updated": "2026-12-19T23:00:13+05:30"
-    },
-    {
-      "event_id": "MITS-EVT-20261219-KANORICHEM-B9502986",
-      "is_demo": false,
-      "company_name": "Kanoria Chemicals & Industries Limited",
-      "symbol": "KANORICHEM",
-      "bse_code": null,
-      "isin": "INE138C01024",
-      "mapping_status": "VERIFIED_NSE_MASTER",
-      "exchange": "NSE",
-      "sector": "Others",
-      "company_profile": {
-        "industry": "NSE RSS Disclosure",
-        "market_cap_tier": "DATA NOT VERIFIED",
-        "listing_exchange": "NSE"
-      },
-      "headline": "Regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
-      "original_announcement": "Kanoria Chemicals & Industries Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015 |SUBJECT: Trading Window",
-      "summary": "Kanoria Chemicals & Industries Limited — Other Important Announcements disclosure collected from NSE RSS Feeds.",
-      "event_category": "Other Important Announcements",
-      "classification_confidence": "NEEDS_REVIEW",
-      "needs_review": true,
-      "priority": "LOW PRIORITY",
-      "priority_score": 28,
-      "impact_classification": "INFORMATIONAL",
-      "event_date": "2026-12-19",
-      "published_at": "2026-12-19T16:54:32+05:30",
-      "collected_at": "2026-12-19T23:00:11+05:30",
-      "source_name": "NSE RSS Feeds",
-      "source_url": "https://nsearchives.nseindia.in/corporate/KANORICHEM_19122026165227_Letter.pdf",
-      "alternate_sources": [
-        {
-          "exchange": "NSE",
-          "source_name": "NSE RSS Feeds",
-          "source_url": "https://nsearchives.nseindia.in/corporate/KANORICHEM_19122026165227_Letter.pdf",
-          "published_at": "2026-12-19T16:54:32+05:30"
-        }
-      ],
-      "facts": {
-        "deal_value": "DATA NOT VERIFIED",
-        "order_value": "DATA NOT VERIFIED",
-        "revenue_comparison": "DATA NOT VERIFIED",
-        "equity_dilution_pct": "DATA NOT VERIFIED",
-        "promoter_holding_change": "DATA NOT VERIFIED",
-        "financial_exposure": "DATA NOT VERIFIED",
-        "execution_timeline": "DATA NOT VERIFIED",
-        "counterparty": "DATA NOT VERIFIED",
-        "extracted_points": [
-          "Source: NSE RSS Feeds (NSE)",
-          "Original disclosure category: NSE RSS Disclosure / Online Announcements"
-        ]
-      },
-      "high_priority_rationale": [
-        "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns."
-      ],
-      "interpretation": {
-        "methodology": "General Materiality Screen v1.0",
-        "rule_inputs": [
-          {
-            "label": "Classification Confidence",
-            "value": "NEEDS_REVIEW",
-            "status": "VERIFIED"
-          }
-        ],
-        "rule_notes": "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns.",
-        "what_to_monitor": [
-          "Verify attached filing PDF if further operational details are required."
-        ]
-      },
-      "positive_factors": [
-        "Formal exchange/regulator transparency preserved with direct source link."
-      ],
-      "risk_factors": [
-        "Full quantitative context should be verified directly in the attached source PDF."
-      ],
-      "unverified_fields": [
-        "Verified company-to-sector classification"
-      ],
-      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
-      "duplicate_group_id": "DUP-20261219-B9502986",
       "last_updated": "2026-12-19T23:00:13+05:30"
     }
   ]
