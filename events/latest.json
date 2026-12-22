@@ -2,8 +2,8 @@
   "schema_version": "1.0.0",
   "dataset_mode": "LIVE",
   "notice": "LIVE PRODUCTION DATASET — Collected from verified official exchange/regulator feeds. Rule-based classifications are informational only and NOT investment advice.",
-  "generated_at": "2026-12-23T01:21:22+05:30",
-  "last_data_refresh_at": "2026-12-23T01:21:22+05:30",
+  "generated_at": "2026-12-23T04:59:09+05:30",
+  "last_data_refresh_at": "2026-12-23T04:59:09+05:30",
   "active_reference_date": "2026-12-23",
   "events": [
     {
@@ -32,7 +32,7 @@
       "impact_classification": "INFORMATIONAL",
       "event_date": "2026-12-23",
       "published_at": "2026-12-23T00:41:07+05:30",
-      "collected_at": "2026-12-23T01:21:20+05:30",
+      "collected_at": "2026-12-23T04:59:07+05:30",
       "source_name": "BSE Corporate Announcements",
       "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/056acf90-7ac3-469e-8d19-de113dca75f8.pdf",
       "alternate_sources": [
@@ -86,7 +86,7 @@
       ],
       "data_verification_status": "PARTIAL_DATA_NOT_VERIFIED",
       "duplicate_group_id": "DUP-20261223-EC4B56BF",
-      "last_updated": "2026-12-23T01:21:22+05:30"
+      "last_updated": "2026-12-23T04:59:09+05:30"
     },
     {
       "event_id": "MITS-EVT-20261223-HAMPTON-0AA844D8",
@@ -114,7 +114,7 @@
       "impact_classification": "INFORMATIONAL",
       "event_date": "2026-12-23",
       "published_at": "2026-12-23T00:01:29+05:30",
-      "collected_at": "2026-12-23T01:21:20+05:30",
+      "collected_at": "2026-12-23T04:59:07+05:30",
       "source_name": "BSE Corporate Announcements",
       "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/33a488be-d870-4846-9e79-5e22f8404354.pdf",
       "alternate_sources": [
@@ -167,7 +167,7 @@
       ],
       "data_verification_status": "VERIFIED_EXCHANGE_FILING",
       "duplicate_group_id": "DUP-20261223-0AA844D8",
-      "last_updated": "2026-12-23T01:21:22+05:30"
+      "last_updated": "2026-12-23T04:59:09+05:30"
     },
     {
       "event_id": "MITS-EVT-20261222-TRAVELPLUS-887D62CD",
