@@ -2,8 +2,8 @@
   "schema_version": "1.0.0",
   "dataset_mode": "LIVE",
   "notice": "LIVE PRODUCTION DATASET — Collected from verified official exchange/regulator feeds. Rule-based classifications are informational only and NOT investment advice.",
-  "generated_at": "2026-12-22T03:05:34+05:30",
-  "last_data_refresh_at": "2026-12-22T03:05:34+05:30",
+  "generated_at": "2026-12-22T06:27:47+05:30",
+  "last_data_refresh_at": "2026-12-22T06:27:47+05:30",
   "active_reference_date": "2026-12-22",
   "events": [
     {
@@ -32,7 +32,7 @@
       "impact_classification": "INFORMATIONAL",
       "event_date": "2026-12-22",
       "published_at": "2026-12-22T00:56:46+05:30",
-      "collected_at": "2026-12-22T03:05:32+05:30",
+      "collected_at": "2026-12-22T06:27:45+05:30",
       "source_name": "BSE Corporate Announcements",
       "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/10a6a52c-4f6a-40c9-ac76-f14865ad5e1f.pdf",
       "alternate_sources": [
@@ -97,7 +97,7 @@
       ],
       "data_verification_status": "VERIFIED_EXCHANGE_FILING",
       "duplicate_group_id": "DUP-20261222-887D62CD",
-      "last_updated": "2026-12-22T03:05:34+05:30"
+      "last_updated": "2026-12-22T06:27:47+05:30"
     },
     {
       "event_id": "MITS-EVT-20261222-REPRO-729ECA97",
@@ -125,7 +125,7 @@
       "impact_classification": "INFORMATIONAL",
       "event_date": "2026-12-22",
       "published_at": "2026-12-22T00:43:28+05:30",
-      "collected_at": "2026-12-22T03:05:32+05:30",
+      "collected_at": "2026-12-22T06:27:46+05:30",
       "source_name": "NSE RSS Feeds",
       "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/CLOSURE_TRADING_WINDOW_1916_WebXMLFile_20261222_004327177.xml",
       "alternate_sources": [
@@ -178,7 +178,7 @@
       ],
       "data_verification_status": "VERIFIED_EXCHANGE_FILING",
       "duplicate_group_id": "DUP-20261222-729ECA97",
-      "last_updated": "2026-12-22T03:05:34+05:30"
+      "last_updated": "2026-12-22T06:27:47+05:30"
     },
     {
       "event_id": "MITS-EVT-20261222-TRAVELPLUS-8641492D",
@@ -206,7 +206,7 @@
       "impact_classification": "INFORMATIONAL",
       "event_date": "2026-12-22",
       "published_at": "2026-12-22T00:27:07+05:30",
-      "collected_at": "2026-12-22T03:05:32+05:30",
+      "collected_at": "2026-12-22T06:27:45+05:30",
       "source_name": "BSE Corporate Announcements",
       "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/b8fab019-e9b0-4d80-b6d6-86d25345820d.pdf",
       "alternate_sources": [
@@ -259,7 +259,7 @@
       ],
       "data_verification_status": "VERIFIED_EXCHANGE_FILING",
       "duplicate_group_id": "DUP-20261222-8641492D",
-      "last_updated": "2026-12-22T03:05:34+05:30"
+      "last_updated": "2026-12-22T06:27:47+05:30"
     },
     {
       "event_id": "MITS-EVT-20261222-TRAVELPLUS-89B4C4B5",
@@ -287,7 +287,7 @@
       "impact_classification": "INFORMATIONAL",
       "event_date": "2026-12-22",
       "published_at": "2026-12-22T00:17:36+05:30",
-      "collected_at": "2026-12-22T03:05:32+05:30",
+      "collected_at": "2026-12-22T06:27:45+05:30",
       "source_name": "BSE Corporate Announcements",
       "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/074aef1f-4c4a-4405-96c9-2d92d83154dc.pdf",
       "alternate_sources": [
@@ -340,7 +340,7 @@
       ],
       "data_verification_status": "VERIFIED_EXCHANGE_FILING",
       "duplicate_group_id": "DUP-20261222-89B4C4B5",
-      "last_updated": "2026-12-22T03:05:34+05:30"
+      "last_updated": "2026-12-22T06:27:47+05:30"
     },
     {
       "event_id": "MITS-EVT-20261222-VIVIANA-96B5066B",
@@ -368,7 +368,7 @@
       "impact_classification": "INFORMATIONAL",
       "event_date": "2026-12-22",
       "published_at": "2026-12-22T00:06:28+05:30",
-      "collected_at": "2026-12-22T03:05:32+05:30",
+      "collected_at": "2026-12-22T06:27:46+05:30",
       "source_name": "NSE RSS Feeds",
       "source_url": "https://nsearchives.nseindia.in/content/debt/WDM/VIVIANA_22122026000616_NSE_INTIMATION_FOR_RECORD_DATE_21012027.pdf",
       "alternate_sources": [
@@ -421,7 +421,7 @@
       ],
       "data_verification_status": "VERIFIED_EXCHANGE_FILING",
       "duplicate_group_id": "DUP-20261222-96B5066B",
-      "last_updated": "2026-12-22T03:05:34+05:30"
+      "last_updated": "2026-12-22T06:27:47+05:30"
     }
   ]
 }
