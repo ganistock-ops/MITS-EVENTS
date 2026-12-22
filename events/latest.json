@@ -2,10 +2,173 @@
   "schema_version": "1.0.0",
   "dataset_mode": "LIVE",
   "notice": "LIVE PRODUCTION DATASET — Collected from verified official exchange/regulator feeds. Rule-based classifications are informational only and NOT investment advice.",
-  "generated_at": "2026-12-22T06:27:47+05:30",
-  "last_data_refresh_at": "2026-12-22T06:27:47+05:30",
-  "active_reference_date": "2026-12-22",
+  "generated_at": "2026-12-23T01:21:22+05:30",
+  "last_data_refresh_at": "2026-12-23T01:21:22+05:30",
+  "active_reference_date": "2026-12-23",
   "events": [
+    {
+      "event_id": "MITS-EVT-20261223-544946-EC4B56BF",
+      "is_demo": false,
+      "company_name": "Liqvd Digital India Ltd",
+      "symbol": null,
+      "bse_code": "544946",
+      "isin": null,
+      "mapping_status": "BSE_SCRIP_ONLY",
+      "exchange": "BSE",
+      "sector": "Others",
+      "company_profile": {
+        "industry": "Company Update",
+        "market_cap_tier": "DATA NOT VERIFIED",
+        "listing_exchange": "BSE"
+      },
+      "headline": "Intimation regarding resignation of the secretarial auditor of the Company",
+      "original_announcement": "Liqvd Digital India Ltd - 544946 - Disclosure Under Regulation 30 | Intimation regarding resignation of the secretarial auditor of the Company",
+      "summary": "Liqvd Digital India Ltd — Other Important Announcements disclosure collected from BSE Corporate Announcements.",
+      "event_category": "Other Important Announcements",
+      "classification_confidence": "NEEDS_REVIEW",
+      "needs_review": true,
+      "priority": "LOW PRIORITY",
+      "priority_score": 28,
+      "impact_classification": "INFORMATIONAL",
+      "event_date": "2026-12-23",
+      "published_at": "2026-12-23T00:41:07+05:30",
+      "collected_at": "2026-12-23T01:21:20+05:30",
+      "source_name": "BSE Corporate Announcements",
+      "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/056acf90-7ac3-469e-8d19-de113dca75f8.pdf",
+      "alternate_sources": [
+        {
+          "exchange": "BSE",
+          "source_name": "BSE Corporate Announcements",
+          "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/056acf90-7ac3-469e-8d19-de113dca75f8.pdf",
+          "published_at": "2026-12-23T00:41:07+05:30"
+        }
+      ],
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "DATA NOT VERIFIED",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "DATA NOT VERIFIED",
+        "promoter_holding_change": "DATA NOT VERIFIED",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "DATA NOT VERIFIED",
+        "counterparty": "DATA NOT VERIFIED",
+        "extracted_points": [
+          "Source: BSE Corporate Announcements (BSE)",
+          "Original disclosure category: Company Update / General"
+        ]
+      },
+      "high_priority_rationale": [
+        "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns."
+      ],
+      "interpretation": {
+        "methodology": "General Materiality Screen v1.0",
+        "rule_inputs": [
+          {
+            "label": "Classification Confidence",
+            "value": "NEEDS_REVIEW",
+            "status": "VERIFIED"
+          }
+        ],
+        "rule_notes": "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns.",
+        "what_to_monitor": [
+          "Verify attached filing PDF if further operational details are required."
+        ]
+      },
+      "positive_factors": [
+        "Formal exchange/regulator transparency preserved with direct source link."
+      ],
+      "risk_factors": [
+        "Full quantitative context should be verified directly in the attached source PDF."
+      ],
+      "unverified_fields": [
+        "Verified NSE trading symbol (BSE code or unmapped entity only)",
+        "Verified company-to-sector classification"
+      ],
+      "data_verification_status": "PARTIAL_DATA_NOT_VERIFIED",
+      "duplicate_group_id": "DUP-20261223-EC4B56BF",
+      "last_updated": "2026-12-23T01:21:22+05:30"
+    },
+    {
+      "event_id": "MITS-EVT-20261223-HAMPTON-0AA844D8",
+      "is_demo": false,
+      "company_name": "Hampton Sky Realty Limited",
+      "symbol": "HAMPTON",
+      "bse_code": "526407",
+      "isin": "INE299D01022",
+      "mapping_status": "VERIFIED_NSE_MASTER",
+      "exchange": "BSE",
+      "sector": "Others",
+      "company_profile": {
+        "industry": "Company Update",
+        "market_cap_tier": "DATA NOT VERIFIED",
+        "listing_exchange": "BSE"
+      },
+      "headline": "ED matter updated",
+      "original_announcement": "Hampton Sky Realty Ltd - 526407 - Update On ED Matter | ED matter updated",
+      "summary": "Hampton Sky Realty Limited — Other Important Announcements disclosure collected from BSE Corporate Announcements.",
+      "event_category": "Other Important Announcements",
+      "classification_confidence": "NEEDS_REVIEW",
+      "needs_review": true,
+      "priority": "LOW PRIORITY",
+      "priority_score": 28,
+      "impact_classification": "INFORMATIONAL",
+      "event_date": "2026-12-23",
+      "published_at": "2026-12-23T00:01:29+05:30",
+      "collected_at": "2026-12-23T01:21:20+05:30",
+      "source_name": "BSE Corporate Announcements",
+      "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/33a488be-d870-4846-9e79-5e22f8404354.pdf",
+      "alternate_sources": [
+        {
+          "exchange": "BSE",
+          "source_name": "BSE Corporate Announcements",
+          "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/33a488be-d870-4846-9e79-5e22f8404354.pdf",
+          "published_at": "2026-12-23T00:01:29+05:30"
+        }
+      ],
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "DATA NOT VERIFIED",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "DATA NOT VERIFIED",
+        "promoter_holding_change": "DATA NOT VERIFIED",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "DATA NOT VERIFIED",
+        "counterparty": "DATA NOT VERIFIED",
+        "extracted_points": [
+          "Source: BSE Corporate Announcements (BSE)",
+          "Original disclosure category: Company Update / General"
+        ]
+      },
+      "high_priority_rationale": [
+        "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns."
+      ],
+      "interpretation": {
+        "methodology": "General Materiality Screen v1.0",
+        "rule_inputs": [
+          {
+            "label": "Classification Confidence",
+            "value": "NEEDS_REVIEW",
+            "status": "VERIFIED"
+          }
+        ],
+        "rule_notes": "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns.",
+        "what_to_monitor": [
+          "Verify attached filing PDF if further operational details are required."
+        ]
+      },
+      "positive_factors": [
+        "Formal exchange/regulator transparency preserved with direct source link."
+      ],
+      "risk_factors": [
+        "Full quantitative context should be verified directly in the attached source PDF."
+      ],
+      "unverified_fields": [
+        "Verified company-to-sector classification"
+      ],
+      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
+      "duplicate_group_id": "DUP-20261223-0AA844D8",
+      "last_updated": "2026-12-23T01:21:22+05:30"
+    },
     {
       "event_id": "MITS-EVT-20261222-TRAVELPLUS-887D62CD",
       "is_demo": false,
@@ -20885,180 +21048,6 @@
       ],
       "data_verification_status": "PARTIAL_DATA_NOT_VERIFIED",
       "duplicate_group_id": "DUP-20261219-074EC329",
-      "last_updated": "2026-12-19T23:00:13+05:30"
-    },
-    {
-      "event_id": "MITS-EVT-20261219-539291-805AB122",
-      "is_demo": false,
-      "company_name": "Vasudhagama Enterprises Ltd",
-      "symbol": null,
-      "bse_code": "539291",
-      "isin": null,
-      "mapping_status": "BSE_SCRIP_ONLY",
-      "exchange": "BSE",
-      "sector": "Others",
-      "company_profile": {
-        "industry": "Result",
-        "market_cap_tier": "DATA NOT VERIFIED",
-        "listing_exchange": "BSE"
-      },
-      "headline": "Submission of unaudited standalone and consolidated results for quarter ended 30th June 2026",
-      "original_announcement": "Vasudhagama Enterprises Ltd - 539291 - Results- Results As On 30.06.2026 | Submission of unaudited standalone and consolidated results for quarter ended 30th June 2026",
-      "summary": "Vasudhagama Enterprises Ltd — Other Important Announcements disclosure collected from BSE Corporate Announcements.",
-      "event_category": "Other Important Announcements",
-      "classification_confidence": "NEEDS_REVIEW",
-      "needs_review": true,
-      "priority": "LOW PRIORITY",
-      "priority_score": 28,
-      "impact_classification": "INFORMATIONAL",
-      "event_date": "2026-12-19",
-      "published_at": "2026-12-19T16:58:20+05:30",
-      "collected_at": "2026-12-19T23:00:07+05:30",
-      "source_name": "BSE Corporate Announcements",
-      "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7e4b75e8-2b56-4690-844f-68f93439aa4f.pdf",
-      "alternate_sources": [
-        {
-          "exchange": "BSE",
-          "source_name": "BSE Corporate Announcements",
-          "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7e4b75e8-2b56-4690-844f-68f93439aa4f.pdf",
-          "published_at": "2026-12-19T16:58:20+05:30"
-        }
-      ],
-      "facts": {
-        "deal_value": "DATA NOT VERIFIED",
-        "order_value": "DATA NOT VERIFIED",
-        "revenue_comparison": "DATA NOT VERIFIED",
-        "equity_dilution_pct": "DATA NOT VERIFIED",
-        "promoter_holding_change": "DATA NOT VERIFIED",
-        "financial_exposure": "DATA NOT VERIFIED",
-        "execution_timeline": "DATA NOT VERIFIED",
-        "counterparty": "DATA NOT VERIFIED",
-        "extracted_points": [
-          "Source: BSE Corporate Announcements (BSE)",
-          "Original disclosure category: Result / Financial Results"
-        ]
-      },
-      "high_priority_rationale": [
-        "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns."
-      ],
-      "interpretation": {
-        "methodology": "General Materiality Screen v1.0",
-        "rule_inputs": [
-          {
-            "label": "Classification Confidence",
-            "value": "NEEDS_REVIEW",
-            "status": "VERIFIED"
-          }
-        ],
-        "rule_notes": "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns.",
-        "what_to_monitor": [
-          "Verify attached filing PDF if further operational details are required."
-        ]
-      },
-      "positive_factors": [
-        "Formal exchange/regulator transparency preserved with direct source link."
-      ],
-      "risk_factors": [
-        "Full quantitative context should be verified directly in the attached source PDF."
-      ],
-      "unverified_fields": [
-        "Verified NSE trading symbol (BSE code or unmapped entity only)",
-        "Verified company-to-sector classification"
-      ],
-      "data_verification_status": "PARTIAL_DATA_NOT_VERIFIED",
-      "duplicate_group_id": "DUP-20261219-805AB122",
-      "last_updated": "2026-12-19T23:00:13+05:30"
-    },
-    {
-      "event_id": "MITS-EVT-20261219-DIAMONDYD-E5AB0028",
-      "is_demo": false,
-      "company_name": "Prataap Snacks Limited",
-      "symbol": "DIAMONDYD",
-      "bse_code": "540724",
-      "isin": "INE393P01035",
-      "mapping_status": "VERIFIED_NSE_MASTER",
-      "exchange": "BSE",
-      "sector": "Others",
-      "company_profile": {
-        "industry": "AGM/EGM",
-        "market_cap_tier": "DATA NOT VERIFIED",
-        "listing_exchange": "BSE"
-      },
-      "headline": "Pursuant to Regulation 44(3) of the SEBI(LODR) Regulations, 2015, We hereby submit the Voting Result and Scrutinizers Report for resolution as set out in the Postal Ballot Notice dated ....",
-      "original_announcement": "Prataap Snacks Ltd - 540724 - Shareholder Meeting / Postal Ballot-Outcome of Postal_Ballot | Pursuant to Regulation 44(3) of the SEBI(LODR) Regulations, 2015, We hereby submit the Voting Result and Scrutinizers Report for resolution as set out in the Postal Ballot Notice dated .... | Pursuant to Regulation 44(3) of the SEBI(LODR) Regulations, 2015, We hereby submit the Voting Result and Scrutinizers Report for resolution as set out in the Postal Ballot Notice dated October 30, 2026.",
-      "summary": "Prataap Snacks Limited — Corporate Governance disclosure collected from BSE Corporate Announcements.",
-      "event_category": "Corporate Governance",
-      "classification_confidence": "HIGH",
-      "needs_review": false,
-      "priority": "MODERATE",
-      "priority_score": 42,
-      "impact_classification": "INFORMATIONAL",
-      "event_date": "2026-12-19",
-      "published_at": "2026-12-19T16:57:35+05:30",
-      "collected_at": "2026-12-19T23:00:07+05:30",
-      "source_name": "BSE Corporate Announcements",
-      "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/ce6e283f-6cef-4a18-bf8d-bc044b898c8a.pdf",
-      "alternate_sources": [
-        {
-          "exchange": "BSE",
-          "source_name": "BSE Corporate Announcements",
-          "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/ce6e283f-6cef-4a18-bf8d-bc044b898c8a.pdf",
-          "published_at": "2026-12-19T16:57:35+05:30"
-        },
-        {
-          "exchange": "BSE",
-          "source_name": "BSE Corporate Announcements",
-          "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7019c0b4-386e-4d06-b5c3-5d131b602b31.pdf",
-          "published_at": "2026-12-19T16:52:02+05:30"
-        }
-      ],
-      "facts": {
-        "deal_value": "DATA NOT VERIFIED",
-        "order_value": "DATA NOT VERIFIED",
-        "revenue_comparison": "DATA NOT VERIFIED",
-        "equity_dilution_pct": "DATA NOT VERIFIED",
-        "promoter_holding_change": "DATA NOT VERIFIED",
-        "financial_exposure": "DATA NOT VERIFIED",
-        "execution_timeline": "DATA NOT VERIFIED",
-        "counterparty": "DATA NOT VERIFIED",
-        "extracted_points": [
-          "Source: BSE Corporate Announcements (BSE)",
-          "Original disclosure category: AGM/EGM / Postal Ballot"
-        ]
-      },
-      "high_priority_rationale": [
-        "Governance/regulatory disclosure logged under Corporate Governance."
-      ],
-      "interpretation": {
-        "methodology": "Governance & Regulatory Analysis v1.0",
-        "rule_inputs": [
-          {
-            "label": "Financial Exposure",
-            "value": "DATA NOT VERIFIED",
-            "status": "UNVERIFIED"
-          },
-          {
-            "label": "Regulatory / Legal Signal",
-            "value": "INFORMATIONAL",
-            "status": "VERIFIED"
-          }
-        ],
-        "rule_notes": "Governance/regulatory disclosure logged under Corporate Governance.",
-        "what_to_monitor": [
-          "Full exchange PDF attachment, statutory annexures, and management response."
-        ]
-      },
-      "positive_factors": [
-        "Formal exchange/regulator transparency preserved with direct source link."
-      ],
-      "risk_factors": [
-        "Full quantitative context should be verified directly in the attached source PDF."
-      ],
-      "unverified_fields": [
-        "Verified company-to-sector classification"
-      ],
-      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
-      "duplicate_group_id": "DUP-20261219-E5AB0028",
       "last_updated": "2026-12-19T23:00:13+05:30"
     }
   ]
