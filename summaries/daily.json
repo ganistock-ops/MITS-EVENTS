@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "dataset_mode": "LIVE",
-  "last_updated": "2026-12-23T04:59:09+05:30",
-  "active_reference_date": "2026-12-23",
+  "last_updated": "2026-12-24T01:00:42+05:30",
+  "active_reference_date": "2026-12-24",
   "rolling_window_totals": {
     "total_events": 250,
     "high_attention": 22,
@@ -44,7 +44,7 @@
     ]
   },
   "summaries_by_date": {
-    "2026-12-23": {
+    "2026-12-24": {
       "total_events": 2,
       "high_attention": 0,
       "important": 0,
@@ -63,8 +63,32 @@
         "Others": 2
       },
       "top_important_event_ids": [
+        "MITS-EVT-20261224-BAJAJELEC-A895CD57",
+        "MITS-EVT-20261224-BAJAJELEC-98AF5A6A"
+      ]
+    },
+    "2026-12-23": {
+      "total_events": 3,
+      "high_attention": 0,
+      "important": 0,
+      "positive_candidates": 0,
+      "negative_risks": 0,
+      "dilution_checks": 0,
+      "governance_alerts": 0,
+      "shareholder_events": 0,
+      "by_priority": {
+        "LOW PRIORITY": 3
+      },
+      "by_impact": {
+        "INFORMATIONAL": 3
+      },
+      "by_sector": {
+        "Others": 3
+      },
+      "top_important_event_ids": [
         "MITS-EVT-20261223-544946-EC4B56BF",
-        "MITS-EVT-20261223-HAMPTON-0AA844D8"
+        "MITS-EVT-20261223-HAMPTON-0AA844D8",
+        "MITS-EVT-20261223-NDGL-F91E728B"
       ]
     },
     "2026-12-22": {

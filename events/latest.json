@@ -2,10 +2,184 @@
   "schema_version": "1.0.0",
   "dataset_mode": "LIVE",
   "notice": "LIVE PRODUCTION DATASET — Collected from verified official exchange/regulator feeds. Rule-based classifications are informational only and NOT investment advice.",
-  "generated_at": "2026-12-23T04:59:09+05:30",
-  "last_data_refresh_at": "2026-12-23T04:59:09+05:30",
-  "active_reference_date": "2026-12-23",
+  "generated_at": "2026-12-24T01:00:42+05:30",
+  "last_data_refresh_at": "2026-12-24T01:00:42+05:30",
+  "active_reference_date": "2026-12-24",
   "events": [
+    {
+      "event_id": "MITS-EVT-20261224-BAJAJELEC-A895CD57",
+      "is_demo": false,
+      "company_name": "Bajaj Electricals Limited",
+      "symbol": "BAJAJELEC",
+      "bse_code": null,
+      "isin": "INE193E01025",
+      "mapping_status": "VERIFIED_NSE_MASTER",
+      "exchange": "NSE",
+      "sector": "Others",
+      "company_profile": {
+        "industry": "NSE RSS Disclosure",
+        "market_cap_tier": "DATA NOT VERIFIED",
+        "listing_exchange": "NSE"
+      },
+      "headline": "About Action(s) taken or orders passed",
+      "original_announcement": "Bajaj Electricals Limited has informed the Exchange about Action(s) taken or orders passed |SUBJECT: Action(s) taken or orders passed",
+      "summary": "Bajaj Electricals Limited — Other Important Announcements disclosure collected from NSE RSS Feeds.",
+      "event_category": "Other Important Announcements",
+      "classification_confidence": "NEEDS_REVIEW",
+      "needs_review": true,
+      "priority": "LOW PRIORITY",
+      "priority_score": 28,
+      "impact_classification": "INFORMATIONAL",
+      "event_date": "2026-12-24",
+      "published_at": "2026-12-24T00:33:06+05:30",
+      "collected_at": "2026-12-24T01:00:41+05:30",
+      "source_name": "NSE RSS Feeds",
+      "source_url": "https://nsearchives.nseindia.in/corporate/BAJAJELEC_24122026002819_SignedSEIntimation575MP23122026.pdf",
+      "alternate_sources": [
+        {
+          "exchange": "NSE",
+          "source_name": "NSE RSS Feeds",
+          "source_url": "https://nsearchives.nseindia.in/corporate/BAJAJELEC_24122026002819_SignedSEIntimation575MP23122026.pdf",
+          "published_at": "2026-12-24T00:33:06+05:30"
+        },
+        {
+          "exchange": "NSE",
+          "source_name": "NSE RSS Feeds",
+          "source_url": "https://nsearchives.nseindia.in/corporate/BAJAJELEC_24122026001843_SignedSEIntimation881MP23122026.pdf",
+          "published_at": "2026-12-24T00:22:43+05:30"
+        }
+      ],
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "DATA NOT VERIFIED",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "DATA NOT VERIFIED",
+        "promoter_holding_change": "DATA NOT VERIFIED",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "DATA NOT VERIFIED",
+        "counterparty": "DATA NOT VERIFIED",
+        "extracted_points": [
+          "Source: NSE RSS Feeds (NSE)",
+          "Original disclosure category: NSE RSS Disclosure / Online Announcements"
+        ]
+      },
+      "high_priority_rationale": [
+        "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns."
+      ],
+      "interpretation": {
+        "methodology": "General Materiality Screen v1.0",
+        "rule_inputs": [
+          {
+            "label": "Classification Confidence",
+            "value": "NEEDS_REVIEW",
+            "status": "VERIFIED"
+          }
+        ],
+        "rule_notes": "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns.",
+        "what_to_monitor": [
+          "Verify attached filing PDF if further operational details are required."
+        ]
+      },
+      "positive_factors": [
+        "Formal exchange/regulator transparency preserved with direct source link."
+      ],
+      "risk_factors": [
+        "Full quantitative context should be verified directly in the attached source PDF."
+      ],
+      "unverified_fields": [
+        "Verified company-to-sector classification"
+      ],
+      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
+      "duplicate_group_id": "DUP-20261224-A895CD57",
+      "last_updated": "2026-12-24T01:00:42+05:30"
+    },
+    {
+      "event_id": "MITS-EVT-20261224-BAJAJELEC-98AF5A6A",
+      "is_demo": false,
+      "company_name": "Bajaj Electricals Limited",
+      "symbol": "BAJAJELEC",
+      "bse_code": "500031",
+      "isin": "INE193E01025",
+      "mapping_status": "VERIFIED_NSE_MASTER",
+      "exchange": "BSE",
+      "sector": "Others",
+      "company_profile": {
+        "industry": "Company Update",
+        "market_cap_tier": "DATA NOT VERIFIED",
+        "listing_exchange": "BSE"
+      },
+      "headline": "Please refer to the enclosed file.",
+      "original_announcement": "Bajaj Electricals Ltd-$ - 500031 - Disclosure Under Regulation 30 Of Securities And Exchange Board Of India (Listing Obligations And Disclosures Requirements) Regulations, 2015, As Amended | Please refer to the enclosed file.",
+      "summary": "Bajaj Electricals Limited — Other Important Announcements disclosure collected from BSE Corporate Announcements.",
+      "event_category": "Other Important Announcements",
+      "classification_confidence": "NEEDS_REVIEW",
+      "needs_review": true,
+      "priority": "LOW PRIORITY",
+      "priority_score": 28,
+      "impact_classification": "INFORMATIONAL",
+      "event_date": "2026-12-24",
+      "published_at": "2026-12-24T00:32:47+05:30",
+      "collected_at": "2026-12-24T01:00:40+05:30",
+      "source_name": "BSE Corporate Announcements",
+      "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/03bcc0b4-4aa3-43eb-b721-5cb2c727139a.pdf",
+      "alternate_sources": [
+        {
+          "exchange": "BSE",
+          "source_name": "BSE Corporate Announcements",
+          "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/03bcc0b4-4aa3-43eb-b721-5cb2c727139a.pdf",
+          "published_at": "2026-12-24T00:32:47+05:30"
+        },
+        {
+          "exchange": "BSE",
+          "source_name": "BSE Corporate Announcements",
+          "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/2b8e20f9-bc6e-45fb-9b6a-7f66059a044d.pdf",
+          "published_at": "2026-12-24T00:23:05+05:30"
+        }
+      ],
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "DATA NOT VERIFIED",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "DATA NOT VERIFIED",
+        "promoter_holding_change": "DATA NOT VERIFIED",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "DATA NOT VERIFIED",
+        "counterparty": "DATA NOT VERIFIED",
+        "extracted_points": [
+          "Source: BSE Corporate Announcements (BSE)",
+          "Original disclosure category: Company Update / General"
+        ]
+      },
+      "high_priority_rationale": [
+        "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns."
+      ],
+      "interpretation": {
+        "methodology": "General Materiality Screen v1.0",
+        "rule_inputs": [
+          {
+            "label": "Classification Confidence",
+            "value": "NEEDS_REVIEW",
+            "status": "VERIFIED"
+          }
+        ],
+        "rule_notes": "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns.",
+        "what_to_monitor": [
+          "Verify attached filing PDF if further operational details are required."
+        ]
+      },
+      "positive_factors": [
+        "Formal exchange/regulator transparency preserved with direct source link."
+      ],
+      "risk_factors": [
+        "Full quantitative context should be verified directly in the attached source PDF."
+      ],
+      "unverified_fields": [
+        "Verified company-to-sector classification"
+      ],
+      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
+      "duplicate_group_id": "DUP-20261224-98AF5A6A",
+      "last_updated": "2026-12-24T01:00:42+05:30"
+    },
     {
       "event_id": "MITS-EVT-20261223-544946-EC4B56BF",
       "is_demo": false,
@@ -168,6 +342,88 @@
       "data_verification_status": "VERIFIED_EXCHANGE_FILING",
       "duplicate_group_id": "DUP-20261223-0AA844D8",
       "last_updated": "2026-12-23T04:59:09+05:30"
+    },
+    {
+      "event_id": "MITS-EVT-20261223-NDGL-F91E728B",
+      "is_demo": false,
+      "company_name": "Naga Dhunseri Group Limited",
+      "symbol": "NDGL",
+      "bse_code": null,
+      "isin": "INE756C01015",
+      "mapping_status": "VERIFIED_NSE_MASTER",
+      "exchange": "SEBI",
+      "sector": "Others",
+      "company_profile": {
+        "industry": "SEBI RSS",
+        "market_cap_tier": "DATA NOT VERIFIED",
+        "listing_exchange": "SEBI"
+      },
+      "headline": "Exemption Order in the matter of Naga Dhunseri Group Limited",
+      "original_announcement": "Exemption Order in the matter of Naga Dhunseri Group Limited",
+      "summary": "Naga Dhunseri Group Limited — Other Important Announcements disclosure collected from SEBI Corporate Filings.",
+      "event_category": "Other Important Announcements",
+      "classification_confidence": "NEEDS_REVIEW",
+      "needs_review": true,
+      "priority": "LOW PRIORITY",
+      "priority_score": 28,
+      "impact_classification": "INFORMATIONAL",
+      "event_date": "2026-12-23",
+      "published_at": "2026-12-23T00:00:00+05:30",
+      "collected_at": "2026-12-24T01:00:42+05:30",
+      "source_name": "SEBI Corporate Filings",
+      "source_url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/exemption-order-in-the-matter-of-naga-dhunseri-group-limited_106458.html",
+      "alternate_sources": [
+        {
+          "exchange": "SEBI",
+          "source_name": "SEBI Corporate Filings",
+          "source_url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/exemption-order-in-the-matter-of-naga-dhunseri-group-limited_106458.html",
+          "published_at": "2026-12-23T00:00:00+05:30"
+        }
+      ],
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "DATA NOT VERIFIED",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "DATA NOT VERIFIED",
+        "promoter_holding_change": "DATA NOT VERIFIED",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "DATA NOT VERIFIED",
+        "counterparty": "DATA NOT VERIFIED",
+        "extracted_points": [
+          "Source: SEBI Corporate Filings (SEBI)",
+          "Original disclosure category: SEBI RSS / Regulatory / Enforcement"
+        ]
+      },
+      "high_priority_rationale": [
+        "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns."
+      ],
+      "interpretation": {
+        "methodology": "General Materiality Screen v1.0",
+        "rule_inputs": [
+          {
+            "label": "Classification Confidence",
+            "value": "NEEDS_REVIEW",
+            "status": "VERIFIED"
+          }
+        ],
+        "rule_notes": "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns.",
+        "what_to_monitor": [
+          "Verify attached filing PDF if further operational details are required."
+        ]
+      },
+      "positive_factors": [
+        "Formal exchange/regulator transparency preserved with direct source link."
+      ],
+      "risk_factors": [
+        "Full quantitative context should be verified directly in the attached source PDF."
+      ],
+      "unverified_fields": [
+        "Exact intraday exchange publication timestamp (date-level feed)",
+        "Verified company-to-sector classification"
+      ],
+      "data_verification_status": "PARTIAL_DATA_NOT_VERIFIED",
+      "duplicate_group_id": "DUP-20261223-F91E728B",
+      "last_updated": "2026-12-24T01:00:42+05:30"
     },
     {
       "event_id": "MITS-EVT-20261222-TRAVELPLUS-887D62CD",
@@ -20804,250 +21060,6 @@
       ],
       "data_verification_status": "VERIFIED_EXCHANGE_FILING",
       "duplicate_group_id": "DUP-20261219-2808D09B",
-      "last_updated": "2026-12-19T23:00:13+05:30"
-    },
-    {
-      "event_id": "MITS-EVT-20261219-THEJO-BAB6AADC",
-      "is_demo": false,
-      "company_name": "Thejo Engineering Limited",
-      "symbol": "THEJO",
-      "bse_code": null,
-      "isin": "INE121N01019",
-      "mapping_status": "VERIFIED_NSE_MASTER",
-      "exchange": "NSE",
-      "sector": "Others",
-      "company_profile": {
-        "industry": "NSE RSS Disclosure",
-        "market_cap_tier": "DATA NOT VERIFIED",
-        "listing_exchange": "NSE"
-      },
-      "headline": "Regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
-      "original_announcement": "Thejo Engineering Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015 |SUBJECT: Trading Window",
-      "summary": "Thejo Engineering Limited — Other Important Announcements disclosure collected from NSE RSS Feeds.",
-      "event_category": "Other Important Announcements",
-      "classification_confidence": "NEEDS_REVIEW",
-      "needs_review": true,
-      "priority": "LOW PRIORITY",
-      "priority_score": 28,
-      "impact_classification": "INFORMATIONAL",
-      "event_date": "2026-12-19",
-      "published_at": "2026-12-19T16:59:18+05:30",
-      "collected_at": "2026-12-19T23:00:11+05:30",
-      "source_name": "NSE RSS Feeds",
-      "source_url": "https://nsearchives.nseindia.in/corporate/THEJO_19122026165509_NSE_Tradingwinclsre_202612.pdf",
-      "alternate_sources": [
-        {
-          "exchange": "NSE",
-          "source_name": "NSE RSS Feeds",
-          "source_url": "https://nsearchives.nseindia.in/corporate/THEJO_19122026165509_NSE_Tradingwinclsre_202612.pdf",
-          "published_at": "2026-12-19T16:59:18+05:30"
-        }
-      ],
-      "facts": {
-        "deal_value": "DATA NOT VERIFIED",
-        "order_value": "DATA NOT VERIFIED",
-        "revenue_comparison": "DATA NOT VERIFIED",
-        "equity_dilution_pct": "DATA NOT VERIFIED",
-        "promoter_holding_change": "DATA NOT VERIFIED",
-        "financial_exposure": "DATA NOT VERIFIED",
-        "execution_timeline": "DATA NOT VERIFIED",
-        "counterparty": "DATA NOT VERIFIED",
-        "extracted_points": [
-          "Source: NSE RSS Feeds (NSE)",
-          "Original disclosure category: NSE RSS Disclosure / Online Announcements"
-        ]
-      },
-      "high_priority_rationale": [
-        "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns."
-      ],
-      "interpretation": {
-        "methodology": "General Materiality Screen v1.0",
-        "rule_inputs": [
-          {
-            "label": "Classification Confidence",
-            "value": "NEEDS_REVIEW",
-            "status": "VERIFIED"
-          }
-        ],
-        "rule_notes": "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns.",
-        "what_to_monitor": [
-          "Verify attached filing PDF if further operational details are required."
-        ]
-      },
-      "positive_factors": [
-        "Formal exchange/regulator transparency preserved with direct source link."
-      ],
-      "risk_factors": [
-        "Full quantitative context should be verified directly in the attached source PDF."
-      ],
-      "unverified_fields": [
-        "Verified company-to-sector classification"
-      ],
-      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
-      "duplicate_group_id": "DUP-20261219-BAB6AADC",
-      "last_updated": "2026-12-19T23:00:13+05:30"
-    },
-    {
-      "event_id": "MITS-EVT-20261219-BELRISE-F5FF685A",
-      "is_demo": false,
-      "company_name": "Belrise Industries Limited",
-      "symbol": "BELRISE",
-      "bse_code": null,
-      "isin": "INE894V01022",
-      "mapping_status": "VERIFIED_NSE_MASTER",
-      "exchange": "NSE",
-      "sector": "Others",
-      "company_profile": {
-        "industry": "NSE RSS Disclosure",
-        "market_cap_tier": "DATA NOT VERIFIED",
-        "listing_exchange": "NSE"
-      },
-      "headline": "Board comments on fine levied by the Exchange",
-      "original_announcement": "Board comments on fine levied by the Exchange |SUBJECT: Reasons for Delayed/Non-submission of Financial Results",
-      "summary": "Belrise Industries Limited — Other Important Announcements disclosure collected from NSE RSS Feeds.",
-      "event_category": "Other Important Announcements",
-      "classification_confidence": "NEEDS_REVIEW",
-      "needs_review": true,
-      "priority": "LOW PRIORITY",
-      "priority_score": 28,
-      "impact_classification": "INFORMATIONAL",
-      "event_date": "2026-12-19",
-      "published_at": "2026-12-19T16:59:03+05:30",
-      "collected_at": "2026-12-19T23:00:11+05:30",
-      "source_name": "NSE RSS Feeds",
-      "source_url": "https://nsearchives.nseindia.in/corporate/BELRISE_19122026165833_BELRISE_NSE_Intimation_of_Board_Comments_on_Fine_19122026_.pdf",
-      "alternate_sources": [
-        {
-          "exchange": "NSE",
-          "source_name": "NSE RSS Feeds",
-          "source_url": "https://nsearchives.nseindia.in/corporate/BELRISE_19122026165833_BELRISE_NSE_Intimation_of_Board_Comments_on_Fine_19122026_.pdf",
-          "published_at": "2026-12-19T16:59:03+05:30"
-        }
-      ],
-      "facts": {
-        "deal_value": "DATA NOT VERIFIED",
-        "order_value": "DATA NOT VERIFIED",
-        "revenue_comparison": "DATA NOT VERIFIED",
-        "equity_dilution_pct": "DATA NOT VERIFIED",
-        "promoter_holding_change": "DATA NOT VERIFIED",
-        "financial_exposure": "DATA NOT VERIFIED",
-        "execution_timeline": "DATA NOT VERIFIED",
-        "counterparty": "DATA NOT VERIFIED",
-        "extracted_points": [
-          "Source: NSE RSS Feeds (NSE)",
-          "Original disclosure category: NSE RSS Disclosure / Online Announcements"
-        ]
-      },
-      "high_priority_rationale": [
-        "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns."
-      ],
-      "interpretation": {
-        "methodology": "General Materiality Screen v1.0",
-        "rule_inputs": [
-          {
-            "label": "Classification Confidence",
-            "value": "NEEDS_REVIEW",
-            "status": "VERIFIED"
-          }
-        ],
-        "rule_notes": "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns.",
-        "what_to_monitor": [
-          "Verify attached filing PDF if further operational details are required."
-        ]
-      },
-      "positive_factors": [
-        "Formal exchange/regulator transparency preserved with direct source link."
-      ],
-      "risk_factors": [
-        "Full quantitative context should be verified directly in the attached source PDF."
-      ],
-      "unverified_fields": [
-        "Verified company-to-sector classification"
-      ],
-      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
-      "duplicate_group_id": "DUP-20261219-F5FF685A",
-      "last_updated": "2026-12-19T23:00:13+05:30"
-    },
-    {
-      "event_id": "MITS-EVT-20261219-539917-074EC329",
-      "is_demo": false,
-      "company_name": "Nagarjuna Fertilizers and Chemicals Ltd",
-      "symbol": null,
-      "bse_code": "539917",
-      "isin": null,
-      "mapping_status": "BSE_SCRIP_ONLY",
-      "exchange": "BSE",
-      "sector": "Others",
-      "company_profile": {
-        "industry": "Result",
-        "market_cap_tier": "DATA NOT VERIFIED",
-        "listing_exchange": "BSE"
-      },
-      "headline": "The Board of Directors at their Meeting held today i.e., December 19, 2026, had approved the Standalone and Consolidated Financial Results for the quarter ended September 30, 2026.",
-      "original_announcement": "Nagarjuna Fertilizers and Chemicals Ltd - 539917 - Standalone And Consolidated Financial Results For September 30, 2026 | The Board of Directors at their Meeting held today i.e., December 19, 2026, had approved the Standalone and Consolidated Financial Results for the quarter ended September 30, 2026.",
-      "summary": "Nagarjuna Fertilizers and Chemicals Ltd — Material Financial Results disclosure collected from BSE Corporate Announcements.",
-      "event_category": "Material Financial Results",
-      "classification_confidence": "HIGH",
-      "needs_review": false,
-      "priority": "LOW PRIORITY",
-      "priority_score": 28,
-      "impact_classification": "INFORMATIONAL",
-      "event_date": "2026-12-19",
-      "published_at": "2026-12-19T16:58:28+05:30",
-      "collected_at": "2026-12-19T23:00:07+05:30",
-      "source_name": "BSE Corporate Announcements",
-      "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/f7ae33a6-01c5-4f53-9707-dcf3498fe13e.pdf",
-      "alternate_sources": [
-        {
-          "exchange": "BSE",
-          "source_name": "BSE Corporate Announcements",
-          "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/f7ae33a6-01c5-4f53-9707-dcf3498fe13e.pdf",
-          "published_at": "2026-12-19T16:58:28+05:30"
-        }
-      ],
-      "facts": {
-        "deal_value": "DATA NOT VERIFIED",
-        "order_value": "DATA NOT VERIFIED",
-        "revenue_comparison": "DATA NOT VERIFIED",
-        "equity_dilution_pct": "DATA NOT VERIFIED",
-        "promoter_holding_change": "DATA NOT VERIFIED",
-        "financial_exposure": "DATA NOT VERIFIED",
-        "execution_timeline": "DATA NOT VERIFIED",
-        "counterparty": "DATA NOT VERIFIED",
-        "extracted_points": [
-          "Source: BSE Corporate Announcements (BSE)",
-          "Original disclosure category: Result / Financial Results"
-        ]
-      },
-      "high_priority_rationale": [
-        "Routine or non-quantified corporate disclosure retained for completeness."
-      ],
-      "interpretation": {
-        "methodology": "General Materiality Screen v1.0",
-        "rule_inputs": [
-          {
-            "label": "Classification Confidence",
-            "value": "HIGH",
-            "status": "VERIFIED"
-          }
-        ],
-        "rule_notes": "Routine or non-quantified corporate disclosure retained for completeness.",
-        "what_to_monitor": [
-          "Verify attached filing PDF if further operational details are required."
-        ]
-      },
-      "positive_factors": [
-        "Formal exchange/regulator transparency preserved with direct source link."
-      ],
-      "risk_factors": [
-        "Full quantitative context should be verified directly in the attached source PDF."
-      ],
-      "unverified_fields": [
-        "Verified NSE trading symbol (BSE code or unmapped entity only)",
-        "Verified company-to-sector classification"
-      ],
-      "data_verification_status": "PARTIAL_DATA_NOT_VERIFIED",
-      "duplicate_group_id": "DUP-20261219-074EC329",
       "last_updated": "2026-12-19T23:00:13+05:30"
     }
   ]
