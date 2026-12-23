@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "dataset_mode": "LIVE",
-  "last_updated": "2026-12-24T01:00:42+05:30",
+  "last_updated": "2026-12-24T04:56:32+05:30",
   "active_reference_date": "2026-12-24",
   "rolling_window_totals": {
     "total_events": 250,
@@ -13,9 +13,9 @@
     "governance_alerts": 2,
     "shareholder_events": 2,
     "by_priority": {
-      "LOW PRIORITY": 176,
+      "LOW PRIORITY": 175,
+      "MODERATE": 43,
       "HIGH ATTENTION": 22,
-      "MODERATE": 42,
       "IMPORTANT": 10
     },
     "by_impact": {
@@ -45,7 +45,7 @@
   },
   "summaries_by_date": {
     "2026-12-24": {
-      "total_events": 2,
+      "total_events": 5,
       "high_attention": 0,
       "important": 0,
       "positive_candidates": 0,
@@ -54,15 +54,19 @@
       "governance_alerts": 0,
       "shareholder_events": 0,
       "by_priority": {
-        "LOW PRIORITY": 2
+        "LOW PRIORITY": 4,
+        "MODERATE": 1
       },
       "by_impact": {
-        "INFORMATIONAL": 2
+        "INFORMATIONAL": 5
       },
       "by_sector": {
-        "Others": 2
+        "Others": 5
       },
       "top_important_event_ids": [
+        "MITS-EVT-20261224-SMARTLINK-DA187E7F",
+        "MITS-EVT-20261224-SMARTLINK-852EA8EF",
+        "MITS-EVT-20261224-SMARTLINK-69F6B8CA",
         "MITS-EVT-20261224-BAJAJELEC-A895CD57",
         "MITS-EVT-20261224-BAJAJELEC-98AF5A6A"
       ]

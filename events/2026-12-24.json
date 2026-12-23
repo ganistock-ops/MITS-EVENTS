@@ -2,10 +2,258 @@
   "schema_version": "1.0.0",
   "dataset_mode": "LIVE",
   "notice": "LIVE PRODUCTION DATASET — Collected from verified official exchange/regulator feeds. Rule-based classifications are informational only and NOT investment advice.",
-  "generated_at": "2026-12-24T01:00:42+05:30",
-  "last_data_refresh_at": "2026-12-24T01:00:42+05:30",
+  "generated_at": "2026-12-24T04:56:32+05:30",
+  "last_data_refresh_at": "2026-12-24T04:56:32+05:30",
   "active_reference_date": "2026-12-24",
   "events": [
+    {
+      "event_id": "MITS-EVT-20261224-SMARTLINK-852EA8EF",
+      "is_demo": false,
+      "company_name": "Smartlink Holdings Limited",
+      "symbol": "SMARTLINK",
+      "bse_code": null,
+      "isin": "INE178C01020",
+      "mapping_status": "VERIFIED_NSE_MASTER",
+      "exchange": "NSE",
+      "sector": "Others",
+      "company_profile": {
+        "industry": "NSE RSS Disclosure",
+        "market_cap_tier": "DATA NOT VERIFIED",
+        "listing_exchange": "NSE"
+      },
+      "headline": "About Action(s) taken or orders passed (sub-para 20)",
+      "original_announcement": "SMARTLINK HOLDINGS LIMITED has informed the Exchange about Action(s) taken or orders passed (sub-para 20) |SUBJECT: Actions initiated/taken or orders passed-XBRL",
+      "summary": "Smartlink Holdings Limited — Other Important Announcements disclosure collected from NSE RSS Feeds.",
+      "event_category": "Other Important Announcements",
+      "classification_confidence": "NEEDS_REVIEW",
+      "needs_review": true,
+      "priority": "LOW PRIORITY",
+      "priority_score": 28,
+      "impact_classification": "INFORMATIONAL",
+      "event_date": "2026-12-24",
+      "published_at": "2026-12-24T01:43:03+05:30",
+      "collected_at": "2026-12-24T04:56:30+05:30",
+      "source_name": "NSE RSS Feeds",
+      "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/AIATOP_1977_WebXMLFile_20261224_014300534.xml",
+      "alternate_sources": [
+        {
+          "exchange": "NSE",
+          "source_name": "NSE RSS Feeds",
+          "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/AIATOP_1977_WebXMLFile_20261224_014300534.xml",
+          "published_at": "2026-12-24T01:43:03+05:30"
+        }
+      ],
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "DATA NOT VERIFIED",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "DATA NOT VERIFIED",
+        "promoter_holding_change": "DATA NOT VERIFIED",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "DATA NOT VERIFIED",
+        "counterparty": "DATA NOT VERIFIED",
+        "extracted_points": [
+          "Source: NSE RSS Feeds (NSE)",
+          "Original disclosure category: NSE RSS Disclosure / Online Announcements"
+        ]
+      },
+      "high_priority_rationale": [
+        "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns."
+      ],
+      "interpretation": {
+        "methodology": "General Materiality Screen v1.0",
+        "rule_inputs": [
+          {
+            "label": "Classification Confidence",
+            "value": "NEEDS_REVIEW",
+            "status": "VERIFIED"
+          }
+        ],
+        "rule_notes": "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns.",
+        "what_to_monitor": [
+          "Verify attached filing PDF if further operational details are required."
+        ]
+      },
+      "positive_factors": [
+        "Formal exchange/regulator transparency preserved with direct source link."
+      ],
+      "risk_factors": [
+        "Full quantitative context should be verified directly in the attached source PDF."
+      ],
+      "unverified_fields": [
+        "Verified company-to-sector classification"
+      ],
+      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
+      "duplicate_group_id": "DUP-20261224-852EA8EF",
+      "last_updated": "2026-12-24T04:56:32+05:30"
+    },
+    {
+      "event_id": "MITS-EVT-20261224-SMARTLINK-69F6B8CA",
+      "is_demo": false,
+      "company_name": "Smartlink Holdings Limited",
+      "symbol": "SMARTLINK",
+      "bse_code": null,
+      "isin": "INE178C01020",
+      "mapping_status": "VERIFIED_NSE_MASTER",
+      "exchange": "NSE",
+      "sector": "Others",
+      "company_profile": {
+        "industry": "NSE RSS Disclosure",
+        "market_cap_tier": "DATA NOT VERIFIED",
+        "listing_exchange": "NSE"
+      },
+      "headline": "About Action(s) initiated or orders passed",
+      "original_announcement": "Smartlink Holdings Limited has informed the Exchange about Action(s) initiated or orders passed |SUBJECT: Action(s) initiated or orders passed",
+      "summary": "Smartlink Holdings Limited — Other Important Announcements disclosure collected from NSE RSS Feeds.",
+      "event_category": "Other Important Announcements",
+      "classification_confidence": "NEEDS_REVIEW",
+      "needs_review": true,
+      "priority": "LOW PRIORITY",
+      "priority_score": 28,
+      "impact_classification": "INFORMATIONAL",
+      "event_date": "2026-12-24",
+      "published_at": "2026-12-24T01:18:45+05:30",
+      "collected_at": "2026-12-24T04:56:30+05:30",
+      "source_name": "NSE RSS Feeds",
+      "source_url": "https://nsearchives.nseindia.in/corporate/SMARTLINK_24122026011820_SmartlinkIntimation_GST_order_24122026.pdf",
+      "alternate_sources": [
+        {
+          "exchange": "NSE",
+          "source_name": "NSE RSS Feeds",
+          "source_url": "https://nsearchives.nseindia.in/corporate/SMARTLINK_24122026011820_SmartlinkIntimation_GST_order_24122026.pdf",
+          "published_at": "2026-12-24T01:18:45+05:30"
+        }
+      ],
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "DATA NOT VERIFIED",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "DATA NOT VERIFIED",
+        "promoter_holding_change": "DATA NOT VERIFIED",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "DATA NOT VERIFIED",
+        "counterparty": "DATA NOT VERIFIED",
+        "extracted_points": [
+          "Source: NSE RSS Feeds (NSE)",
+          "Original disclosure category: NSE RSS Disclosure / Online Announcements"
+        ]
+      },
+      "high_priority_rationale": [
+        "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns."
+      ],
+      "interpretation": {
+        "methodology": "General Materiality Screen v1.0",
+        "rule_inputs": [
+          {
+            "label": "Classification Confidence",
+            "value": "NEEDS_REVIEW",
+            "status": "VERIFIED"
+          }
+        ],
+        "rule_notes": "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns.",
+        "what_to_monitor": [
+          "Verify attached filing PDF if further operational details are required."
+        ]
+      },
+      "positive_factors": [
+        "Formal exchange/regulator transparency preserved with direct source link."
+      ],
+      "risk_factors": [
+        "Full quantitative context should be verified directly in the attached source PDF."
+      ],
+      "unverified_fields": [
+        "Verified company-to-sector classification"
+      ],
+      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
+      "duplicate_group_id": "DUP-20261224-69F6B8CA",
+      "last_updated": "2026-12-24T04:56:32+05:30"
+    },
+    {
+      "event_id": "MITS-EVT-20261224-SMARTLINK-DA187E7F",
+      "is_demo": false,
+      "company_name": "Smartlink Holdings Limited",
+      "symbol": "SMARTLINK",
+      "bse_code": "532419",
+      "isin": "INE178C01020",
+      "mapping_status": "VERIFIED_NSE_MASTER",
+      "exchange": "BSE",
+      "sector": "Others",
+      "company_profile": {
+        "industry": "Company Update",
+        "market_cap_tier": "DATA NOT VERIFIED",
+        "listing_exchange": "BSE"
+      },
+      "headline": "Intimation regarding receipt of GST Order by wholly owned Subsidiary of the Company",
+      "original_announcement": "Smartlink Holdings Ltd - 532419 - Disclosure Under Regulation 30 Of SEBI (Listing Obligations And Disclosure Requirements) Regulations, 2015 | Intimation regarding receipt of GST Order by wholly owned Subsidiary of the Company",
+      "summary": "Smartlink Holdings Limited — Regulatory Developments disclosure collected from BSE Corporate Announcements.",
+      "event_category": "Regulatory Developments",
+      "classification_confidence": "HIGH",
+      "needs_review": false,
+      "priority": "MODERATE",
+      "priority_score": 42,
+      "impact_classification": "INFORMATIONAL",
+      "event_date": "2026-12-24",
+      "published_at": "2026-12-24T01:15:23+05:30",
+      "collected_at": "2026-12-24T04:56:30+05:30",
+      "source_name": "BSE Corporate Announcements",
+      "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/490b8d42-760d-4391-8941-8f78e28e9690.pdf",
+      "alternate_sources": [
+        {
+          "exchange": "BSE",
+          "source_name": "BSE Corporate Announcements",
+          "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/490b8d42-760d-4391-8941-8f78e28e9690.pdf",
+          "published_at": "2026-12-24T01:15:23+05:30"
+        }
+      ],
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "DATA NOT VERIFIED",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "DATA NOT VERIFIED",
+        "promoter_holding_change": "DATA NOT VERIFIED",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "DATA NOT VERIFIED",
+        "counterparty": "DATA NOT VERIFIED",
+        "extracted_points": [
+          "Source: BSE Corporate Announcements (BSE)",
+          "Original disclosure category: Company Update / General"
+        ]
+      },
+      "high_priority_rationale": [
+        "Governance/regulatory disclosure logged under Regulatory Developments."
+      ],
+      "interpretation": {
+        "methodology": "Governance & Regulatory Analysis v1.0",
+        "rule_inputs": [
+          {
+            "label": "Financial Exposure",
+            "value": "DATA NOT VERIFIED",
+            "status": "UNVERIFIED"
+          },
+          {
+            "label": "Regulatory / Legal Signal",
+            "value": "INFORMATIONAL",
+            "status": "VERIFIED"
+          }
+        ],
+        "rule_notes": "Governance/regulatory disclosure logged under Regulatory Developments.",
+        "what_to_monitor": [
+          "Full exchange PDF attachment, statutory annexures, and management response."
+        ]
+      },
+      "positive_factors": [
+        "Formal exchange/regulator transparency preserved with direct source link."
+      ],
+      "risk_factors": [
+        "Full quantitative context should be verified directly in the attached source PDF."
+      ],
+      "unverified_fields": [
+        "Verified company-to-sector classification"
+      ],
+      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
+      "duplicate_group_id": "DUP-20261224-DA187E7F",
+      "last_updated": "2026-12-24T04:56:32+05:30"
+    },
     {
       "event_id": "MITS-EVT-20261224-BAJAJELEC-A895CD57",
       "is_demo": false,
@@ -32,7 +280,7 @@
       "impact_classification": "INFORMATIONAL",
       "event_date": "2026-12-24",
       "published_at": "2026-12-24T00:33:06+05:30",
-      "collected_at": "2026-12-24T01:00:41+05:30",
+      "collected_at": "2026-12-24T04:56:30+05:30",
       "source_name": "NSE RSS Feeds",
       "source_url": "https://nsearchives.nseindia.in/corporate/BAJAJELEC_24122026002819_SignedSEIntimation575MP23122026.pdf",
       "alternate_sources": [
@@ -91,7 +339,7 @@
       ],
       "data_verification_status": "VERIFIED_EXCHANGE_FILING",
       "duplicate_group_id": "DUP-20261224-A895CD57",
-      "last_updated": "2026-12-24T01:00:42+05:30"
+      "last_updated": "2026-12-24T04:56:32+05:30"
     },
     {
       "event_id": "MITS-EVT-20261224-BAJAJELEC-98AF5A6A",
@@ -119,7 +367,7 @@
       "impact_classification": "INFORMATIONAL",
       "event_date": "2026-12-24",
       "published_at": "2026-12-24T00:32:47+05:30",
-      "collected_at": "2026-12-24T01:00:40+05:30",
+      "collected_at": "2026-12-24T04:56:30+05:30",
       "source_name": "BSE Corporate Announcements",
       "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/03bcc0b4-4aa3-43eb-b721-5cb2c727139a.pdf",
       "alternate_sources": [
@@ -178,7 +426,7 @@
       ],
       "data_verification_status": "VERIFIED_EXCHANGE_FILING",
       "duplicate_group_id": "DUP-20261224-98AF5A6A",
-      "last_updated": "2026-12-24T01:00:42+05:30"
+      "last_updated": "2026-12-24T04:56:32+05:30"
     }
   ]
 }
