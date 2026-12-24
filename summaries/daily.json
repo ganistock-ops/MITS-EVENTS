@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "dataset_mode": "LIVE",
-  "last_updated": "2026-12-24T04:56:32+05:30",
-  "active_reference_date": "2026-12-24",
+  "last_updated": "2026-12-25T00:57:43+05:30",
+  "active_reference_date": "2026-12-25",
   "rolling_window_totals": {
     "total_events": 250,
     "high_attention": 22,
@@ -13,8 +13,8 @@
     "governance_alerts": 2,
     "shareholder_events": 2,
     "by_priority": {
-      "LOW PRIORITY": 175,
-      "MODERATE": 43,
+      "MODERATE": 44,
+      "LOW PRIORITY": 174,
       "HIGH ATTENTION": 22,
       "IMPORTANT": 10
     },
@@ -44,6 +44,30 @@
     ]
   },
   "summaries_by_date": {
+    "2026-12-25": {
+      "total_events": 2,
+      "high_attention": 0,
+      "important": 0,
+      "positive_candidates": 0,
+      "negative_risks": 0,
+      "dilution_checks": 0,
+      "governance_alerts": 0,
+      "shareholder_events": 0,
+      "by_priority": {
+        "MODERATE": 1,
+        "LOW PRIORITY": 1
+      },
+      "by_impact": {
+        "INFORMATIONAL": 2
+      },
+      "by_sector": {
+        "Others": 2
+      },
+      "top_important_event_ids": [
+        "MITS-EVT-20261225-FUSIONCX-43A37C1B",
+        "MITS-EVT-20261225-FUSIONCX-AD7FFDB9"
+      ]
+    },
     "2026-12-24": {
       "total_events": 5,
       "high_attention": 0,

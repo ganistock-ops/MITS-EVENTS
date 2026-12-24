@@ -1,0 +1,177 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_mode": "LIVE",
+  "notice": "LIVE PRODUCTION DATASET — Collected from verified official exchange/regulator feeds. Rule-based classifications are informational only and NOT investment advice.",
+  "generated_at": "2026-12-25T00:57:43+05:30",
+  "last_data_refresh_at": "2026-12-25T00:57:43+05:30",
+  "active_reference_date": "2026-12-25",
+  "events": [
+    {
+      "event_id": "MITS-EVT-20261225-FUSIONCX-43A37C1B",
+      "is_demo": false,
+      "company_name": "Fusion CX Limited",
+      "symbol": "FUSIONCX",
+      "bse_code": null,
+      "isin": "INE0N2201019",
+      "mapping_status": "VERIFIED_NSE_MASTER",
+      "exchange": "NSE",
+      "sector": "Others",
+      "company_profile": {
+        "industry": "NSE RSS Disclosure",
+        "market_cap_tier": "DATA NOT VERIFIED",
+        "listing_exchange": "NSE"
+      },
+      "headline": "Regarding Change in Director(s) of the company.",
+      "original_announcement": "Fusion CX Limited has informed the Exchange regarding Change in Director(s) of the company. |SUBJECT: Change in Director(s)",
+      "summary": "Fusion CX Limited — Management Changes disclosure collected from NSE RSS Feeds.",
+      "event_category": "Management Changes",
+      "classification_confidence": "HIGH",
+      "needs_review": false,
+      "priority": "MODERATE",
+      "priority_score": 46,
+      "impact_classification": "INFORMATIONAL",
+      "event_date": "2026-12-25",
+      "published_at": "2026-12-25T00:53:40+05:30",
+      "collected_at": "2026-12-25T00:57:41+05:30",
+      "source_name": "NSE RSS Feeds",
+      "source_url": "https://nsearchives.nseindia.in/corporate/FUSIONCX_25122026005327_Reg30IntimationResignationofDirectorsalongwithAnnexuressigned.pdf",
+      "alternate_sources": [
+        {
+          "exchange": "NSE",
+          "source_name": "NSE RSS Feeds",
+          "source_url": "https://nsearchives.nseindia.in/corporate/FUSIONCX_25122026005327_Reg30IntimationResignationofDirectorsalongwithAnnexuressigned.pdf",
+          "published_at": "2026-12-25T00:53:40+05:30"
+        }
+      ],
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "DATA NOT VERIFIED",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "DATA NOT VERIFIED",
+        "promoter_holding_change": "DATA NOT VERIFIED",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "DATA NOT VERIFIED",
+        "counterparty": "DATA NOT VERIFIED",
+        "extracted_points": [
+          "Source: NSE RSS Feeds (NSE)",
+          "Original disclosure category: NSE RSS Disclosure / Online Announcements"
+        ]
+      },
+      "high_priority_rationale": [
+        "Board or leadership appointment / strengthening disclosed."
+      ],
+      "interpretation": {
+        "methodology": "Governance & Regulatory Analysis v1.0",
+        "rule_inputs": [
+          {
+            "label": "Financial Exposure",
+            "value": "DATA NOT VERIFIED",
+            "status": "UNVERIFIED"
+          },
+          {
+            "label": "Regulatory / Legal Signal",
+            "value": "INFORMATIONAL",
+            "status": "VERIFIED"
+          }
+        ],
+        "rule_notes": "Board or leadership appointment / strengthening disclosed.",
+        "what_to_monitor": [
+          "Full exchange PDF attachment, statutory annexures, and management response."
+        ]
+      },
+      "positive_factors": [
+        "Board/leadership addition disclosed under Reg 30."
+      ],
+      "risk_factors": [
+        "Full quantitative context should be verified directly in the attached source PDF."
+      ],
+      "unverified_fields": [
+        "Verified company-to-sector classification"
+      ],
+      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
+      "duplicate_group_id": "DUP-20261225-43A37C1B",
+      "last_updated": "2026-12-25T00:57:43+05:30"
+    },
+    {
+      "event_id": "MITS-EVT-20261225-FUSIONCX-AD7FFDB9",
+      "is_demo": false,
+      "company_name": "Fusion CX Limited",
+      "symbol": "FUSIONCX",
+      "bse_code": "544995",
+      "isin": "INE0N2201019",
+      "mapping_status": "VERIFIED_NSE_MASTER",
+      "exchange": "BSE",
+      "sector": "Others",
+      "company_profile": {
+        "industry": "Company Update",
+        "market_cap_tier": "DATA NOT VERIFIED",
+        "listing_exchange": "BSE"
+      },
+      "headline": "Please find enclosed intimation for Resignations of Mr. Michael Daniel Lamm from the position of Non-Executive Independent Director and Mr. Bradley Tyler Call from the position of Non-Executive ....",
+      "original_announcement": "Fusion CX Ltd - 544995 - Announcement under Regulation 30 (LODR)-Resignation of Director | Please find enclosed intimation for Resignations of Mr. Michael Daniel Lamm from the position of Non-Executive Independent Director and Mr. Bradley Tyler Call from the position of Non-Executive .... | Please find enclosed intimation for Resignations of Mr. Michael Daniel Lamm from the position of Non-Executive Independent Director and Mr. Bradley Tyler Call from the position of Non-Executive and Non-Independent Director of the Company.",
+      "summary": "Fusion CX Limited — Other Important Announcements disclosure collected from BSE Corporate Announcements.",
+      "event_category": "Other Important Announcements",
+      "classification_confidence": "NEEDS_REVIEW",
+      "needs_review": true,
+      "priority": "LOW PRIORITY",
+      "priority_score": 28,
+      "impact_classification": "INFORMATIONAL",
+      "event_date": "2026-12-25",
+      "published_at": "2026-12-25T00:47:47+05:30",
+      "collected_at": "2026-12-25T00:57:40+05:30",
+      "source_name": "BSE Corporate Announcements",
+      "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/2d3e9ee4-51e9-41c1-918b-794b48434626.pdf",
+      "alternate_sources": [
+        {
+          "exchange": "BSE",
+          "source_name": "BSE Corporate Announcements",
+          "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/2d3e9ee4-51e9-41c1-918b-794b48434626.pdf",
+          "published_at": "2026-12-25T00:47:47+05:30"
+        }
+      ],
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "DATA NOT VERIFIED",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "DATA NOT VERIFIED",
+        "promoter_holding_change": "DATA NOT VERIFIED",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "DATA NOT VERIFIED",
+        "counterparty": "DATA NOT VERIFIED",
+        "extracted_points": [
+          "Source: BSE Corporate Announcements (BSE)",
+          "Original disclosure category: Company Update / Resignation of Director"
+        ]
+      },
+      "high_priority_rationale": [
+        "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns."
+      ],
+      "interpretation": {
+        "methodology": "General Materiality Screen v1.0",
+        "rule_inputs": [
+          {
+            "label": "Classification Confidence",
+            "value": "NEEDS_REVIEW",
+            "status": "VERIFIED"
+          }
+        ],
+        "rule_notes": "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns.",
+        "what_to_monitor": [
+          "Verify attached filing PDF if further operational details are required."
+        ]
+      },
+      "positive_factors": [
+        "Formal exchange/regulator transparency preserved with direct source link."
+      ],
+      "risk_factors": [
+        "Full quantitative context should be verified directly in the attached source PDF."
+      ],
+      "unverified_fields": [
+        "Verified company-to-sector classification"
+      ],
+      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
+      "duplicate_group_id": "DUP-20261225-AD7FFDB9",
+      "last_updated": "2026-12-25T00:57:43+05:30"
+    }
+  ]
+}
