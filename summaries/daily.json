@@ -1,27 +1,27 @@
 {
   "schema_version": "1.0.0",
   "dataset_mode": "LIVE",
-  "last_updated": "2026-12-25T00:57:43+05:30",
+  "last_updated": "2026-12-25T04:41:48+05:30",
   "active_reference_date": "2026-12-25",
   "rolling_window_totals": {
     "total_events": 250,
-    "high_attention": 22,
-    "important": 10,
+    "high_attention": 23,
+    "important": 9,
     "positive_candidates": 0,
     "negative_risks": 12,
-    "dilution_checks": 6,
+    "dilution_checks": 5,
     "governance_alerts": 2,
     "shareholder_events": 2,
     "by_priority": {
-      "MODERATE": 44,
+      "HIGH ATTENTION": 23,
       "LOW PRIORITY": 174,
-      "HIGH ATTENTION": 22,
-      "IMPORTANT": 10
+      "MODERATE": 44,
+      "IMPORTANT": 9
     },
     "by_impact": {
+      "MIXED IMPACT": 17,
       "INFORMATIONAL": 212,
-      "MIXED IMPACT": 16,
-      "DILUTION CHECK": 6,
+      "DILUTION CHECK": 5,
       "NEGATIVE RISK": 12,
       "GOVERNANCE ALERT": 2,
       "SHAREHOLDER EVENT": 2
@@ -39,14 +39,14 @@
       "MITS-EVT-20261219-SHRENIK-81C84D78",
       "MITS-EVT-20261219-SHRENIK-2624DF2E",
       "MITS-EVT-20261219-ARSHIYA-433A6FBB",
-      "MITS-EVT-20261220-AFFLE-D1A06487",
-      "MITS-EVT-20261220-AFFLE-B39BF8D6"
+      "MITS-EVT-20261225-HEALTHX-B74BC6A8",
+      "MITS-EVT-20261220-AFFLE-D1A06487"
     ]
   },
   "summaries_by_date": {
     "2026-12-25": {
-      "total_events": 2,
-      "high_attention": 0,
+      "total_events": 10,
+      "high_attention": 1,
       "important": 0,
       "positive_candidates": 0,
       "negative_risks": 0,
@@ -54,17 +54,27 @@
       "governance_alerts": 0,
       "shareholder_events": 0,
       "by_priority": {
-        "MODERATE": 1,
-        "LOW PRIORITY": 1
+        "HIGH ATTENTION": 1,
+        "LOW PRIORITY": 7,
+        "MODERATE": 2
       },
       "by_impact": {
-        "INFORMATIONAL": 2
+        "MIXED IMPACT": 1,
+        "INFORMATIONAL": 9
       },
       "by_sector": {
-        "Others": 2
+        "Others": 10
       },
       "top_important_event_ids": [
+        "MITS-EVT-20261225-HEALTHX-B74BC6A8",
+        "MITS-EVT-20261225-FUSIONCX-FFCACC2E",
         "MITS-EVT-20261225-FUSIONCX-43A37C1B",
+        "MITS-EVT-20261225-FUSIONCX-88E16BAA",
+        "MITS-EVT-20261225-FUSIONCX-17CACBC1",
+        "MITS-EVT-20261225-FUSIONCX-34DEDD3E",
+        "MITS-EVT-20261225-FUSIONCX-3A304DFC",
+        "MITS-EVT-20261225-FUSIONCX-8D8D9147",
+        "MITS-EVT-20261225-FUSIONCX-576103EC",
         "MITS-EVT-20261225-FUSIONCX-AD7FFDB9"
       ]
     },

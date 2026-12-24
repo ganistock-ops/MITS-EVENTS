@@ -2,10 +2,680 @@
   "schema_version": "1.0.0",
   "dataset_mode": "LIVE",
   "notice": "LIVE PRODUCTION DATASET — Collected from verified official exchange/regulator feeds. Rule-based classifications are informational only and NOT investment advice.",
-  "generated_at": "2026-12-25T00:57:43+05:30",
-  "last_data_refresh_at": "2026-12-25T00:57:43+05:30",
+  "generated_at": "2026-12-25T04:41:48+05:30",
+  "last_data_refresh_at": "2026-12-25T04:41:48+05:30",
   "active_reference_date": "2026-12-25",
   "events": [
+    {
+      "event_id": "MITS-EVT-20261225-HEALTHX-B74BC6A8",
+      "is_demo": false,
+      "company_name": "Health X Platform Limited",
+      "symbol": "HEALTHX",
+      "bse_code": "533259",
+      "isin": "INE019J01013",
+      "mapping_status": "VERIFIED_NSE_MASTER",
+      "exchange": "NSE & BSE",
+      "sector": "Others",
+      "company_profile": {
+        "industry": "Company Update",
+        "market_cap_tier": "DATA NOT VERIFIED",
+        "listing_exchange": "NSE & BSE"
+      },
+      "headline": "We are enclosing herewith intimation regarding receipt of Observation Letters from BSE Ltd and NSE in relation to Composite Scheme of Arrangement and Amalgamation.",
+      "original_announcement": "Health X Platform Ltd - 533259 - Disclosure Under Reg 30 Of SEBI (LODR) - Intimation Regarding Receipt Of Observation Letters From BSE Limited And National Stock Exchange Of India Limited In Relation To The Composite Scheme Of Arrangement And Amalgamation | We are enclosing herewith intimation regarding receipt of Observation Letters from BSE Ltd and NSE in relation to Composite Scheme of Arrangement and Amalgamation.",
+      "summary": "Health X Platform Limited — Merger disclosure collected from BSE Corporate Announcements.",
+      "event_category": "Merger",
+      "classification_confidence": "HIGH",
+      "needs_review": false,
+      "priority": "HIGH ATTENTION",
+      "priority_score": 76,
+      "impact_classification": "MIXED IMPACT",
+      "event_date": "2026-12-25",
+      "published_at": "2026-12-25T01:56:36+05:30",
+      "collected_at": "2026-12-25T04:41:46+05:30",
+      "source_name": "BSE Corporate Announcements",
+      "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/b22dd091-d41b-4791-a501-3c6fda23d919.pdf",
+      "alternate_sources": [
+        {
+          "exchange": "BSE",
+          "source_name": "BSE Corporate Announcements",
+          "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/b22dd091-d41b-4791-a501-3c6fda23d919.pdf",
+          "published_at": "2026-12-25T01:56:36+05:30"
+        },
+        {
+          "exchange": "NSE",
+          "source_name": "NSE RSS Feeds",
+          "source_url": "https://nsearchives.nseindia.in/corporate/SASTASUNDR_25122026015240_Reg30IntimationStockExchangeNOC_Signed.pdf",
+          "published_at": "2026-12-25T01:59:47+05:30"
+        }
+      ],
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "DATA NOT VERIFIED",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "DATA NOT VERIFIED",
+        "promoter_holding_change": "DATA NOT VERIFIED",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "DATA NOT VERIFIED",
+        "counterparty": "DATA NOT VERIFIED",
+        "extracted_points": [
+          "Source: BSE Corporate Announcements (NSE & BSE)",
+          "Original disclosure category: Company Update / General"
+        ]
+      },
+      "high_priority_rationale": [
+        "Corporate restructuring / strategic transaction classified under Merger."
+      ],
+      "interpretation": {
+        "methodology": "M&A & Strategic Transaction Analysis v1.0",
+        "rule_inputs": [
+          {
+            "label": "Deal Consideration",
+            "value": "DATA NOT VERIFIED",
+            "status": "UNVERIFIED"
+          },
+          {
+            "label": "Ownership %",
+            "value": "DATA NOT VERIFIED",
+            "status": "UNVERIFIED"
+          }
+        ],
+        "rule_notes": "Corporate restructuring / strategic transaction classified under Merger.",
+        "what_to_monitor": [
+          "Definitive agreement conditions, regulatory approvals, and financial closure."
+        ]
+      },
+      "positive_factors": [
+        "Formal exchange/regulator transparency preserved with direct source link."
+      ],
+      "risk_factors": [
+        "Binding consideration, margin contribution, and timeline require full PDF verification."
+      ],
+      "unverified_fields": [
+        "Verified company-to-sector classification"
+      ],
+      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
+      "duplicate_group_id": "DUP-20261225-B74BC6A8",
+      "last_updated": "2026-12-25T04:41:48+05:30"
+    },
+    {
+      "event_id": "MITS-EVT-20261225-FUSIONCX-88E16BAA",
+      "is_demo": false,
+      "company_name": "Fusion CX Limited",
+      "symbol": "FUSIONCX",
+      "bse_code": null,
+      "isin": "INE0N2201019",
+      "mapping_status": "VERIFIED_NSE_MASTER",
+      "exchange": "NSE",
+      "sector": "Others",
+      "company_profile": {
+        "industry": "NSE RSS Disclosure",
+        "market_cap_tier": "DATA NOT VERIFIED",
+        "listing_exchange": "NSE"
+      },
+      "headline": "Regarding",
+      "original_announcement": "Fusion CX Limited has informed the Exchange regarding |SUBJECT: Agreements,Contracts,Arrangements,MOU-XBRL",
+      "summary": "Fusion CX Limited — Other Important Announcements disclosure collected from NSE RSS Feeds.",
+      "event_category": "Other Important Announcements",
+      "classification_confidence": "NEEDS_REVIEW",
+      "needs_review": true,
+      "priority": "LOW PRIORITY",
+      "priority_score": 28,
+      "impact_classification": "INFORMATIONAL",
+      "event_date": "2026-12-25",
+      "published_at": "2026-12-25T01:47:50+05:30",
+      "collected_at": "2026-12-25T04:41:47+05:30",
+      "source_name": "NSE RSS Feeds",
+      "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/ANN_AGREEMENT_26123_WebXMLFile_20261225_014749926.xml",
+      "alternate_sources": [
+        {
+          "exchange": "NSE",
+          "source_name": "NSE RSS Feeds",
+          "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/ANN_AGREEMENT_26123_WebXMLFile_20261225_014749926.xml",
+          "published_at": "2026-12-25T01:47:50+05:30"
+        },
+        {
+          "exchange": "NSE",
+          "source_name": "NSE RSS Feeds",
+          "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/ANN_AGREEMENT_26123_WebXMLFile_20261225_014404081.xml",
+          "published_at": "2026-12-25T01:44:05+05:30"
+        }
+      ],
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "DATA NOT VERIFIED",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "DATA NOT VERIFIED",
+        "promoter_holding_change": "DATA NOT VERIFIED",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "DATA NOT VERIFIED",
+        "counterparty": "DATA NOT VERIFIED",
+        "extracted_points": [
+          "Source: NSE RSS Feeds (NSE)",
+          "Original disclosure category: NSE RSS Disclosure / Online Announcements"
+        ]
+      },
+      "high_priority_rationale": [
+        "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns."
+      ],
+      "interpretation": {
+        "methodology": "General Materiality Screen v1.0",
+        "rule_inputs": [
+          {
+            "label": "Classification Confidence",
+            "value": "NEEDS_REVIEW",
+            "status": "VERIFIED"
+          }
+        ],
+        "rule_notes": "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns.",
+        "what_to_monitor": [
+          "Verify attached filing PDF if further operational details are required."
+        ]
+      },
+      "positive_factors": [
+        "Formal exchange/regulator transparency preserved with direct source link."
+      ],
+      "risk_factors": [
+        "Full quantitative context should be verified directly in the attached source PDF."
+      ],
+      "unverified_fields": [
+        "Verified company-to-sector classification"
+      ],
+      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
+      "duplicate_group_id": "DUP-20261225-88E16BAA",
+      "last_updated": "2026-12-25T04:41:48+05:30"
+    },
+    {
+      "event_id": "MITS-EVT-20261225-FUSIONCX-17CACBC1",
+      "is_demo": false,
+      "company_name": "Fusion CX Limited",
+      "symbol": "FUSIONCX",
+      "bse_code": null,
+      "isin": "INE0N2201019",
+      "mapping_status": "VERIFIED_NSE_MASTER",
+      "exchange": "NSE",
+      "sector": "Others",
+      "company_profile": {
+        "industry": "NSE RSS Disclosure",
+        "market_cap_tier": "DATA NOT VERIFIED",
+        "listing_exchange": "NSE"
+      },
+      "headline": "About Memorandum of Understanding/Agreements",
+      "original_announcement": "Fusion CX Limited has informed the Exchange about Memorandum of Understanding/Agreements |SUBJECT: Memorandum of Understanding/Agreements",
+      "summary": "Fusion CX Limited — Other Important Announcements disclosure collected from NSE RSS Feeds.",
+      "event_category": "Other Important Announcements",
+      "classification_confidence": "NEEDS_REVIEW",
+      "needs_review": true,
+      "priority": "LOW PRIORITY",
+      "priority_score": 28,
+      "impact_classification": "INFORMATIONAL",
+      "event_date": "2026-12-25",
+      "published_at": "2026-12-25T01:32:36+05:30",
+      "collected_at": "2026-12-25T04:41:47+05:30",
+      "source_name": "NSE RSS Feeds",
+      "source_url": "https://nsearchives.nseindia.in/corporate/FUSIONCX_25122026013221_SEIntimationFusionCXLimitedIntimationofLoanAgreementSigned.pdf",
+      "alternate_sources": [
+        {
+          "exchange": "NSE",
+          "source_name": "NSE RSS Feeds",
+          "source_url": "https://nsearchives.nseindia.in/corporate/FUSIONCX_25122026013221_SEIntimationFusionCXLimitedIntimationofLoanAgreementSigned.pdf",
+          "published_at": "2026-12-25T01:32:36+05:30"
+        }
+      ],
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "DATA NOT VERIFIED",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "DATA NOT VERIFIED",
+        "promoter_holding_change": "DATA NOT VERIFIED",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "DATA NOT VERIFIED",
+        "counterparty": "DATA NOT VERIFIED",
+        "extracted_points": [
+          "Source: NSE RSS Feeds (NSE)",
+          "Original disclosure category: NSE RSS Disclosure / Online Announcements"
+        ]
+      },
+      "high_priority_rationale": [
+        "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns."
+      ],
+      "interpretation": {
+        "methodology": "General Materiality Screen v1.0",
+        "rule_inputs": [
+          {
+            "label": "Classification Confidence",
+            "value": "NEEDS_REVIEW",
+            "status": "VERIFIED"
+          }
+        ],
+        "rule_notes": "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns.",
+        "what_to_monitor": [
+          "Verify attached filing PDF if further operational details are required."
+        ]
+      },
+      "positive_factors": [
+        "Formal exchange/regulator transparency preserved with direct source link."
+      ],
+      "risk_factors": [
+        "Full quantitative context should be verified directly in the attached source PDF."
+      ],
+      "unverified_fields": [
+        "Verified company-to-sector classification"
+      ],
+      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
+      "duplicate_group_id": "DUP-20261225-17CACBC1",
+      "last_updated": "2026-12-25T04:41:48+05:30"
+    },
+    {
+      "event_id": "MITS-EVT-20261225-FUSIONCX-34DEDD3E",
+      "is_demo": false,
+      "company_name": "Fusion CX Limited",
+      "symbol": "FUSIONCX",
+      "bse_code": "544995",
+      "isin": "INE0N2201019",
+      "mapping_status": "VERIFIED_NSE_MASTER",
+      "exchange": "BSE",
+      "sector": "Others",
+      "company_profile": {
+        "industry": "Company Update",
+        "market_cap_tier": "DATA NOT VERIFIED",
+        "listing_exchange": "BSE"
+      },
+      "headline": "Please find enclosed intimation for entering into Loan Agreement between Fusion CX Limited and Fusion BPO Services Ltd., a UK based WOS and Ameridial Inc., a USA based Step-down WOS.",
+      "original_announcement": "Fusion CX Ltd - 544995 - Announcement under Regulation 30 (LODR)-Memorandum of Understanding /Agreements | Please find enclosed intimation for entering into Loan Agreement between Fusion CX Limited and Fusion BPO Services Ltd., a UK based WOS and Ameridial Inc., a USA based Step-down WOS.",
+      "summary": "Fusion CX Limited — Other Important Announcements disclosure collected from BSE Corporate Announcements.",
+      "event_category": "Other Important Announcements",
+      "classification_confidence": "NEEDS_REVIEW",
+      "needs_review": true,
+      "priority": "LOW PRIORITY",
+      "priority_score": 28,
+      "impact_classification": "INFORMATIONAL",
+      "event_date": "2026-12-25",
+      "published_at": "2026-12-25T01:29:23+05:30",
+      "collected_at": "2026-12-25T04:41:46+05:30",
+      "source_name": "BSE Corporate Announcements",
+      "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/d30a9460-f6f1-4aa4-a7f4-ee5cb38fb2db.pdf",
+      "alternate_sources": [
+        {
+          "exchange": "BSE",
+          "source_name": "BSE Corporate Announcements",
+          "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/d30a9460-f6f1-4aa4-a7f4-ee5cb38fb2db.pdf",
+          "published_at": "2026-12-25T01:29:23+05:30"
+        }
+      ],
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "DATA NOT VERIFIED",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "DATA NOT VERIFIED",
+        "promoter_holding_change": "DATA NOT VERIFIED",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "DATA NOT VERIFIED",
+        "counterparty": "DATA NOT VERIFIED",
+        "extracted_points": [
+          "Source: BSE Corporate Announcements (BSE)",
+          "Original disclosure category: Company Update / Memorandum of Understanding /Agreements"
+        ]
+      },
+      "high_priority_rationale": [
+        "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns."
+      ],
+      "interpretation": {
+        "methodology": "General Materiality Screen v1.0",
+        "rule_inputs": [
+          {
+            "label": "Classification Confidence",
+            "value": "NEEDS_REVIEW",
+            "status": "VERIFIED"
+          }
+        ],
+        "rule_notes": "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns.",
+        "what_to_monitor": [
+          "Verify attached filing PDF if further operational details are required."
+        ]
+      },
+      "positive_factors": [
+        "Formal exchange/regulator transparency preserved with direct source link."
+      ],
+      "risk_factors": [
+        "Full quantitative context should be verified directly in the attached source PDF."
+      ],
+      "unverified_fields": [
+        "Verified company-to-sector classification"
+      ],
+      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
+      "duplicate_group_id": "DUP-20261225-34DEDD3E",
+      "last_updated": "2026-12-25T04:41:48+05:30"
+    },
+    {
+      "event_id": "MITS-EVT-20261225-FUSIONCX-FFCACC2E",
+      "is_demo": false,
+      "company_name": "Fusion CX Limited",
+      "symbol": "FUSIONCX",
+      "bse_code": null,
+      "isin": "INE0N2201019",
+      "mapping_status": "VERIFIED_NSE_MASTER",
+      "exchange": "NSE",
+      "sector": "Others",
+      "company_profile": {
+        "industry": "NSE RSS Disclosure",
+        "market_cap_tier": "DATA NOT VERIFIED",
+        "listing_exchange": "NSE"
+      },
+      "headline": "About Change in Directors/KMP/SMP/Auditor/RTA",
+      "original_announcement": "Fusion CX Limited has informed the Exchange about Change in Directors/KMP/SMP/Auditor/RTA |SUBJECT: Change in Directors/KMP/SMP/Auditor/RTA",
+      "summary": "Fusion CX Limited — Management Changes disclosure collected from NSE RSS Feeds.",
+      "event_category": "Management Changes",
+      "classification_confidence": "HIGH",
+      "needs_review": false,
+      "priority": "MODERATE",
+      "priority_score": 46,
+      "impact_classification": "INFORMATIONAL",
+      "event_date": "2026-12-25",
+      "published_at": "2026-12-25T01:13:22+05:30",
+      "collected_at": "2026-12-25T04:41:47+05:30",
+      "source_name": "NSE RSS Feeds",
+      "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/CIM_26123_WebXMLFile_20261225_011320180.xml",
+      "alternate_sources": [
+        {
+          "exchange": "NSE",
+          "source_name": "NSE RSS Feeds",
+          "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/CIM_26123_WebXMLFile_20261225_011320180.xml",
+          "published_at": "2026-12-25T01:13:22+05:30"
+        }
+      ],
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "DATA NOT VERIFIED",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "DATA NOT VERIFIED",
+        "promoter_holding_change": "DATA NOT VERIFIED",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "DATA NOT VERIFIED",
+        "counterparty": "DATA NOT VERIFIED",
+        "extracted_points": [
+          "Source: NSE RSS Feeds (NSE)",
+          "Original disclosure category: NSE RSS Disclosure / Online Announcements"
+        ]
+      },
+      "high_priority_rationale": [
+        "Board or leadership appointment / strengthening disclosed."
+      ],
+      "interpretation": {
+        "methodology": "Governance & Regulatory Analysis v1.0",
+        "rule_inputs": [
+          {
+            "label": "Financial Exposure",
+            "value": "DATA NOT VERIFIED",
+            "status": "UNVERIFIED"
+          },
+          {
+            "label": "Regulatory / Legal Signal",
+            "value": "INFORMATIONAL",
+            "status": "VERIFIED"
+          }
+        ],
+        "rule_notes": "Board or leadership appointment / strengthening disclosed.",
+        "what_to_monitor": [
+          "Full exchange PDF attachment, statutory annexures, and management response."
+        ]
+      },
+      "positive_factors": [
+        "Board/leadership addition disclosed under Reg 30."
+      ],
+      "risk_factors": [
+        "Full quantitative context should be verified directly in the attached source PDF."
+      ],
+      "unverified_fields": [
+        "Verified company-to-sector classification"
+      ],
+      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
+      "duplicate_group_id": "DUP-20261225-FFCACC2E",
+      "last_updated": "2026-12-25T04:41:48+05:30"
+    },
+    {
+      "event_id": "MITS-EVT-20261225-FUSIONCX-3A304DFC",
+      "is_demo": false,
+      "company_name": "Fusion CX Limited",
+      "symbol": "FUSIONCX",
+      "bse_code": null,
+      "isin": "INE0N2201019",
+      "mapping_status": "VERIFIED_NSE_MASTER",
+      "exchange": "NSE",
+      "sector": "Others",
+      "company_profile": {
+        "industry": "NSE RSS Disclosure",
+        "market_cap_tier": "DATA NOT VERIFIED",
+        "listing_exchange": "NSE"
+      },
+      "headline": "About Resignation of Director/KMP/SMP",
+      "original_announcement": "Fusion CX Limited has informed the Exchange about Resignation of Director/KMP/SMP |SUBJECT: Resignation of Director/KMP/SMP",
+      "summary": "Fusion CX Limited — Other Important Announcements disclosure collected from NSE RSS Feeds.",
+      "event_category": "Other Important Announcements",
+      "classification_confidence": "NEEDS_REVIEW",
+      "needs_review": true,
+      "priority": "LOW PRIORITY",
+      "priority_score": 28,
+      "impact_classification": "INFORMATIONAL",
+      "event_date": "2026-12-25",
+      "published_at": "2026-12-25T01:07:16+05:30",
+      "collected_at": "2026-12-25T04:41:47+05:30",
+      "source_name": "NSE RSS Feeds",
+      "source_url": "https://nsearchives.nseindia.in/corporate/FUSIONCX_ROID_106323_KMP_Doc.zip",
+      "alternate_sources": [
+        {
+          "exchange": "NSE",
+          "source_name": "NSE RSS Feeds",
+          "source_url": "https://nsearchives.nseindia.in/corporate/FUSIONCX_ROID_106323_KMP_Doc.zip",
+          "published_at": "2026-12-25T01:07:16+05:30"
+        }
+      ],
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "DATA NOT VERIFIED",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "DATA NOT VERIFIED",
+        "promoter_holding_change": "DATA NOT VERIFIED",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "DATA NOT VERIFIED",
+        "counterparty": "DATA NOT VERIFIED",
+        "extracted_points": [
+          "Source: NSE RSS Feeds (NSE)",
+          "Original disclosure category: NSE RSS Disclosure / Online Announcements"
+        ]
+      },
+      "high_priority_rationale": [
+        "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns."
+      ],
+      "interpretation": {
+        "methodology": "General Materiality Screen v1.0",
+        "rule_inputs": [
+          {
+            "label": "Classification Confidence",
+            "value": "NEEDS_REVIEW",
+            "status": "VERIFIED"
+          }
+        ],
+        "rule_notes": "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns.",
+        "what_to_monitor": [
+          "Verify attached filing PDF if further operational details are required."
+        ]
+      },
+      "positive_factors": [
+        "Formal exchange/regulator transparency preserved with direct source link."
+      ],
+      "risk_factors": [
+        "Full quantitative context should be verified directly in the attached source PDF."
+      ],
+      "unverified_fields": [
+        "Verified company-to-sector classification"
+      ],
+      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
+      "duplicate_group_id": "DUP-20261225-3A304DFC",
+      "last_updated": "2026-12-25T04:41:48+05:30"
+    },
+    {
+      "event_id": "MITS-EVT-20261225-FUSIONCX-8D8D9147",
+      "is_demo": false,
+      "company_name": "Fusion CX Limited",
+      "symbol": "FUSIONCX",
+      "bse_code": null,
+      "isin": "INE0N2201019",
+      "mapping_status": "VERIFIED_NSE_MASTER",
+      "exchange": "NSE",
+      "sector": "Others",
+      "company_profile": {
+        "industry": "NSE RSS Disclosure",
+        "market_cap_tier": "DATA NOT VERIFIED",
+        "listing_exchange": "NSE"
+      },
+      "headline": "Regarding Resignation of Mr Bradley Tyler Call as Non- Executive and Non-Independent Director of the company w.e.f. December 24, 2026.",
+      "original_announcement": "Fusion CX Limited has informed the Exchange regarding Resignation of Mr Bradley Tyler Call as Non- Executive and Non-Independent Director of the company w.e.f. December 24, 2026. |SUBJECT: Resignation",
+      "summary": "Fusion CX Limited — Other Important Announcements disclosure collected from NSE RSS Feeds.",
+      "event_category": "Other Important Announcements",
+      "classification_confidence": "NEEDS_REVIEW",
+      "needs_review": true,
+      "priority": "LOW PRIORITY",
+      "priority_score": 28,
+      "impact_classification": "INFORMATIONAL",
+      "event_date": "2026-12-25",
+      "published_at": "2026-12-25T00:59:33+05:30",
+      "collected_at": "2026-12-25T04:41:47+05:30",
+      "source_name": "NSE RSS Feeds",
+      "source_url": "https://nsearchives.nseindia.in/corporate/FUSIONCX_25122026005922_Reg30IntimationResignationofDirectorsalongwithAnnexuressigned.pdf",
+      "alternate_sources": [
+        {
+          "exchange": "NSE",
+          "source_name": "NSE RSS Feeds",
+          "source_url": "https://nsearchives.nseindia.in/corporate/FUSIONCX_25122026005922_Reg30IntimationResignationofDirectorsalongwithAnnexuressigned.pdf",
+          "published_at": "2026-12-25T00:59:33+05:30"
+        }
+      ],
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "DATA NOT VERIFIED",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "DATA NOT VERIFIED",
+        "promoter_holding_change": "DATA NOT VERIFIED",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "DATA NOT VERIFIED",
+        "counterparty": "DATA NOT VERIFIED",
+        "extracted_points": [
+          "Source: NSE RSS Feeds (NSE)",
+          "Original disclosure category: NSE RSS Disclosure / Online Announcements"
+        ]
+      },
+      "high_priority_rationale": [
+        "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns."
+      ],
+      "interpretation": {
+        "methodology": "General Materiality Screen v1.0",
+        "rule_inputs": [
+          {
+            "label": "Classification Confidence",
+            "value": "NEEDS_REVIEW",
+            "status": "VERIFIED"
+          }
+        ],
+        "rule_notes": "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns.",
+        "what_to_monitor": [
+          "Verify attached filing PDF if further operational details are required."
+        ]
+      },
+      "positive_factors": [
+        "Formal exchange/regulator transparency preserved with direct source link."
+      ],
+      "risk_factors": [
+        "Full quantitative context should be verified directly in the attached source PDF."
+      ],
+      "unverified_fields": [
+        "Verified company-to-sector classification"
+      ],
+      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
+      "duplicate_group_id": "DUP-20261225-8D8D9147",
+      "last_updated": "2026-12-25T04:41:48+05:30"
+    },
+    {
+      "event_id": "MITS-EVT-20261225-FUSIONCX-576103EC",
+      "is_demo": false,
+      "company_name": "Fusion CX Limited",
+      "symbol": "FUSIONCX",
+      "bse_code": null,
+      "isin": "INE0N2201019",
+      "mapping_status": "VERIFIED_NSE_MASTER",
+      "exchange": "NSE",
+      "sector": "Others",
+      "company_profile": {
+        "industry": "NSE RSS Disclosure",
+        "market_cap_tier": "DATA NOT VERIFIED",
+        "listing_exchange": "NSE"
+      },
+      "headline": "Regarding Resignation of Mr Michael Daniel Lamm as Non- Executive Independent Director of the company w.e.f. December 24, 2026.",
+      "original_announcement": "Fusion CX Limited has informed the Exchange regarding Resignation of Mr Michael Daniel Lamm as Non- Executive Independent Director of the company w.e.f. December 24, 2026. |SUBJECT: Resignation",
+      "summary": "Fusion CX Limited — Other Important Announcements disclosure collected from NSE RSS Feeds.",
+      "event_category": "Other Important Announcements",
+      "classification_confidence": "NEEDS_REVIEW",
+      "needs_review": true,
+      "priority": "LOW PRIORITY",
+      "priority_score": 28,
+      "impact_classification": "INFORMATIONAL",
+      "event_date": "2026-12-25",
+      "published_at": "2026-12-25T00:56:49+05:30",
+      "collected_at": "2026-12-25T04:41:47+05:30",
+      "source_name": "NSE RSS Feeds",
+      "source_url": "https://nsearchives.nseindia.in/corporate/FUSIONCX_25122026005639_Reg30IntimationResignationofDirectorsalongwithAnnexuressigned.pdf",
+      "alternate_sources": [
+        {
+          "exchange": "NSE",
+          "source_name": "NSE RSS Feeds",
+          "source_url": "https://nsearchives.nseindia.in/corporate/FUSIONCX_25122026005639_Reg30IntimationResignationofDirectorsalongwithAnnexuressigned.pdf",
+          "published_at": "2026-12-25T00:56:49+05:30"
+        }
+      ],
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "DATA NOT VERIFIED",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "DATA NOT VERIFIED",
+        "promoter_holding_change": "DATA NOT VERIFIED",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "DATA NOT VERIFIED",
+        "counterparty": "DATA NOT VERIFIED",
+        "extracted_points": [
+          "Source: NSE RSS Feeds (NSE)",
+          "Original disclosure category: NSE RSS Disclosure / Online Announcements"
+        ]
+      },
+      "high_priority_rationale": [
+        "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns."
+      ],
+      "interpretation": {
+        "methodology": "General Materiality Screen v1.0",
+        "rule_inputs": [
+          {
+            "label": "Classification Confidence",
+            "value": "NEEDS_REVIEW",
+            "status": "VERIFIED"
+          }
+        ],
+        "rule_notes": "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns.",
+        "what_to_monitor": [
+          "Verify attached filing PDF if further operational details are required."
+        ]
+      },
+      "positive_factors": [
+        "Formal exchange/regulator transparency preserved with direct source link."
+      ],
+      "risk_factors": [
+        "Full quantitative context should be verified directly in the attached source PDF."
+      ],
+      "unverified_fields": [
+        "Verified company-to-sector classification"
+      ],
+      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
+      "duplicate_group_id": "DUP-20261225-576103EC",
+      "last_updated": "2026-12-25T04:41:48+05:30"
+    },
     {
       "event_id": "MITS-EVT-20261225-FUSIONCX-43A37C1B",
       "is_demo": false,
@@ -32,7 +702,7 @@
       "impact_classification": "INFORMATIONAL",
       "event_date": "2026-12-25",
       "published_at": "2026-12-25T00:53:40+05:30",
-      "collected_at": "2026-12-25T00:57:41+05:30",
+      "collected_at": "2026-12-25T04:41:47+05:30",
       "source_name": "NSE RSS Feeds",
       "source_url": "https://nsearchives.nseindia.in/corporate/FUSIONCX_25122026005327_Reg30IntimationResignationofDirectorsalongwithAnnexuressigned.pdf",
       "alternate_sources": [
@@ -90,7 +760,7 @@
       ],
       "data_verification_status": "VERIFIED_EXCHANGE_FILING",
       "duplicate_group_id": "DUP-20261225-43A37C1B",
-      "last_updated": "2026-12-25T00:57:43+05:30"
+      "last_updated": "2026-12-25T04:41:48+05:30"
     },
     {
       "event_id": "MITS-EVT-20261225-FUSIONCX-AD7FFDB9",
@@ -118,7 +788,7 @@
       "impact_classification": "INFORMATIONAL",
       "event_date": "2026-12-25",
       "published_at": "2026-12-25T00:47:47+05:30",
-      "collected_at": "2026-12-25T00:57:40+05:30",
+      "collected_at": "2026-12-25T04:41:46+05:30",
       "source_name": "BSE Corporate Announcements",
       "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/2d3e9ee4-51e9-41c1-918b-794b48434626.pdf",
       "alternate_sources": [
@@ -171,7 +841,7 @@
       ],
       "data_verification_status": "VERIFIED_EXCHANGE_FILING",
       "duplicate_group_id": "DUP-20261225-AD7FFDB9",
-      "last_updated": "2026-12-25T00:57:43+05:30"
+      "last_updated": "2026-12-25T04:41:48+05:30"
     },
     {
       "event_id": "MITS-EVT-20261224-SMARTLINK-852EA8EF",
@@ -784,7 +1454,7 @@
       "impact_classification": "INFORMATIONAL",
       "event_date": "2026-12-23",
       "published_at": "2026-12-23T00:00:00+05:30",
-      "collected_at": "2026-12-25T00:57:43+05:30",
+      "collected_at": "2026-12-25T04:41:48+05:30",
       "source_name": "SEBI Corporate Filings",
       "source_url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/exemption-order-in-the-matter-of-naga-dhunseri-group-limited_106458.html",
       "alternate_sources": [
@@ -838,7 +1508,7 @@
       ],
       "data_verification_status": "PARTIAL_DATA_NOT_VERIFIED",
       "duplicate_group_id": "DUP-20261223-F91E728B",
-      "last_updated": "2026-12-25T00:57:43+05:30"
+      "last_updated": "2026-12-25T04:41:48+05:30"
     },
     {
       "event_id": "MITS-EVT-20261222-TRAVELPLUS-887D62CD",
@@ -20391,683 +21061,6 @@
       ],
       "data_verification_status": "PARTIAL_DATA_NOT_VERIFIED",
       "duplicate_group_id": "DUP-20261219-48563BFD",
-      "last_updated": "2026-12-19T23:00:13+05:30"
-    },
-    {
-      "event_id": "MITS-EVT-20261219-521206-D0CB7167",
-      "is_demo": false,
-      "company_name": "Samtex Fashions Ltd-$",
-      "symbol": null,
-      "bse_code": "521206",
-      "isin": null,
-      "mapping_status": "BSE_SCRIP_ONLY",
-      "exchange": "BSE",
-      "sector": "Others",
-      "company_profile": {
-        "industry": "Insider Trading / SAST",
-        "market_cap_tier": "DATA NOT VERIFIED",
-        "listing_exchange": "BSE"
-      },
-      "headline": "Intimation of Closure of Trading Window for the Quarter ended 31st December, 2026",
-      "original_announcement": "Samtex Fashions Ltd-$ - 521206 - Closure of Trading Window | Intimation of Closure of Trading Window for the Quarter ended 31st December, 2026",
-      "summary": "Samtex Fashions Ltd-$ — Other Important Announcements disclosure collected from BSE Corporate Announcements.",
-      "event_category": "Other Important Announcements",
-      "classification_confidence": "NEEDS_REVIEW",
-      "needs_review": true,
-      "priority": "LOW PRIORITY",
-      "priority_score": 28,
-      "impact_classification": "INFORMATIONAL",
-      "event_date": "2026-12-19",
-      "published_at": "2026-12-19T17:15:28+05:30",
-      "collected_at": "2026-12-19T23:00:07+05:30",
-      "source_name": "BSE Corporate Announcements",
-      "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/f26e2356-28f9-47e0-bfb7-6f357e53c908.pdf",
-      "alternate_sources": [
-        {
-          "exchange": "BSE",
-          "source_name": "BSE Corporate Announcements",
-          "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/f26e2356-28f9-47e0-bfb7-6f357e53c908.pdf",
-          "published_at": "2026-12-19T17:15:28+05:30"
-        }
-      ],
-      "facts": {
-        "deal_value": "DATA NOT VERIFIED",
-        "order_value": "DATA NOT VERIFIED",
-        "revenue_comparison": "DATA NOT VERIFIED",
-        "equity_dilution_pct": "DATA NOT VERIFIED",
-        "promoter_holding_change": "DATA NOT VERIFIED",
-        "financial_exposure": "DATA NOT VERIFIED",
-        "execution_timeline": "DATA NOT VERIFIED",
-        "counterparty": "DATA NOT VERIFIED",
-        "extracted_points": [
-          "Source: BSE Corporate Announcements (BSE)",
-          "Original disclosure category: Insider Trading / SAST / Closure of Trading Window"
-        ]
-      },
-      "high_priority_rationale": [
-        "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns."
-      ],
-      "interpretation": {
-        "methodology": "General Materiality Screen v1.0",
-        "rule_inputs": [
-          {
-            "label": "Classification Confidence",
-            "value": "NEEDS_REVIEW",
-            "status": "VERIFIED"
-          }
-        ],
-        "rule_notes": "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns.",
-        "what_to_monitor": [
-          "Verify attached filing PDF if further operational details are required."
-        ]
-      },
-      "positive_factors": [
-        "Formal exchange/regulator transparency preserved with direct source link."
-      ],
-      "risk_factors": [
-        "Full quantitative context should be verified directly in the attached source PDF."
-      ],
-      "unverified_fields": [
-        "Verified NSE trading symbol (BSE code or unmapped entity only)",
-        "Verified company-to-sector classification"
-      ],
-      "data_verification_status": "PARTIAL_DATA_NOT_VERIFIED",
-      "duplicate_group_id": "DUP-20261219-D0CB7167",
-      "last_updated": "2026-12-19T23:00:13+05:30"
-    },
-    {
-      "event_id": "MITS-EVT-20261219-NH-CD43CEBC",
-      "is_demo": false,
-      "company_name": "Narayana Hrudayalaya Ltd.",
-      "symbol": "NH",
-      "bse_code": null,
-      "isin": "INE410P01011",
-      "mapping_status": "VERIFIED_NSE_MASTER",
-      "exchange": "NSE",
-      "sector": "Others",
-      "company_profile": {
-        "industry": "NSE RSS Disclosure",
-        "market_cap_tier": "DATA NOT VERIFIED",
-        "listing_exchange": "NSE"
-      },
-      "headline": "About Schedule of Analysts or Institutional Investors Meet",
-      "original_announcement": "Narayana Hrudayalaya Ltd. has informed the Exchange about Schedule of Analysts or Institutional Investors Meet |SUBJECT: Analyst/Investor Meet Para A-XBRL",
-      "summary": "Narayana Hrudayalaya Ltd. — Other Important Announcements disclosure collected from NSE RSS Feeds.",
-      "event_category": "Other Important Announcements",
-      "classification_confidence": "NEEDS_REVIEW",
-      "needs_review": true,
-      "priority": "LOW PRIORITY",
-      "priority_score": 28,
-      "impact_classification": "INFORMATIONAL",
-      "event_date": "2026-12-19",
-      "published_at": "2026-12-19T17:14:26+05:30",
-      "collected_at": "2026-12-19T23:00:11+05:30",
-      "source_name": "NSE RSS Feeds",
-      "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/SAIIM_13340_WebXMLFile_20261219_171424844.xml",
-      "alternate_sources": [
-        {
-          "exchange": "NSE",
-          "source_name": "NSE RSS Feeds",
-          "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/SAIIM_13340_WebXMLFile_20261219_171424844.xml",
-          "published_at": "2026-12-19T17:14:26+05:30"
-        }
-      ],
-      "facts": {
-        "deal_value": "DATA NOT VERIFIED",
-        "order_value": "DATA NOT VERIFIED",
-        "revenue_comparison": "DATA NOT VERIFIED",
-        "equity_dilution_pct": "DATA NOT VERIFIED",
-        "promoter_holding_change": "DATA NOT VERIFIED",
-        "financial_exposure": "DATA NOT VERIFIED",
-        "execution_timeline": "DATA NOT VERIFIED",
-        "counterparty": "DATA NOT VERIFIED",
-        "extracted_points": [
-          "Source: NSE RSS Feeds (NSE)",
-          "Original disclosure category: NSE RSS Disclosure / Online Announcements"
-        ]
-      },
-      "high_priority_rationale": [
-        "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns."
-      ],
-      "interpretation": {
-        "methodology": "General Materiality Screen v1.0",
-        "rule_inputs": [
-          {
-            "label": "Classification Confidence",
-            "value": "NEEDS_REVIEW",
-            "status": "VERIFIED"
-          }
-        ],
-        "rule_notes": "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns.",
-        "what_to_monitor": [
-          "Verify attached filing PDF if further operational details are required."
-        ]
-      },
-      "positive_factors": [
-        "Formal exchange/regulator transparency preserved with direct source link."
-      ],
-      "risk_factors": [
-        "Full quantitative context should be verified directly in the attached source PDF."
-      ],
-      "unverified_fields": [
-        "Verified company-to-sector classification"
-      ],
-      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
-      "duplicate_group_id": "DUP-20261219-CD43CEBC",
-      "last_updated": "2026-12-19T23:00:13+05:30"
-    },
-    {
-      "event_id": "MITS-EVT-20261219-OMNI-FAFE76A6",
-      "is_demo": false,
-      "company_name": "Omnitech Engineering Limited",
-      "symbol": "OMNI",
-      "bse_code": "544720",
-      "isin": "INE0UH301010",
-      "mapping_status": "VERIFIED_NSE_MASTER",
-      "exchange": "BSE",
-      "sector": "Others",
-      "company_profile": {
-        "industry": "Others",
-        "market_cap_tier": "DATA NOT VERIFIED",
-        "listing_exchange": "BSE"
-      },
-      "headline": "The Board of Directors of Omnitech Engineering Limited (Company), considered and approved the sale of the Company\"s equity shareholding in Novatro Techsolutions Private Limited (CIN: U62010GJ2024PTC156845) ....",
-      "original_announcement": "Omnitech Engineering Ltd - 544720 - Board Meeting Outcome for Approval For Sale Of The Omnitech Engineering Limited\"s Equity Shareholding In Novatro Techsolutions Private Limited (CIN:U62010GJ2024PTC156845), A Non-Material Subsidiary | The Board of Directors of Omnitech Engineering Limited (Company), considered and approved the sale of the Company\"s equity shareholding in Novatro Techsolutions Private Limited (CIN: U62010GJ2024PTC156845) .... | The Board of Directors of Omnitech Engineering Limited (Company), considered and approved the sale of the Company\"s equity shareholding in Novatro Techsolutions Private Limited (CIN: U62010GJ2024PTC156845) ('NTPL'), a non-material subsidiary of the Company, subject to the terms and conditions as approved by the Board and applicable statutory and regulatory approvals, if any.",
-      "summary": "Omnitech Engineering Limited — Other Important Announcements disclosure collected from BSE Corporate Announcements.",
-      "event_category": "Other Important Announcements",
-      "classification_confidence": "NEEDS_REVIEW",
-      "needs_review": true,
-      "priority": "LOW PRIORITY",
-      "priority_score": 28,
-      "impact_classification": "INFORMATIONAL",
-      "event_date": "2026-12-19",
-      "published_at": "2026-12-19T17:11:35+05:30",
-      "collected_at": "2026-12-19T23:00:07+05:30",
-      "source_name": "BSE Corporate Announcements",
-      "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/a90d457b-bdf5-446c-9b63-93785335bab8.pdf",
-      "alternate_sources": [
-        {
-          "exchange": "BSE",
-          "source_name": "BSE Corporate Announcements",
-          "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/a90d457b-bdf5-446c-9b63-93785335bab8.pdf",
-          "published_at": "2026-12-19T17:11:35+05:30"
-        }
-      ],
-      "facts": {
-        "deal_value": "DATA NOT VERIFIED",
-        "order_value": "DATA NOT VERIFIED",
-        "revenue_comparison": "DATA NOT VERIFIED",
-        "equity_dilution_pct": "DATA NOT VERIFIED",
-        "promoter_holding_change": "DATA NOT VERIFIED",
-        "financial_exposure": "DATA NOT VERIFIED",
-        "execution_timeline": "DATA NOT VERIFIED",
-        "counterparty": "DATA NOT VERIFIED",
-        "extracted_points": [
-          "Source: BSE Corporate Announcements (BSE)",
-          "Original disclosure category: Others / Outcome without intimation"
-        ]
-      },
-      "high_priority_rationale": [
-        "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns."
-      ],
-      "interpretation": {
-        "methodology": "General Materiality Screen v1.0",
-        "rule_inputs": [
-          {
-            "label": "Classification Confidence",
-            "value": "NEEDS_REVIEW",
-            "status": "VERIFIED"
-          }
-        ],
-        "rule_notes": "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns.",
-        "what_to_monitor": [
-          "Verify attached filing PDF if further operational details are required."
-        ]
-      },
-      "positive_factors": [
-        "Formal exchange/regulator transparency preserved with direct source link."
-      ],
-      "risk_factors": [
-        "Full quantitative context should be verified directly in the attached source PDF."
-      ],
-      "unverified_fields": [
-        "Verified company-to-sector classification"
-      ],
-      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
-      "duplicate_group_id": "DUP-20261219-FAFE76A6",
-      "last_updated": "2026-12-19T23:00:13+05:30"
-    },
-    {
-      "event_id": "MITS-EVT-20261219-NH-094F51A6",
-      "is_demo": false,
-      "company_name": "Narayana Hrudayalaya Ltd.",
-      "symbol": "NH",
-      "bse_code": "539551",
-      "isin": "INE410P01011",
-      "mapping_status": "VERIFIED_NSE_MASTER",
-      "exchange": "NSE & BSE",
-      "sector": "Others",
-      "company_profile": {
-        "industry": "Company Update",
-        "market_cap_tier": "DATA NOT VERIFIED",
-        "listing_exchange": "NSE & BSE"
-      },
-      "headline": "Schedule of Meet of Investors (Conference Call) to be held on December 21, 2026.",
-      "original_announcement": "Narayana Hrudayalaya Ltd - 539551 - Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation | Schedule of Meet of Investors (Conference Call) to be held on December 21, 2026.",
-      "summary": "Narayana Hrudayalaya Ltd. — Other Important Announcements disclosure collected from BSE Corporate Announcements.",
-      "event_category": "Other Important Announcements",
-      "classification_confidence": "NEEDS_REVIEW",
-      "needs_review": true,
-      "priority": "LOW PRIORITY",
-      "priority_score": 28,
-      "impact_classification": "INFORMATIONAL",
-      "event_date": "2026-12-19",
-      "published_at": "2026-12-19T17:10:08+05:30",
-      "collected_at": "2026-12-19T23:00:07+05:30",
-      "source_name": "BSE Corporate Announcements",
-      "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/c89a7c27-afb9-4d55-b25d-4bb8e1a1b7e7.pdf",
-      "alternate_sources": [
-        {
-          "exchange": "BSE",
-          "source_name": "BSE Corporate Announcements",
-          "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/c89a7c27-afb9-4d55-b25d-4bb8e1a1b7e7.pdf",
-          "published_at": "2026-12-19T17:10:08+05:30"
-        },
-        {
-          "exchange": "NSE",
-          "source_name": "NSE RSS Feeds",
-          "source_url": "https://nsearchives.nseindia.in/corporate/Narayana_19122026170540_SE_Intimation_-_Investors_Call_21_Dec_2026_1.pdf",
-          "published_at": "2026-12-19T17:07:00+05:30"
-        }
-      ],
-      "facts": {
-        "deal_value": "DATA NOT VERIFIED",
-        "order_value": "DATA NOT VERIFIED",
-        "revenue_comparison": "DATA NOT VERIFIED",
-        "equity_dilution_pct": "DATA NOT VERIFIED",
-        "promoter_holding_change": "DATA NOT VERIFIED",
-        "financial_exposure": "DATA NOT VERIFIED",
-        "execution_timeline": "DATA NOT VERIFIED",
-        "counterparty": "DATA NOT VERIFIED",
-        "extracted_points": [
-          "Source: BSE Corporate Announcements (NSE & BSE)",
-          "Original disclosure category: Company Update / Analyst / Investor Meet"
-        ]
-      },
-      "high_priority_rationale": [
-        "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns."
-      ],
-      "interpretation": {
-        "methodology": "General Materiality Screen v1.0",
-        "rule_inputs": [
-          {
-            "label": "Classification Confidence",
-            "value": "NEEDS_REVIEW",
-            "status": "VERIFIED"
-          }
-        ],
-        "rule_notes": "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns.",
-        "what_to_monitor": [
-          "Verify attached filing PDF if further operational details are required."
-        ]
-      },
-      "positive_factors": [
-        "Formal exchange/regulator transparency preserved with direct source link."
-      ],
-      "risk_factors": [
-        "Full quantitative context should be verified directly in the attached source PDF."
-      ],
-      "unverified_fields": [
-        "Verified company-to-sector classification"
-      ],
-      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
-      "duplicate_group_id": "DUP-20261219-094F51A6",
-      "last_updated": "2026-12-19T23:00:13+05:30"
-    },
-    {
-      "event_id": "MITS-EVT-20261219-OMNI-48E6FE6F",
-      "is_demo": false,
-      "company_name": "Omnitech Engineering Limited",
-      "symbol": "OMNI",
-      "bse_code": null,
-      "isin": "INE0UH301010",
-      "mapping_status": "VERIFIED_NSE_MASTER",
-      "exchange": "NSE",
-      "sector": "Others",
-      "company_profile": {
-        "industry": "NSE RSS Disclosure",
-        "market_cap_tier": "DATA NOT VERIFIED",
-        "listing_exchange": "NSE"
-      },
-      "headline": "Regarding Outcome of Board Meeting held on December 19, 2026.",
-      "original_announcement": "Omnitech Engineering Limited has informed the Exchange regarding Outcome of Board Meeting held on December 19, 2026. |SUBJECT: Outcome of Board Meeting",
-      "summary": "Omnitech Engineering Limited — Other Important Announcements disclosure collected from NSE RSS Feeds.",
-      "event_category": "Other Important Announcements",
-      "classification_confidence": "NEEDS_REVIEW",
-      "needs_review": true,
-      "priority": "LOW PRIORITY",
-      "priority_score": 28,
-      "impact_classification": "INFORMATIONAL",
-      "event_date": "2026-12-19",
-      "published_at": "2026-12-19T17:07:04+05:30",
-      "collected_at": "2026-12-19T23:00:11+05:30",
-      "source_name": "NSE RSS Feeds",
-      "source_url": "https://nsearchives.nseindia.in/corporate/OMNITECHENG_19122026170652_Outcome.pdf",
-      "alternate_sources": [
-        {
-          "exchange": "NSE",
-          "source_name": "NSE RSS Feeds",
-          "source_url": "https://nsearchives.nseindia.in/corporate/OMNITECHENG_19122026170652_Outcome.pdf",
-          "published_at": "2026-12-19T17:07:04+05:30"
-        }
-      ],
-      "facts": {
-        "deal_value": "DATA NOT VERIFIED",
-        "order_value": "DATA NOT VERIFIED",
-        "revenue_comparison": "DATA NOT VERIFIED",
-        "equity_dilution_pct": "DATA NOT VERIFIED",
-        "promoter_holding_change": "DATA NOT VERIFIED",
-        "financial_exposure": "DATA NOT VERIFIED",
-        "execution_timeline": "DATA NOT VERIFIED",
-        "counterparty": "DATA NOT VERIFIED",
-        "extracted_points": [
-          "Source: NSE RSS Feeds (NSE)",
-          "Original disclosure category: NSE RSS Disclosure / Online Announcements"
-        ]
-      },
-      "high_priority_rationale": [
-        "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns."
-      ],
-      "interpretation": {
-        "methodology": "General Materiality Screen v1.0",
-        "rule_inputs": [
-          {
-            "label": "Classification Confidence",
-            "value": "NEEDS_REVIEW",
-            "status": "VERIFIED"
-          }
-        ],
-        "rule_notes": "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns.",
-        "what_to_monitor": [
-          "Verify attached filing PDF if further operational details are required."
-        ]
-      },
-      "positive_factors": [
-        "Formal exchange/regulator transparency preserved with direct source link."
-      ],
-      "risk_factors": [
-        "Full quantitative context should be verified directly in the attached source PDF."
-      ],
-      "unverified_fields": [
-        "Verified company-to-sector classification"
-      ],
-      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
-      "duplicate_group_id": "DUP-20261219-48E6FE6F",
-      "last_updated": "2026-12-19T23:00:13+05:30"
-    },
-    {
-      "event_id": "MITS-EVT-20261219-ZETWERK-025FCB7D",
-      "is_demo": false,
-      "company_name": "Zetwerk Manufacturing Businesses Limited",
-      "symbol": "ZETWERK",
-      "bse_code": "545000",
-      "isin": "INE09PO01019",
-      "mapping_status": "VERIFIED_NSE_MASTER",
-      "exchange": "NSE & BSE",
-      "sector": "Others",
-      "company_profile": {
-        "industry": "Company Update",
-        "market_cap_tier": "DATA NOT VERIFIED",
-        "listing_exchange": "NSE & BSE"
-      },
-      "headline": "The Company has acquired an additional stake of 21.01% in Kadet Defence Systems Private Limited, an associate of the Company.",
-      "original_announcement": "Zetwerk Manufacturing Businesses Ltd - 545000 - Announcement under Regulation 30 (LODR)-Updates on Acquisition | The Company has acquired an additional stake of 21.01% in Kadet Defence Systems Private Limited, an associate of the Company.",
-      "summary": "Zetwerk Manufacturing Businesses Limited — Other Important Announcements disclosure collected from BSE Corporate Announcements.",
-      "event_category": "Other Important Announcements",
-      "classification_confidence": "NEEDS_REVIEW",
-      "needs_review": true,
-      "priority": "LOW PRIORITY",
-      "priority_score": 28,
-      "impact_classification": "INFORMATIONAL",
-      "event_date": "2026-12-19",
-      "published_at": "2026-12-19T17:06:45+05:30",
-      "collected_at": "2026-12-19T23:00:07+05:30",
-      "source_name": "BSE Corporate Announcements",
-      "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/ac8f859f-f5bb-4a87-a9a8-18588c25925a.pdf",
-      "alternate_sources": [
-        {
-          "exchange": "BSE",
-          "source_name": "BSE Corporate Announcements",
-          "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/ac8f859f-f5bb-4a87-a9a8-18588c25925a.pdf",
-          "published_at": "2026-12-19T17:06:45+05:30"
-        },
-        {
-          "exchange": "NSE",
-          "source_name": "NSE RSS Feeds",
-          "source_url": "https://nsearchives.nseindia.in/corporate/ZETWERK_19122026170944_BMRegulation30Kadet.pdf",
-          "published_at": "2026-12-19T17:09:56+05:30"
-        }
-      ],
-      "facts": {
-        "deal_value": "DATA NOT VERIFIED",
-        "order_value": "DATA NOT VERIFIED",
-        "revenue_comparison": "DATA NOT VERIFIED",
-        "equity_dilution_pct": "DATA NOT VERIFIED",
-        "promoter_holding_change": "DATA NOT VERIFIED",
-        "financial_exposure": "DATA NOT VERIFIED",
-        "execution_timeline": "DATA NOT VERIFIED",
-        "counterparty": "DATA NOT VERIFIED",
-        "extracted_points": [
-          "Source: BSE Corporate Announcements (NSE & BSE)",
-          "Original disclosure category: Company Update / Acquisition"
-        ]
-      },
-      "high_priority_rationale": [
-        "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns."
-      ],
-      "interpretation": {
-        "methodology": "General Materiality Screen v1.0",
-        "rule_inputs": [
-          {
-            "label": "Classification Confidence",
-            "value": "NEEDS_REVIEW",
-            "status": "VERIFIED"
-          }
-        ],
-        "rule_notes": "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns.",
-        "what_to_monitor": [
-          "Verify attached filing PDF if further operational details are required."
-        ]
-      },
-      "positive_factors": [
-        "Formal exchange/regulator transparency preserved with direct source link."
-      ],
-      "risk_factors": [
-        "Full quantitative context should be verified directly in the attached source PDF."
-      ],
-      "unverified_fields": [
-        "Verified company-to-sector classification"
-      ],
-      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
-      "duplicate_group_id": "DUP-20261219-025FCB7D",
-      "last_updated": "2026-12-19T23:00:13+05:30"
-    },
-    {
-      "event_id": "MITS-EVT-20261219-SCPL-D2949A48",
-      "is_demo": false,
-      "company_name": "Sheetal Cool Products Limited",
-      "symbol": "SCPL",
-      "bse_code": null,
-      "isin": "INE501Y01019",
-      "mapping_status": "VERIFIED_NSE_MASTER",
-      "exchange": "NSE",
-      "sector": "Others",
-      "company_profile": {
-        "industry": "NSE RSS Disclosure",
-        "market_cap_tier": "DATA NOT VERIFIED",
-        "listing_exchange": "NSE"
-      },
-      "headline": "Regarding Proceedings of Postal Ballot. Further, the company has submitted the Exchange a copy of Srutinizers report along with voting results.",
-      "original_announcement": "Sheetal Cool Products Limited has informed the Exchange regarding Proceedings of Postal Ballot. Further, the company has submitted the Exchange a copy of Srutinizers report along with voting results. |SUBJECT: Shareholders meeting",
-      "summary": "Sheetal Cool Products Limited — Corporate Governance disclosure collected from NSE RSS Feeds.",
-      "event_category": "Corporate Governance",
-      "classification_confidence": "HIGH",
-      "needs_review": false,
-      "priority": "MODERATE",
-      "priority_score": 42,
-      "impact_classification": "INFORMATIONAL",
-      "event_date": "2026-12-19",
-      "published_at": "2026-12-19T17:03:13+05:30",
-      "collected_at": "2026-12-19T23:00:11+05:30",
-      "source_name": "NSE RSS Feeds",
-      "source_url": "https://nsearchives.nseindia.in/corporate/SCPLCO_19122026165820_voting_result_scrutinizer_report__F.pdf",
-      "alternate_sources": [
-        {
-          "exchange": "NSE",
-          "source_name": "NSE RSS Feeds",
-          "source_url": "https://nsearchives.nseindia.in/corporate/SCPLCO_19122026165820_voting_result_scrutinizer_report__F.pdf",
-          "published_at": "2026-12-19T17:03:13+05:30"
-        }
-      ],
-      "facts": {
-        "deal_value": "DATA NOT VERIFIED",
-        "order_value": "DATA NOT VERIFIED",
-        "revenue_comparison": "DATA NOT VERIFIED",
-        "equity_dilution_pct": "DATA NOT VERIFIED",
-        "promoter_holding_change": "DATA NOT VERIFIED",
-        "financial_exposure": "DATA NOT VERIFIED",
-        "execution_timeline": "DATA NOT VERIFIED",
-        "counterparty": "DATA NOT VERIFIED",
-        "extracted_points": [
-          "Source: NSE RSS Feeds (NSE)",
-          "Original disclosure category: NSE RSS Disclosure / Online Announcements"
-        ]
-      },
-      "high_priority_rationale": [
-        "Governance/regulatory disclosure logged under Corporate Governance."
-      ],
-      "interpretation": {
-        "methodology": "Governance & Regulatory Analysis v1.0",
-        "rule_inputs": [
-          {
-            "label": "Financial Exposure",
-            "value": "DATA NOT VERIFIED",
-            "status": "UNVERIFIED"
-          },
-          {
-            "label": "Regulatory / Legal Signal",
-            "value": "INFORMATIONAL",
-            "status": "VERIFIED"
-          }
-        ],
-        "rule_notes": "Governance/regulatory disclosure logged under Corporate Governance.",
-        "what_to_monitor": [
-          "Full exchange PDF attachment, statutory annexures, and management response."
-        ]
-      },
-      "positive_factors": [
-        "Formal exchange/regulator transparency preserved with direct source link."
-      ],
-      "risk_factors": [
-        "Full quantitative context should be verified directly in the attached source PDF."
-      ],
-      "unverified_fields": [
-        "Verified company-to-sector classification"
-      ],
-      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
-      "duplicate_group_id": "DUP-20261219-D2949A48",
-      "last_updated": "2026-12-19T23:00:13+05:30"
-    },
-    {
-      "event_id": "MITS-EVT-20261219-GPIL-789EC8E3",
-      "is_demo": false,
-      "company_name": "Godawari Power And Ispat limited",
-      "symbol": "GPIL",
-      "bse_code": null,
-      "isin": "INE177H01039",
-      "mapping_status": "VERIFIED_NSE_MASTER",
-      "exchange": "NSE",
-      "sector": "Others",
-      "company_profile": {
-        "industry": "NSE RSS Disclosure",
-        "market_cap_tier": "DATA NOT VERIFIED",
-        "listing_exchange": "NSE"
-      },
-      "headline": "Regarding Allotment of Securities",
-      "original_announcement": "GODAWARI POWER AND ISPAT LIMITED has informed the Exchange regarding Allotment of Securities |SUBJECT: Alteration Of Capital and Fund Raising-XBRL",
-      "summary": "Godawari Power And Ispat limited — Fund Raising disclosure collected from NSE RSS Feeds.",
-      "event_category": "Fund Raising",
-      "classification_confidence": "HIGH",
-      "needs_review": false,
-      "priority": "IMPORTANT",
-      "priority_score": 68,
-      "impact_classification": "DILUTION CHECK",
-      "event_date": "2026-12-19",
-      "published_at": "2026-12-19T17:02:14+05:30",
-      "collected_at": "2026-12-19T23:00:11+05:30",
-      "source_name": "NSE RSS Feeds",
-      "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/ALTERATION_OF_CAPITAL_AND_FUND_RAISING_2397_WebXMLFile_20261219_170213549.xml",
-      "alternate_sources": [
-        {
-          "exchange": "NSE",
-          "source_name": "NSE RSS Feeds",
-          "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/ALTERATION_OF_CAPITAL_AND_FUND_RAISING_2397_WebXMLFile_20261219_170213549.xml",
-          "published_at": "2026-12-19T17:02:14+05:30"
-        }
-      ],
-      "facts": {
-        "deal_value": "DATA NOT VERIFIED",
-        "order_value": "DATA NOT VERIFIED",
-        "revenue_comparison": "DATA NOT VERIFIED",
-        "equity_dilution_pct": "DATA NOT VERIFIED",
-        "promoter_holding_change": "DATA NOT VERIFIED",
-        "financial_exposure": "DATA NOT VERIFIED",
-        "execution_timeline": "DATA NOT VERIFIED",
-        "counterparty": "DATA NOT VERIFIED",
-        "extracted_points": [
-          "Source: NSE RSS Feeds (NSE)",
-          "Original disclosure category: NSE RSS Disclosure / Online Announcements"
-        ]
-      },
-      "high_priority_rationale": [
-        "Equity-linked capital raising requires Dilution Check against issue price & use of proceeds."
-      ],
-      "interpretation": {
-        "methodology": "Fund Raising & Dilution Analysis v1.0",
-        "rule_inputs": [
-          {
-            "label": "Issue Size",
-            "value": "DATA NOT VERIFIED",
-            "status": "UNVERIFIED"
-          },
-          {
-            "label": "Instrument Type",
-            "value": "Equity / Convertible",
-            "status": "VERIFIED"
-          },
-          {
-            "label": "Estimated Dilution %",
-            "value": "DATA NOT VERIFIED",
-            "status": "UNVERIFIED"
-          }
-        ],
-        "rule_notes": "Equity-linked capital raising requires Dilution Check against issue price & use of proceeds.",
-        "what_to_monitor": [
-          "Final issue price, allocation document, and capital deployment schedule."
-        ]
-      },
-      "positive_factors": [
-        "Capital infusion may strengthen liquidity or fund expansion if deployed productively."
-      ],
-      "risk_factors": [
-        "Potential equity dilution depending on final issue pricing."
-      ],
-      "unverified_fields": [
-        "Exact post-issue share count dilution percentage",
-        "Verified company-to-sector classification"
-      ],
-      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
-      "duplicate_group_id": "DUP-20261219-789EC8E3",
       "last_updated": "2026-12-19T23:00:13+05:30"
     }
   ]
