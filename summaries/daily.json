@@ -1,49 +1,85 @@
 {
   "schema_version": "1.0.0",
   "dataset_mode": "LIVE",
-  "last_updated": "2026-12-26T04:39:40+05:30",
-  "active_reference_date": "2026-12-25",
+  "last_updated": "2026-12-26T23:28:44+05:30",
+  "active_reference_date": "2026-12-26",
   "rolling_window_totals": {
     "total_events": 250,
-    "high_attention": 23,
-    "important": 9,
+    "high_attention": 8,
+    "important": 5,
     "positive_candidates": 0,
-    "negative_risks": 12,
-    "dilution_checks": 5,
-    "governance_alerts": 2,
-    "shareholder_events": 2,
+    "negative_risks": 1,
+    "dilution_checks": 4,
+    "governance_alerts": 0,
+    "shareholder_events": 0,
     "by_priority": {
-      "HIGH ATTENTION": 23,
-      "LOW PRIORITY": 174,
-      "MODERATE": 44,
-      "IMPORTANT": 9
+      "MODERATE": 39,
+      "LOW PRIORITY": 198,
+      "HIGH ATTENTION": 8,
+      "IMPORTANT": 5
     },
     "by_impact": {
-      "MIXED IMPACT": 17,
-      "INFORMATIONAL": 212,
-      "DILUTION CHECK": 5,
-      "NEGATIVE RISK": 12,
-      "GOVERNANCE ALERT": 2,
-      "SHAREHOLDER EVENT": 2
+      "INFORMATIONAL": 237,
+      "MIXED IMPACT": 8,
+      "NEGATIVE RISK": 1,
+      "DILUTION CHECK": 4
     },
     "by_sector": {
-      "Others": 245,
-      "Metals": 5
+      "Others": 248,
+      "Pharmaceuticals": 2
     },
     "top_important_event_ids": [
-      "MITS-EVT-20261219-532336-CFFE7A19",
-      "MITS-EVT-20261219-SIMBHALS-3A00DF35",
-      "MITS-EVT-20261219-SIMBHALS-780841BC",
-      "MITS-EVT-20261219-ARSHIYA-2A8D4055",
-      "MITS-EVT-20261219-ARSHIYA-EAFF7054",
-      "MITS-EVT-20261219-SHRENIK-81C84D78",
-      "MITS-EVT-20261219-SHRENIK-2624DF2E",
-      "MITS-EVT-20261219-ARSHIYA-433A6FBB",
-      "MITS-EVT-20261225-HEALTHX-B74BC6A8",
-      "MITS-EVT-20261220-AFFLE-D1A06487"
+      "MITS-EVT-20261226-500357-362793CE",
+      "MITS-EVT-20261226-MAXESTATES-0B734E7E",
+      "MITS-EVT-20261226-530443-B549565B",
+      "MITS-EVT-20261226-530443-096F398D",
+      "MITS-EVT-20261226-GOODLUCK-FAEA066A",
+      "MITS-EVT-20261226-OMPOWER-02DC732A",
+      "MITS-EVT-20261226-OMPOWER-8731F993",
+      "MITS-EVT-20261226-540404-3AD6A2EA",
+      "MITS-EVT-20261226-532124-553738F7",
+      "MITS-EVT-20261226-530025-633CA205"
     ]
   },
   "summaries_by_date": {
+    "2026-12-26": {
+      "total_events": 530,
+      "high_attention": 17,
+      "important": 6,
+      "positive_candidates": 0,
+      "negative_risks": 3,
+      "dilution_checks": 5,
+      "governance_alerts": 0,
+      "shareholder_events": 0,
+      "by_priority": {
+        "MODERATE": 56,
+        "LOW PRIORITY": 451,
+        "HIGH ATTENTION": 17,
+        "IMPORTANT": 6
+      },
+      "by_impact": {
+        "INFORMATIONAL": 504,
+        "MIXED IMPACT": 18,
+        "NEGATIVE RISK": 3,
+        "DILUTION CHECK": 5
+      },
+      "by_sector": {
+        "Others": 528,
+        "Pharmaceuticals": 2
+      },
+      "top_important_event_ids": [
+        "MITS-EVT-20261226-500357-362793CE",
+        "MITS-EVT-20261226-MAXESTATES-0B734E7E",
+        "MITS-EVT-20261226-530443-B549565B",
+        "MITS-EVT-20261226-530443-096F398D",
+        "MITS-EVT-20261226-GOODLUCK-FAEA066A",
+        "MITS-EVT-20261226-OMPOWER-02DC732A",
+        "MITS-EVT-20261226-OMPOWER-8731F993",
+        "MITS-EVT-20261226-540404-3AD6A2EA",
+        "MITS-EVT-20261226-535667-91C434D9",
+        "MITS-EVT-20261226-RPEL-A1CD959A"
+      ]
+    },
     "2026-12-25": {
       "total_events": 10,
       "high_attention": 1,
