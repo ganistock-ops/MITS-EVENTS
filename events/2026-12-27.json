@@ -1,0 +1,341 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_mode": "LIVE",
+  "notice": "LIVE PRODUCTION DATASET — Collected from verified official exchange/regulator feeds. Rule-based classifications are informational only and NOT investment advice.",
+  "generated_at": "2026-12-27T03:48:54+05:30",
+  "last_data_refresh_at": "2026-12-27T03:48:54+05:30",
+  "active_reference_date": "2026-12-27",
+  "events": [
+    {
+      "event_id": "MITS-EVT-20261227-ADANIGREEN-98DFD0B5",
+      "is_demo": false,
+      "company_name": "Adani Green Energy Limited",
+      "symbol": "ADANIGREEN",
+      "bse_code": "541450",
+      "isin": "INE364U01010",
+      "mapping_status": "VERIFIED_NSE_MASTER",
+      "exchange": "BSE",
+      "sector": "Others",
+      "company_profile": {
+        "industry": "Company Update",
+        "market_cap_tier": "DATA NOT VERIFIED",
+        "listing_exchange": "BSE"
+      },
+      "headline": "Disclosure under regulation 30(5)",
+      "original_announcement": "Adani Green Energy Ltd - 541450 - Disclosure Under Regulation 30(5) | Disclosure under regulation 30(5)",
+      "summary": "Adani Green Energy Limited — Other Important Announcements disclosure collected from BSE Corporate Announcements.",
+      "event_category": "Other Important Announcements",
+      "classification_confidence": "NEEDS_REVIEW",
+      "needs_review": true,
+      "priority": "LOW PRIORITY",
+      "priority_score": 28,
+      "impact_classification": "INFORMATIONAL",
+      "event_date": "2026-12-27",
+      "published_at": "2026-12-27T01:20:17+05:30",
+      "collected_at": "2026-12-27T03:48:52+05:30",
+      "source_name": "BSE Corporate Announcements",
+      "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/c7eb3bf4-5ef5-4ab4-b240-7d9f6ea5fa35.pdf",
+      "alternate_sources": [
+        {
+          "exchange": "BSE",
+          "source_name": "BSE Corporate Announcements",
+          "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/c7eb3bf4-5ef5-4ab4-b240-7d9f6ea5fa35.pdf",
+          "published_at": "2026-12-27T01:20:17+05:30"
+        }
+      ],
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "DATA NOT VERIFIED",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "DATA NOT VERIFIED",
+        "promoter_holding_change": "DATA NOT VERIFIED",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "DATA NOT VERIFIED",
+        "counterparty": "DATA NOT VERIFIED",
+        "extracted_points": [
+          "Source: BSE Corporate Announcements (BSE)",
+          "Original disclosure category: Company Update / General"
+        ]
+      },
+      "high_priority_rationale": [
+        "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns."
+      ],
+      "interpretation": {
+        "methodology": "General Materiality Screen v1.0",
+        "rule_inputs": [
+          {
+            "label": "Classification Confidence",
+            "value": "NEEDS_REVIEW",
+            "status": "VERIFIED"
+          }
+        ],
+        "rule_notes": "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns.",
+        "what_to_monitor": [
+          "Verify attached filing PDF if further operational details are required."
+        ]
+      },
+      "positive_factors": [
+        "Formal exchange/regulator transparency preserved with direct source link."
+      ],
+      "risk_factors": [
+        "Full quantitative context should be verified directly in the attached source PDF."
+      ],
+      "unverified_fields": [
+        "Verified company-to-sector classification"
+      ],
+      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
+      "duplicate_group_id": "DUP-20261227-98DFD0B5",
+      "last_updated": "2026-12-27T03:48:54+05:30"
+    },
+    {
+      "event_id": "MITS-EVT-20261227-ADANIGREEN-5A7D6E7A",
+      "is_demo": false,
+      "company_name": "Adani Green Energy Limited",
+      "symbol": "ADANIGREEN",
+      "bse_code": "541450",
+      "isin": "INE364U01010",
+      "mapping_status": "VERIFIED_NSE_MASTER",
+      "exchange": "BSE",
+      "sector": "Others",
+      "company_profile": {
+        "industry": "Company Update",
+        "market_cap_tier": "DATA NOT VERIFIED",
+        "listing_exchange": "BSE"
+      },
+      "headline": "Relinquishment of the post of Company Secretary and Compliance Officer",
+      "original_announcement": "Adani Green Energy Ltd - 541450 - Announcement under Regulation 30 (LODR)-Cessation | Relinquishment of the post of Company Secretary and Compliance Officer",
+      "summary": "Adani Green Energy Limited — Management Changes disclosure collected from BSE Corporate Announcements.",
+      "event_category": "Management Changes",
+      "classification_confidence": "MEDIUM",
+      "needs_review": false,
+      "priority": "IMPORTANT",
+      "priority_score": 64,
+      "impact_classification": "GOVERNANCE ALERT",
+      "event_date": "2026-12-27",
+      "published_at": "2026-12-27T01:18:03+05:30",
+      "collected_at": "2026-12-27T03:48:52+05:30",
+      "source_name": "BSE Corporate Announcements",
+      "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/6c5b7873-f9e6-4745-8208-4372ba4e2735.pdf",
+      "alternate_sources": [
+        {
+          "exchange": "BSE",
+          "source_name": "BSE Corporate Announcements",
+          "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/6c5b7873-f9e6-4745-8208-4372ba4e2735.pdf",
+          "published_at": "2026-12-27T01:18:03+05:30"
+        }
+      ],
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "DATA NOT VERIFIED",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "DATA NOT VERIFIED",
+        "promoter_holding_change": "DATA NOT VERIFIED",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "DATA NOT VERIFIED",
+        "counterparty": "DATA NOT VERIFIED",
+        "extracted_points": [
+          "Source: BSE Corporate Announcements (BSE)",
+          "Original disclosure category: Company Update / Cessation"
+        ]
+      },
+      "high_priority_rationale": [
+        "Key executive / director resignation requires continuity assessment."
+      ],
+      "interpretation": {
+        "methodology": "Governance & Regulatory Analysis v1.0",
+        "rule_inputs": [
+          {
+            "label": "Financial Exposure",
+            "value": "DATA NOT VERIFIED",
+            "status": "UNVERIFIED"
+          },
+          {
+            "label": "Regulatory / Legal Signal",
+            "value": "GOVERNANCE ALERT",
+            "status": "VERIFIED"
+          }
+        ],
+        "rule_notes": "Key executive / director resignation requires continuity assessment.",
+        "what_to_monitor": [
+          "Full exchange PDF attachment, statutory annexures, and management response."
+        ]
+      },
+      "positive_factors": [
+        "Formal exchange/regulator transparency preserved with direct source link."
+      ],
+      "risk_factors": [
+        "Full quantitative context should be verified directly in the attached source PDF."
+      ],
+      "unverified_fields": [
+        "Verified company-to-sector classification"
+      ],
+      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
+      "duplicate_group_id": "DUP-20261227-5A7D6E7A",
+      "last_updated": "2026-12-27T03:48:54+05:30"
+    },
+    {
+      "event_id": "MITS-EVT-20261227-512115-5474E6F1",
+      "is_demo": false,
+      "company_name": "Rose Merc Ltd",
+      "symbol": null,
+      "bse_code": "512115",
+      "isin": null,
+      "mapping_status": "BSE_SCRIP_ONLY",
+      "exchange": "BSE",
+      "sector": "Others",
+      "company_profile": {
+        "industry": "Company Update",
+        "market_cap_tier": "DATA NOT VERIFIED",
+        "listing_exchange": "BSE"
+      },
+      "headline": "As per the annexure enclosed herewith.",
+      "original_announcement": "Rose Merc Ltd - 512115 - Intimation Regarding Resignation Of Mr. Santosh Sambhaji Gavade (DIN: 10591572), Independent Director Of The Company. | As per the annexure enclosed herewith.",
+      "summary": "Rose Merc Ltd — Other Important Announcements disclosure collected from BSE Corporate Announcements.",
+      "event_category": "Other Important Announcements",
+      "classification_confidence": "NEEDS_REVIEW",
+      "needs_review": true,
+      "priority": "LOW PRIORITY",
+      "priority_score": 28,
+      "impact_classification": "INFORMATIONAL",
+      "event_date": "2026-12-27",
+      "published_at": "2026-12-27T01:06:54+05:30",
+      "collected_at": "2026-12-27T03:48:52+05:30",
+      "source_name": "BSE Corporate Announcements",
+      "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/e0b2b37f-127c-4a36-a80b-231a6cf66a97.pdf",
+      "alternate_sources": [
+        {
+          "exchange": "BSE",
+          "source_name": "BSE Corporate Announcements",
+          "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/e0b2b37f-127c-4a36-a80b-231a6cf66a97.pdf",
+          "published_at": "2026-12-27T01:06:54+05:30"
+        }
+      ],
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "DATA NOT VERIFIED",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "DATA NOT VERIFIED",
+        "promoter_holding_change": "DATA NOT VERIFIED",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "DATA NOT VERIFIED",
+        "counterparty": "DATA NOT VERIFIED",
+        "extracted_points": [
+          "Source: BSE Corporate Announcements (BSE)",
+          "Original disclosure category: Company Update / General"
+        ]
+      },
+      "high_priority_rationale": [
+        "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns."
+      ],
+      "interpretation": {
+        "methodology": "General Materiality Screen v1.0",
+        "rule_inputs": [
+          {
+            "label": "Classification Confidence",
+            "value": "NEEDS_REVIEW",
+            "status": "VERIFIED"
+          }
+        ],
+        "rule_notes": "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns.",
+        "what_to_monitor": [
+          "Verify attached filing PDF if further operational details are required."
+        ]
+      },
+      "positive_factors": [
+        "Formal exchange/regulator transparency preserved with direct source link."
+      ],
+      "risk_factors": [
+        "Full quantitative context should be verified directly in the attached source PDF."
+      ],
+      "unverified_fields": [
+        "Verified NSE trading symbol (BSE code or unmapped entity only)",
+        "Verified company-to-sector classification"
+      ],
+      "data_verification_status": "PARTIAL_DATA_NOT_VERIFIED",
+      "duplicate_group_id": "DUP-20261227-5474E6F1",
+      "last_updated": "2026-12-27T03:48:54+05:30"
+    },
+    {
+      "event_id": "MITS-EVT-20261227-512115-2862EE73",
+      "is_demo": false,
+      "company_name": "Rose Merc Ltd",
+      "symbol": null,
+      "bse_code": "512115",
+      "isin": null,
+      "mapping_status": "BSE_SCRIP_ONLY",
+      "exchange": "BSE",
+      "sector": "Others",
+      "company_profile": {
+        "industry": "Company Update",
+        "market_cap_tier": "DATA NOT VERIFIED",
+        "listing_exchange": "BSE"
+      },
+      "headline": "Intimation regarding resignation of Mr. Santosh Sambhaji Gavade, Independent Director of the Company.",
+      "original_announcement": "Rose Merc Ltd - 512115 - Announcement under Regulation 30 (LODR)-Resignation of Director | Intimation regarding resignation of Mr. Santosh Sambhaji Gavade, Independent Director of the Company.",
+      "summary": "Rose Merc Ltd — Other Important Announcements disclosure collected from BSE Corporate Announcements.",
+      "event_category": "Other Important Announcements",
+      "classification_confidence": "NEEDS_REVIEW",
+      "needs_review": true,
+      "priority": "LOW PRIORITY",
+      "priority_score": 28,
+      "impact_classification": "INFORMATIONAL",
+      "event_date": "2026-12-27",
+      "published_at": "2026-12-27T01:00:42+05:30",
+      "collected_at": "2026-12-27T03:48:52+05:30",
+      "source_name": "BSE Corporate Announcements",
+      "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/156e5e56-63fe-4772-8440-149af0b9b8c1.pdf",
+      "alternate_sources": [
+        {
+          "exchange": "BSE",
+          "source_name": "BSE Corporate Announcements",
+          "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/156e5e56-63fe-4772-8440-149af0b9b8c1.pdf",
+          "published_at": "2026-12-27T01:00:42+05:30"
+        }
+      ],
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "DATA NOT VERIFIED",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "DATA NOT VERIFIED",
+        "promoter_holding_change": "DATA NOT VERIFIED",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "DATA NOT VERIFIED",
+        "counterparty": "DATA NOT VERIFIED",
+        "extracted_points": [
+          "Source: BSE Corporate Announcements (BSE)",
+          "Original disclosure category: Company Update / Resignation of Director"
+        ]
+      },
+      "high_priority_rationale": [
+        "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns."
+      ],
+      "interpretation": {
+        "methodology": "General Materiality Screen v1.0",
+        "rule_inputs": [
+          {
+            "label": "Classification Confidence",
+            "value": "NEEDS_REVIEW",
+            "status": "VERIFIED"
+          }
+        ],
+        "rule_notes": "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns.",
+        "what_to_monitor": [
+          "Verify attached filing PDF if further operational details are required."
+        ]
+      },
+      "positive_factors": [
+        "Formal exchange/regulator transparency preserved with direct source link."
+      ],
+      "risk_factors": [
+        "Full quantitative context should be verified directly in the attached source PDF."
+      ],
+      "unverified_fields": [
+        "Verified NSE trading symbol (BSE code or unmapped entity only)",
+        "Verified company-to-sector classification"
+      ],
+      "data_verification_status": "PARTIAL_DATA_NOT_VERIFIED",
+      "duplicate_group_id": "DUP-20261227-2862EE73",
+      "last_updated": "2026-12-27T03:48:54+05:30"
+    }
+  ]
+}

@@ -1,25 +1,26 @@
 {
   "schema_version": "1.0.0",
   "dataset_mode": "LIVE",
-  "last_updated": "2026-12-26T23:28:44+05:30",
-  "active_reference_date": "2026-12-26",
+  "last_updated": "2026-12-27T03:48:54+05:30",
+  "active_reference_date": "2026-12-27",
   "rolling_window_totals": {
     "total_events": 250,
     "high_attention": 8,
-    "important": 5,
+    "important": 6,
     "positive_candidates": 0,
     "negative_risks": 1,
     "dilution_checks": 4,
-    "governance_alerts": 0,
+    "governance_alerts": 1,
     "shareholder_events": 0,
     "by_priority": {
+      "LOW PRIORITY": 197,
+      "IMPORTANT": 6,
       "MODERATE": 39,
-      "LOW PRIORITY": 198,
-      "HIGH ATTENTION": 8,
-      "IMPORTANT": 5
+      "HIGH ATTENTION": 8
     },
     "by_impact": {
-      "INFORMATIONAL": 237,
+      "INFORMATIONAL": 236,
+      "GOVERNANCE ALERT": 1,
       "MIXED IMPACT": 8,
       "NEGATIVE RISK": 1,
       "DILUTION CHECK": 4
@@ -42,6 +43,33 @@
     ]
   },
   "summaries_by_date": {
+    "2026-12-27": {
+      "total_events": 4,
+      "high_attention": 0,
+      "important": 1,
+      "positive_candidates": 0,
+      "negative_risks": 0,
+      "dilution_checks": 0,
+      "governance_alerts": 1,
+      "shareholder_events": 0,
+      "by_priority": {
+        "LOW PRIORITY": 3,
+        "IMPORTANT": 1
+      },
+      "by_impact": {
+        "INFORMATIONAL": 3,
+        "GOVERNANCE ALERT": 1
+      },
+      "by_sector": {
+        "Others": 4
+      },
+      "top_important_event_ids": [
+        "MITS-EVT-20261227-ADANIGREEN-5A7D6E7A",
+        "MITS-EVT-20261227-ADANIGREEN-98DFD0B5",
+        "MITS-EVT-20261227-512115-5474E6F1",
+        "MITS-EVT-20261227-512115-2862EE73"
+      ]
+    },
     "2026-12-26": {
       "total_events": 530,
       "high_attention": 17,
