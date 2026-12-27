@@ -1,32 +1,33 @@
 {
   "schema_version": "1.0.0",
   "dataset_mode": "LIVE",
-  "last_updated": "2026-12-27T03:48:54+05:30",
+  "last_updated": "2026-12-27T23:54:43+05:30",
   "active_reference_date": "2026-12-27",
   "rolling_window_totals": {
     "total_events": 250,
     "high_attention": 8,
-    "important": 6,
+    "important": 7,
     "positive_candidates": 0,
     "negative_risks": 1,
-    "dilution_checks": 4,
+    "dilution_checks": 5,
     "governance_alerts": 1,
     "shareholder_events": 0,
     "by_priority": {
-      "LOW PRIORITY": 197,
-      "IMPORTANT": 6,
-      "MODERATE": 39,
+      "LOW PRIORITY": 195,
+      "MODERATE": 40,
+      "IMPORTANT": 7,
       "HIGH ATTENTION": 8
     },
     "by_impact": {
       "INFORMATIONAL": 236,
+      "DILUTION CHECK": 5,
       "GOVERNANCE ALERT": 1,
-      "MIXED IMPACT": 8,
-      "NEGATIVE RISK": 1,
-      "DILUTION CHECK": 4
+      "MIXED IMPACT": 7,
+      "NEGATIVE RISK": 1
     },
     "by_sector": {
-      "Others": 248,
+      "Others": 247,
+      "Banking": 1,
       "Pharmaceuticals": 2
     },
     "top_important_event_ids": [
@@ -38,36 +39,45 @@
       "MITS-EVT-20261226-OMPOWER-02DC732A",
       "MITS-EVT-20261226-OMPOWER-8731F993",
       "MITS-EVT-20261226-540404-3AD6A2EA",
-      "MITS-EVT-20261226-532124-553738F7",
-      "MITS-EVT-20261226-530025-633CA205"
+      "MITS-EVT-20261227-KIRLPNU-FD957FBC",
+      "MITS-EVT-20261227-YESBANK-92216E08"
     ]
   },
   "summaries_by_date": {
     "2026-12-27": {
-      "total_events": 4,
+      "total_events": 70,
       "high_attention": 0,
-      "important": 1,
+      "important": 3,
       "positive_candidates": 0,
       "negative_risks": 0,
-      "dilution_checks": 0,
+      "dilution_checks": 2,
       "governance_alerts": 1,
       "shareholder_events": 0,
       "by_priority": {
-        "LOW PRIORITY": 3,
-        "IMPORTANT": 1
+        "LOW PRIORITY": 59,
+        "MODERATE": 8,
+        "IMPORTANT": 3
       },
       "by_impact": {
-        "INFORMATIONAL": 3,
+        "INFORMATIONAL": 67,
+        "DILUTION CHECK": 2,
         "GOVERNANCE ALERT": 1
       },
       "by_sector": {
-        "Others": 4
+        "Others": 69,
+        "Banking": 1
       },
       "top_important_event_ids": [
+        "MITS-EVT-20261227-KIRLPNU-FD957FBC",
+        "MITS-EVT-20261227-YESBANK-92216E08",
         "MITS-EVT-20261227-ADANIGREEN-5A7D6E7A",
-        "MITS-EVT-20261227-ADANIGREEN-98DFD0B5",
-        "MITS-EVT-20261227-512115-5474E6F1",
-        "MITS-EVT-20261227-512115-2862EE73"
+        "MITS-EVT-20261227-NEWGEN-29DBBA6B",
+        "MITS-EVT-20261227-KDDL-84D0A998",
+        "MITS-EVT-20261227-KDDL-B8F51DE0",
+        "MITS-EVT-20261227-KDDL-26CCAE4D",
+        "MITS-EVT-20261227-SPARC-1076BD32",
+        "MITS-EVT-20261227-ANNU-12C0D319",
+        "MITS-EVT-20261227-YOGI-F7B93D60"
       ]
     },
     "2026-12-26": {
