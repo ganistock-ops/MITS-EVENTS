@@ -1,11 +1,11 @@
 {
   "schema_version": "1.0.0",
   "dataset_mode": "LIVE",
-  "last_updated": "2026-12-28T04:06:44+05:30",
-  "active_reference_date": "2026-12-28",
+  "last_updated": "2026-12-29T04:47:01+05:30",
+  "active_reference_date": "2026-12-29",
   "rolling_window_totals": {
     "total_events": 250,
-    "high_attention": 8,
+    "high_attention": 7,
     "important": 7,
     "positive_candidates": 0,
     "negative_risks": 1,
@@ -13,16 +13,16 @@
     "governance_alerts": 1,
     "shareholder_events": 0,
     "by_priority": {
-      "LOW PRIORITY": 195,
-      "MODERATE": 40,
+      "LOW PRIORITY": 197,
+      "MODERATE": 39,
       "IMPORTANT": 7,
-      "HIGH ATTENTION": 8
+      "HIGH ATTENTION": 7
     },
     "by_impact": {
-      "INFORMATIONAL": 236,
+      "INFORMATIONAL": 237,
       "DILUTION CHECK": 5,
       "GOVERNANCE ALERT": 1,
-      "MIXED IMPACT": 7,
+      "MIXED IMPACT": 6,
       "NEGATIVE RISK": 1
     },
     "by_sector": {
@@ -38,12 +38,38 @@
       "MITS-EVT-20261226-GOODLUCK-FAEA066A",
       "MITS-EVT-20261226-OMPOWER-02DC732A",
       "MITS-EVT-20261226-OMPOWER-8731F993",
-      "MITS-EVT-20261226-540404-3AD6A2EA",
       "MITS-EVT-20261227-KIRLPNU-FD957FBC",
-      "MITS-EVT-20261227-YESBANK-92216E08"
+      "MITS-EVT-20261227-YESBANK-92216E08",
+      "MITS-EVT-20261226-532124-553738F7"
     ]
   },
   "summaries_by_date": {
+    "2026-12-29": {
+      "total_events": 5,
+      "high_attention": 0,
+      "important": 0,
+      "positive_candidates": 0,
+      "negative_risks": 0,
+      "dilution_checks": 0,
+      "governance_alerts": 0,
+      "shareholder_events": 0,
+      "by_priority": {
+        "LOW PRIORITY": 5
+      },
+      "by_impact": {
+        "INFORMATIONAL": 5
+      },
+      "by_sector": {
+        "Others": 5
+      },
+      "top_important_event_ids": [
+        "MITS-EVT-20261229-KELLTONTEC-B05A9988",
+        "MITS-EVT-20261229-KELLTONTEC-AAC01B2E",
+        "MITS-EVT-20261229-KELLTONTEC-82106E55",
+        "MITS-EVT-20261229-531330-00A9BFAB",
+        "MITS-EVT-20261229-NAUKRI-239FD8A2"
+      ]
+    },
     "2026-12-28": {
       "total_events": 6,
       "high_attention": 0,
