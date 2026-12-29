@@ -2,8 +2,8 @@
   "schema_version": "1.0.0",
   "dataset_mode": "LIVE",
   "notice": "LIVE PRODUCTION DATASET — Collected from verified official exchange/regulator feeds. Rule-based classifications are informational only and NOT investment advice.",
-  "generated_at": "2026-12-30T02:11:17+05:30",
-  "last_data_refresh_at": "2026-12-30T02:11:17+05:30",
+  "generated_at": "2026-12-30T05:23:50+05:30",
+  "last_data_refresh_at": "2026-12-30T05:23:50+05:30",
   "active_reference_date": "2026-12-30",
   "events": [
     {
@@ -32,7 +32,7 @@
       "impact_classification": "INFORMATIONAL",
       "event_date": "2026-12-30",
       "published_at": "2026-12-30T01:57:56+05:30",
-      "collected_at": "2026-12-30T02:11:16+05:30",
+      "collected_at": "2026-12-30T05:23:49+05:30",
       "source_name": "NSE RSS Feeds",
       "source_url": "https://nsearchives.nseindia.in/corporate/HINDUJAVEN_30122026014908_OUTCOMEOFBOARDMEETINGocr.pdf",
       "alternate_sources": [
@@ -85,7 +85,7 @@
       ],
       "data_verification_status": "VERIFIED_EXCHANGE_FILING",
       "duplicate_group_id": "DUP-20261230-994917CB",
-      "last_updated": "2026-12-30T02:11:17+05:30"
+      "last_updated": "2026-12-30T05:23:50+05:30"
     },
     {
       "event_id": "MITS-EVT-20261230-NDLVENTURE-3DF29991",
@@ -113,7 +113,7 @@
       "impact_classification": "INFORMATIONAL",
       "event_date": "2026-12-30",
       "published_at": "2026-12-30T01:57:56+05:30",
-      "collected_at": "2026-12-30T02:11:16+05:30",
+      "collected_at": "2026-12-30T05:23:49+05:30",
       "source_name": "NSE RSS Feeds",
       "source_url": "https://nsearchives.nseindia.in/corporate/HINDUJAVEN_30122026015432_OUTCOMEOFBOARDMEETINGocr.pdf",
       "alternate_sources": [
@@ -166,7 +166,7 @@
       ],
       "data_verification_status": "VERIFIED_EXCHANGE_FILING",
       "duplicate_group_id": "DUP-20261230-3DF29991",
-      "last_updated": "2026-12-30T02:11:17+05:30"
+      "last_updated": "2026-12-30T05:23:50+05:30"
     },
     {
       "event_id": "MITS-EVT-20261230-NDLVENTURE-4FB3E342",
@@ -194,7 +194,7 @@
       "impact_classification": "INFORMATIONAL",
       "event_date": "2026-12-30",
       "published_at": "2026-12-30T01:57:56+05:30",
-      "collected_at": "2026-12-30T02:11:16+05:30",
+      "collected_at": "2026-12-30T05:23:49+05:30",
       "source_name": "NSE RSS Feeds",
       "source_url": "https://nsearchives.nseindia.in/corporate/HINDUJAVEN_30122026015111_OUTCOMEOFBOARDMEETINGocr.pdf",
       "alternate_sources": [
@@ -247,7 +247,7 @@
       ],
       "data_verification_status": "VERIFIED_EXCHANGE_FILING",
       "duplicate_group_id": "DUP-20261230-4FB3E342",
-      "last_updated": "2026-12-30T02:11:17+05:30"
+      "last_updated": "2026-12-30T05:23:50+05:30"
     },
     {
       "event_id": "MITS-EVT-20261230-NDLVENTURE-CC7A4BBF",
@@ -275,7 +275,7 @@
       "impact_classification": "INFORMATIONAL",
       "event_date": "2026-12-30",
       "published_at": "2026-12-30T01:57:56+05:30",
-      "collected_at": "2026-12-30T02:11:16+05:30",
+      "collected_at": "2026-12-30T05:23:49+05:30",
       "source_name": "NSE RSS Feeds",
       "source_url": "https://nsearchives.nseindia.in/corporate/HINDUJAVEN_30122026014744_OUTCOMEOFBOARDMEETINGocr.pdf",
       "alternate_sources": [
@@ -328,7 +328,7 @@
       ],
       "data_verification_status": "VERIFIED_EXCHANGE_FILING",
       "duplicate_group_id": "DUP-20261230-CC7A4BBF",
-      "last_updated": "2026-12-30T02:11:17+05:30"
+      "last_updated": "2026-12-30T05:23:50+05:30"
     },
     {
       "event_id": "MITS-EVT-20261230-NDLVENTURE-60275B72",
@@ -356,7 +356,7 @@
       "impact_classification": "INFORMATIONAL",
       "event_date": "2026-12-30",
       "published_at": "2026-12-30T01:57:56+05:30",
-      "collected_at": "2026-12-30T02:11:16+05:30",
+      "collected_at": "2026-12-30T05:23:49+05:30",
       "source_name": "NSE RSS Feeds",
       "source_url": "https://nsearchives.nseindia.in/corporate/HINDUJAVEN_30122026015734_OUTCOMEOFBOARDMEETINGocr.pdf",
       "alternate_sources": [
@@ -409,7 +409,7 @@
       ],
       "data_verification_status": "VERIFIED_EXCHANGE_FILING",
       "duplicate_group_id": "DUP-20261230-60275B72",
-      "last_updated": "2026-12-30T02:11:17+05:30"
+      "last_updated": "2026-12-30T05:23:50+05:30"
     },
     {
       "event_id": "MITS-EVT-20261230-NDLVENTURE-027158F1",
@@ -437,7 +437,7 @@
       "impact_classification": "INFORMATIONAL",
       "event_date": "2026-12-30",
       "published_at": "2026-12-30T01:57:56+05:30",
-      "collected_at": "2026-12-30T02:11:16+05:30",
+      "collected_at": "2026-12-30T05:23:49+05:30",
       "source_name": "NSE RSS Feeds",
       "source_url": "https://nsearchives.nseindia.in/corporate/HINDUJAVEN_30122026015623_OUTCOMEOFBOARDMEETINGocr.pdf",
       "alternate_sources": [
@@ -490,7 +490,7 @@
       ],
       "data_verification_status": "VERIFIED_EXCHANGE_FILING",
       "duplicate_group_id": "DUP-20261230-027158F1",
-      "last_updated": "2026-12-30T02:11:17+05:30"
+      "last_updated": "2026-12-30T05:23:50+05:30"
     },
     {
       "event_id": "MITS-EVT-20261230-NDLVENTURE-DCBD5829",
@@ -518,7 +518,7 @@
       "impact_classification": "INFORMATIONAL",
       "event_date": "2026-12-30",
       "published_at": "2026-12-30T01:57:56+05:30",
-      "collected_at": "2026-12-30T02:11:16+05:30",
+      "collected_at": "2026-12-30T05:23:49+05:30",
       "source_name": "NSE RSS Feeds",
       "source_url": "https://nsearchives.nseindia.in/corporate/HINDUJAVEN_30122026015229_OUTCOMEOFBOARDMEETINGocr.pdf",
       "alternate_sources": [
@@ -571,7 +571,7 @@
       ],
       "data_verification_status": "VERIFIED_EXCHANGE_FILING",
       "duplicate_group_id": "DUP-20261230-DCBD5829",
-      "last_updated": "2026-12-30T02:11:17+05:30"
+      "last_updated": "2026-12-30T05:23:50+05:30"
     },
     {
       "event_id": "MITS-EVT-20261230-NDLVENTURE-D2A3593F",
@@ -599,7 +599,7 @@
       "impact_classification": "INFORMATIONAL",
       "event_date": "2026-12-30",
       "published_at": "2026-12-30T00:19:31+05:30",
-      "collected_at": "2026-12-30T02:11:15+05:30",
+      "collected_at": "2026-12-30T05:23:48+05:30",
       "source_name": "BSE Corporate Announcements",
       "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/134d5bec-10b8-4b1f-a2ad-ca019d066bde.pdf",
       "alternate_sources": [
@@ -652,7 +652,7 @@
       ],
       "data_verification_status": "VERIFIED_EXCHANGE_FILING",
       "duplicate_group_id": "DUP-20261230-D2A3593F",
-      "last_updated": "2026-12-30T02:11:17+05:30"
+      "last_updated": "2026-12-30T05:23:50+05:30"
     },
     {
       "event_id": "MITS-EVT-20261230-NDLVENTURE-321E78F0",
@@ -680,7 +680,7 @@
       "impact_classification": "GOVERNANCE ALERT",
       "event_date": "2026-12-30",
       "published_at": "2026-12-30T00:16:21+05:30",
-      "collected_at": "2026-12-30T02:11:15+05:30",
+      "collected_at": "2026-12-30T05:23:48+05:30",
       "source_name": "BSE Corporate Announcements",
       "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/bb25e62b-9425-466a-a52b-76ca12c3bf4a.pdf",
       "alternate_sources": [
@@ -738,7 +738,7 @@
       ],
       "data_verification_status": "VERIFIED_EXCHANGE_FILING",
       "duplicate_group_id": "DUP-20261230-321E78F0",
-      "last_updated": "2026-12-30T02:11:17+05:30"
+      "last_updated": "2026-12-30T05:23:50+05:30"
     },
     {
       "event_id": "MITS-EVT-20261230-NDLVENTURE-7920285C",
@@ -766,7 +766,7 @@
       "impact_classification": "INFORMATIONAL",
       "event_date": "2026-12-30",
       "published_at": "2026-12-30T00:11:54+05:30",
-      "collected_at": "2026-12-30T02:11:16+05:30",
+      "collected_at": "2026-12-30T05:23:49+05:30",
       "source_name": "NSE RSS Feeds",
       "source_url": "https://nsearchives.nseindia.in/corporate/HINDUJAVEN_30122026001140_OUTCOMEOFBOARDMEETINGocr.pdf",
       "alternate_sources": [
@@ -819,7 +819,7 @@
       ],
       "data_verification_status": "VERIFIED_EXCHANGE_FILING",
       "duplicate_group_id": "DUP-20261230-7920285C",
-      "last_updated": "2026-12-30T02:11:17+05:30"
+      "last_updated": "2026-12-30T05:23:50+05:30"
     },
     {
       "event_id": "MITS-EVT-20261230-NDLVENTURE-366E5DB9",
@@ -847,7 +847,7 @@
       "impact_classification": "INFORMATIONAL",
       "event_date": "2026-12-30",
       "published_at": "2026-12-30T00:09:35+05:30",
-      "collected_at": "2026-12-30T02:11:15+05:30",
+      "collected_at": "2026-12-30T05:23:48+05:30",
       "source_name": "BSE Corporate Announcements",
       "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/1eb4e2ee-a007-40c4-a440-19f97dc2b86d.pdf",
       "alternate_sources": [
@@ -900,7 +900,7 @@
       ],
       "data_verification_status": "VERIFIED_EXCHANGE_FILING",
       "duplicate_group_id": "DUP-20261230-366E5DB9",
-      "last_updated": "2026-12-30T02:11:17+05:30"
+      "last_updated": "2026-12-30T05:23:50+05:30"
     }
   ]
 }
