@@ -2,8 +2,8 @@
   "schema_version": "1.0.0",
   "dataset_mode": "LIVE",
   "notice": "LIVE PRODUCTION DATASET — Collected from verified official exchange/regulator feeds. Rule-based classifications are informational only and NOT investment advice.",
-  "generated_at": "2026-12-29T04:47:01+05:30",
-  "last_data_refresh_at": "2026-12-29T04:47:01+05:30",
+  "generated_at": "2026-12-29T07:33:15+05:30",
+  "last_data_refresh_at": "2026-12-29T07:33:15+05:30",
   "active_reference_date": "2026-12-29",
   "events": [
     {
@@ -32,7 +32,7 @@
       "impact_classification": "INFORMATIONAL",
       "event_date": "2026-12-29",
       "published_at": "2026-12-29T02:45:01+05:30",
-      "collected_at": "2026-12-29T04:46:58+05:30",
+      "collected_at": "2026-12-29T07:33:12+05:30",
       "source_name": "BSE Corporate Announcements",
       "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/006492a2-c7ce-40d0-a0ae-30ec2e0973fb.pdf",
       "alternate_sources": [
@@ -85,7 +85,7 @@
       ],
       "data_verification_status": "VERIFIED_EXCHANGE_FILING",
       "duplicate_group_id": "DUP-20261229-B05A9988",
-      "last_updated": "2026-12-29T04:47:01+05:30"
+      "last_updated": "2026-12-29T07:33:15+05:30"
     },
     {
       "event_id": "MITS-EVT-20261229-KELLTONTEC-AAC01B2E",
@@ -113,7 +113,7 @@
       "impact_classification": "INFORMATIONAL",
       "event_date": "2026-12-29",
       "published_at": "2026-12-29T02:41:11+05:30",
-      "collected_at": "2026-12-29T04:46:59+05:30",
+      "collected_at": "2026-12-29T07:33:14+05:30",
       "source_name": "NSE RSS Feeds",
       "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/CLOSURE_TRADING_WINDOW_13507_WebXMLFile_20261229_024110557.xml",
       "alternate_sources": [
@@ -166,7 +166,7 @@
       ],
       "data_verification_status": "VERIFIED_EXCHANGE_FILING",
       "duplicate_group_id": "DUP-20261229-AAC01B2E",
-      "last_updated": "2026-12-29T04:47:01+05:30"
+      "last_updated": "2026-12-29T07:33:15+05:30"
     },
     {
       "event_id": "MITS-EVT-20261229-KELLTONTEC-82106E55",
@@ -194,7 +194,7 @@
       "impact_classification": "INFORMATIONAL",
       "event_date": "2026-12-29",
       "published_at": "2026-12-29T02:38:51+05:30",
-      "collected_at": "2026-12-29T04:46:59+05:30",
+      "collected_at": "2026-12-29T07:33:14+05:30",
       "source_name": "NSE RSS Feeds",
       "source_url": "https://nsearchives.nseindia.in/corporate/KELLTONTEC_29122026023832_KTSL_Q2_TW_Dec26_.pdf",
       "alternate_sources": [
@@ -247,7 +247,7 @@
       ],
       "data_verification_status": "VERIFIED_EXCHANGE_FILING",
       "duplicate_group_id": "DUP-20261229-82106E55",
-      "last_updated": "2026-12-29T04:47:01+05:30"
+      "last_updated": "2026-12-29T07:33:15+05:30"
     },
     {
       "event_id": "MITS-EVT-20261229-531330-00A9BFAB",
@@ -275,7 +275,7 @@
       "impact_classification": "INFORMATIONAL",
       "event_date": "2026-12-29",
       "published_at": "2026-12-29T01:35:13+05:30",
-      "collected_at": "2026-12-29T04:46:58+05:30",
+      "collected_at": "2026-12-29T07:33:12+05:30",
       "source_name": "BSE Corporate Announcements",
       "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/e7ce1d27-68bd-462f-942c-1764d6d33692.pdf",
       "alternate_sources": [
@@ -329,7 +329,7 @@
       ],
       "data_verification_status": "PARTIAL_DATA_NOT_VERIFIED",
       "duplicate_group_id": "DUP-20261229-00A9BFAB",
-      "last_updated": "2026-12-29T04:47:01+05:30"
+      "last_updated": "2026-12-29T07:33:15+05:30"
     },
     {
       "event_id": "MITS-EVT-20261229-NAUKRI-239FD8A2",
@@ -357,7 +357,7 @@
       "impact_classification": "INFORMATIONAL",
       "event_date": "2026-12-29",
       "published_at": "2026-12-29T00:04:06+05:30",
-      "collected_at": "2026-12-29T04:46:58+05:30",
+      "collected_at": "2026-12-29T07:33:12+05:30",
       "source_name": "BSE Corporate Announcements",
       "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/fb886b14-f9ae-4ac7-9cb0-95c4549223f4.pdf",
       "alternate_sources": [
@@ -416,7 +416,7 @@
       ],
       "data_verification_status": "VERIFIED_EXCHANGE_FILING",
       "duplicate_group_id": "DUP-20261229-239FD8A2",
-      "last_updated": "2026-12-29T04:47:01+05:30"
+      "last_updated": "2026-12-29T07:33:15+05:30"
     },
     {
       "event_id": "MITS-EVT-20261228-PIGL-BCC43056",
