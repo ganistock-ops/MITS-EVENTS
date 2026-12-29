@@ -1,27 +1,27 @@
 {
   "schema_version": "1.0.0",
   "dataset_mode": "LIVE",
-  "last_updated": "2026-12-29T07:33:15+05:30",
-  "active_reference_date": "2026-12-29",
+  "last_updated": "2026-12-30T02:11:17+05:30",
+  "active_reference_date": "2026-12-30",
   "rolling_window_totals": {
     "total_events": 250,
     "high_attention": 7,
-    "important": 7,
+    "important": 8,
     "positive_candidates": 0,
     "negative_risks": 1,
     "dilution_checks": 5,
-    "governance_alerts": 1,
+    "governance_alerts": 2,
     "shareholder_events": 0,
     "by_priority": {
-      "LOW PRIORITY": 197,
+      "LOW PRIORITY": 196,
+      "IMPORTANT": 8,
       "MODERATE": 39,
-      "IMPORTANT": 7,
       "HIGH ATTENTION": 7
     },
     "by_impact": {
-      "INFORMATIONAL": 237,
+      "INFORMATIONAL": 236,
+      "GOVERNANCE ALERT": 2,
       "DILUTION CHECK": 5,
-      "GOVERNANCE ALERT": 1,
       "MIXED IMPACT": 6,
       "NEGATIVE RISK": 1
     },
@@ -44,6 +44,39 @@
     ]
   },
   "summaries_by_date": {
+    "2026-12-30": {
+      "total_events": 11,
+      "high_attention": 0,
+      "important": 1,
+      "positive_candidates": 0,
+      "negative_risks": 0,
+      "dilution_checks": 0,
+      "governance_alerts": 1,
+      "shareholder_events": 0,
+      "by_priority": {
+        "LOW PRIORITY": 10,
+        "IMPORTANT": 1
+      },
+      "by_impact": {
+        "INFORMATIONAL": 10,
+        "GOVERNANCE ALERT": 1
+      },
+      "by_sector": {
+        "Others": 11
+      },
+      "top_important_event_ids": [
+        "MITS-EVT-20261230-NDLVENTURE-321E78F0",
+        "MITS-EVT-20261230-NDLVENTURE-994917CB",
+        "MITS-EVT-20261230-NDLVENTURE-3DF29991",
+        "MITS-EVT-20261230-NDLVENTURE-4FB3E342",
+        "MITS-EVT-20261230-NDLVENTURE-CC7A4BBF",
+        "MITS-EVT-20261230-NDLVENTURE-60275B72",
+        "MITS-EVT-20261230-NDLVENTURE-027158F1",
+        "MITS-EVT-20261230-NDLVENTURE-DCBD5829",
+        "MITS-EVT-20261230-NDLVENTURE-D2A3593F",
+        "MITS-EVT-20261230-NDLVENTURE-7920285C"
+      ]
+    },
     "2026-12-29": {
       "total_events": 5,
       "high_attention": 0,

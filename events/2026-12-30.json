@@ -1,0 +1,906 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_mode": "LIVE",
+  "notice": "LIVE PRODUCTION DATASET — Collected from verified official exchange/regulator feeds. Rule-based classifications are informational only and NOT investment advice.",
+  "generated_at": "2026-12-30T02:11:17+05:30",
+  "last_data_refresh_at": "2026-12-30T02:11:17+05:30",
+  "active_reference_date": "2026-12-30",
+  "events": [
+    {
+      "event_id": "MITS-EVT-20261230-NDLVENTURE-994917CB",
+      "is_demo": false,
+      "company_name": "NDL Ventures Limited",
+      "symbol": "NDLVENTURE",
+      "bse_code": null,
+      "isin": "INE353A01023",
+      "mapping_status": "VERIFIED_NSE_MASTER",
+      "exchange": "NSE",
+      "sector": "Others",
+      "company_profile": {
+        "industry": "NSE RSS Disclosure",
+        "market_cap_tier": "DATA NOT VERIFIED",
+        "listing_exchange": "NSE"
+      },
+      "headline": "Regarding Appointment of K Sridharan as Non- Executive Independent Director of the company w.e.f. December 29, 2026.",
+      "original_announcement": "NDL Ventures Limited has informed the Exchange regarding Appointment of K Sridharan as Non- Executive Independent Director of the company w.e.f. December 29, 2026. |SUBJECT: Appointment",
+      "summary": "NDL Ventures Limited — Other Important Announcements disclosure collected from NSE RSS Feeds.",
+      "event_category": "Other Important Announcements",
+      "classification_confidence": "NEEDS_REVIEW",
+      "needs_review": true,
+      "priority": "LOW PRIORITY",
+      "priority_score": 28,
+      "impact_classification": "INFORMATIONAL",
+      "event_date": "2026-12-30",
+      "published_at": "2026-12-30T01:57:56+05:30",
+      "collected_at": "2026-12-30T02:11:16+05:30",
+      "source_name": "NSE RSS Feeds",
+      "source_url": "https://nsearchives.nseindia.in/corporate/HINDUJAVEN_30122026014908_OUTCOMEOFBOARDMEETINGocr.pdf",
+      "alternate_sources": [
+        {
+          "exchange": "NSE",
+          "source_name": "NSE RSS Feeds",
+          "source_url": "https://nsearchives.nseindia.in/corporate/HINDUJAVEN_30122026014908_OUTCOMEOFBOARDMEETINGocr.pdf",
+          "published_at": "2026-12-30T01:57:56+05:30"
+        }
+      ],
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "DATA NOT VERIFIED",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "DATA NOT VERIFIED",
+        "promoter_holding_change": "DATA NOT VERIFIED",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "DATA NOT VERIFIED",
+        "counterparty": "DATA NOT VERIFIED",
+        "extracted_points": [
+          "Source: NSE RSS Feeds (NSE)",
+          "Original disclosure category: NSE RSS Disclosure / Online Announcements"
+        ]
+      },
+      "high_priority_rationale": [
+        "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns."
+      ],
+      "interpretation": {
+        "methodology": "General Materiality Screen v1.0",
+        "rule_inputs": [
+          {
+            "label": "Classification Confidence",
+            "value": "NEEDS_REVIEW",
+            "status": "VERIFIED"
+          }
+        ],
+        "rule_notes": "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns.",
+        "what_to_monitor": [
+          "Verify attached filing PDF if further operational details are required."
+        ]
+      },
+      "positive_factors": [
+        "Formal exchange/regulator transparency preserved with direct source link."
+      ],
+      "risk_factors": [
+        "Full quantitative context should be verified directly in the attached source PDF."
+      ],
+      "unverified_fields": [
+        "Verified company-to-sector classification"
+      ],
+      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
+      "duplicate_group_id": "DUP-20261230-994917CB",
+      "last_updated": "2026-12-30T02:11:17+05:30"
+    },
+    {
+      "event_id": "MITS-EVT-20261230-NDLVENTURE-3DF29991",
+      "is_demo": false,
+      "company_name": "NDL Ventures Limited",
+      "symbol": "NDLVENTURE",
+      "bse_code": null,
+      "isin": "INE353A01023",
+      "mapping_status": "VERIFIED_NSE_MASTER",
+      "exchange": "NSE",
+      "sector": "Others",
+      "company_profile": {
+        "industry": "NSE RSS Disclosure",
+        "market_cap_tier": "DATA NOT VERIFIED",
+        "listing_exchange": "NSE"
+      },
+      "headline": "Regarding Resignation of Mr Sudhanshu Tripathi as Chairman of the company w.e.f. December 29, 2026.",
+      "original_announcement": "NDL Ventures Limited has informed the Exchange regarding Resignation of Mr Sudhanshu Tripathi as Chairman of the company w.e.f. December 29, 2026. |SUBJECT: Resignation",
+      "summary": "NDL Ventures Limited — Other Important Announcements disclosure collected from NSE RSS Feeds.",
+      "event_category": "Other Important Announcements",
+      "classification_confidence": "NEEDS_REVIEW",
+      "needs_review": true,
+      "priority": "LOW PRIORITY",
+      "priority_score": 28,
+      "impact_classification": "INFORMATIONAL",
+      "event_date": "2026-12-30",
+      "published_at": "2026-12-30T01:57:56+05:30",
+      "collected_at": "2026-12-30T02:11:16+05:30",
+      "source_name": "NSE RSS Feeds",
+      "source_url": "https://nsearchives.nseindia.in/corporate/HINDUJAVEN_30122026015432_OUTCOMEOFBOARDMEETINGocr.pdf",
+      "alternate_sources": [
+        {
+          "exchange": "NSE",
+          "source_name": "NSE RSS Feeds",
+          "source_url": "https://nsearchives.nseindia.in/corporate/HINDUJAVEN_30122026015432_OUTCOMEOFBOARDMEETINGocr.pdf",
+          "published_at": "2026-12-30T01:57:56+05:30"
+        }
+      ],
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "DATA NOT VERIFIED",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "DATA NOT VERIFIED",
+        "promoter_holding_change": "DATA NOT VERIFIED",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "DATA NOT VERIFIED",
+        "counterparty": "DATA NOT VERIFIED",
+        "extracted_points": [
+          "Source: NSE RSS Feeds (NSE)",
+          "Original disclosure category: NSE RSS Disclosure / Online Announcements"
+        ]
+      },
+      "high_priority_rationale": [
+        "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns."
+      ],
+      "interpretation": {
+        "methodology": "General Materiality Screen v1.0",
+        "rule_inputs": [
+          {
+            "label": "Classification Confidence",
+            "value": "NEEDS_REVIEW",
+            "status": "VERIFIED"
+          }
+        ],
+        "rule_notes": "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns.",
+        "what_to_monitor": [
+          "Verify attached filing PDF if further operational details are required."
+        ]
+      },
+      "positive_factors": [
+        "Formal exchange/regulator transparency preserved with direct source link."
+      ],
+      "risk_factors": [
+        "Full quantitative context should be verified directly in the attached source PDF."
+      ],
+      "unverified_fields": [
+        "Verified company-to-sector classification"
+      ],
+      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
+      "duplicate_group_id": "DUP-20261230-3DF29991",
+      "last_updated": "2026-12-30T02:11:17+05:30"
+    },
+    {
+      "event_id": "MITS-EVT-20261230-NDLVENTURE-4FB3E342",
+      "is_demo": false,
+      "company_name": "NDL Ventures Limited",
+      "symbol": "NDLVENTURE",
+      "bse_code": null,
+      "isin": "INE353A01023",
+      "mapping_status": "VERIFIED_NSE_MASTER",
+      "exchange": "NSE",
+      "sector": "Others",
+      "company_profile": {
+        "industry": "NSE RSS Disclosure",
+        "market_cap_tier": "DATA NOT VERIFIED",
+        "listing_exchange": "NSE"
+      },
+      "headline": "Regarding Appointment of Mr Manju Agarwal as Non- Executive Independent Director of the company w.e.f. December 29, 2026.",
+      "original_announcement": "NDL Ventures Limited has informed the Exchange regarding Appointment of Mr Manju Agarwal as Non- Executive Independent Director of the company w.e.f. December 29, 2026. |SUBJECT: Appointment",
+      "summary": "NDL Ventures Limited — Other Important Announcements disclosure collected from NSE RSS Feeds.",
+      "event_category": "Other Important Announcements",
+      "classification_confidence": "NEEDS_REVIEW",
+      "needs_review": true,
+      "priority": "LOW PRIORITY",
+      "priority_score": 28,
+      "impact_classification": "INFORMATIONAL",
+      "event_date": "2026-12-30",
+      "published_at": "2026-12-30T01:57:56+05:30",
+      "collected_at": "2026-12-30T02:11:16+05:30",
+      "source_name": "NSE RSS Feeds",
+      "source_url": "https://nsearchives.nseindia.in/corporate/HINDUJAVEN_30122026015111_OUTCOMEOFBOARDMEETINGocr.pdf",
+      "alternate_sources": [
+        {
+          "exchange": "NSE",
+          "source_name": "NSE RSS Feeds",
+          "source_url": "https://nsearchives.nseindia.in/corporate/HINDUJAVEN_30122026015111_OUTCOMEOFBOARDMEETINGocr.pdf",
+          "published_at": "2026-12-30T01:57:56+05:30"
+        }
+      ],
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "DATA NOT VERIFIED",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "DATA NOT VERIFIED",
+        "promoter_holding_change": "DATA NOT VERIFIED",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "DATA NOT VERIFIED",
+        "counterparty": "DATA NOT VERIFIED",
+        "extracted_points": [
+          "Source: NSE RSS Feeds (NSE)",
+          "Original disclosure category: NSE RSS Disclosure / Online Announcements"
+        ]
+      },
+      "high_priority_rationale": [
+        "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns."
+      ],
+      "interpretation": {
+        "methodology": "General Materiality Screen v1.0",
+        "rule_inputs": [
+          {
+            "label": "Classification Confidence",
+            "value": "NEEDS_REVIEW",
+            "status": "VERIFIED"
+          }
+        ],
+        "rule_notes": "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns.",
+        "what_to_monitor": [
+          "Verify attached filing PDF if further operational details are required."
+        ]
+      },
+      "positive_factors": [
+        "Formal exchange/regulator transparency preserved with direct source link."
+      ],
+      "risk_factors": [
+        "Full quantitative context should be verified directly in the attached source PDF."
+      ],
+      "unverified_fields": [
+        "Verified company-to-sector classification"
+      ],
+      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
+      "duplicate_group_id": "DUP-20261230-4FB3E342",
+      "last_updated": "2026-12-30T02:11:17+05:30"
+    },
+    {
+      "event_id": "MITS-EVT-20261230-NDLVENTURE-CC7A4BBF",
+      "is_demo": false,
+      "company_name": "NDL Ventures Limited",
+      "symbol": "NDLVENTURE",
+      "bse_code": null,
+      "isin": "INE353A01023",
+      "mapping_status": "VERIFIED_NSE_MASTER",
+      "exchange": "NSE",
+      "sector": "Others",
+      "company_profile": {
+        "industry": "NSE RSS Disclosure",
+        "market_cap_tier": "DATA NOT VERIFIED",
+        "listing_exchange": "NSE"
+      },
+      "headline": "Regarding Appointment of Mr Dheeraj Gopichand Hinduja as Non- Executive Director of the company w.e.f. December 29, 2026.",
+      "original_announcement": "NDL Ventures Limited has informed the Exchange regarding Appointment of Mr Dheeraj Gopichand Hinduja as Non- Executive Director of the company w.e.f. December 29, 2026. |SUBJECT: Appointment",
+      "summary": "NDL Ventures Limited — Other Important Announcements disclosure collected from NSE RSS Feeds.",
+      "event_category": "Other Important Announcements",
+      "classification_confidence": "NEEDS_REVIEW",
+      "needs_review": true,
+      "priority": "LOW PRIORITY",
+      "priority_score": 28,
+      "impact_classification": "INFORMATIONAL",
+      "event_date": "2026-12-30",
+      "published_at": "2026-12-30T01:57:56+05:30",
+      "collected_at": "2026-12-30T02:11:16+05:30",
+      "source_name": "NSE RSS Feeds",
+      "source_url": "https://nsearchives.nseindia.in/corporate/HINDUJAVEN_30122026014744_OUTCOMEOFBOARDMEETINGocr.pdf",
+      "alternate_sources": [
+        {
+          "exchange": "NSE",
+          "source_name": "NSE RSS Feeds",
+          "source_url": "https://nsearchives.nseindia.in/corporate/HINDUJAVEN_30122026014744_OUTCOMEOFBOARDMEETINGocr.pdf",
+          "published_at": "2026-12-30T01:57:56+05:30"
+        }
+      ],
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "DATA NOT VERIFIED",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "DATA NOT VERIFIED",
+        "promoter_holding_change": "DATA NOT VERIFIED",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "DATA NOT VERIFIED",
+        "counterparty": "DATA NOT VERIFIED",
+        "extracted_points": [
+          "Source: NSE RSS Feeds (NSE)",
+          "Original disclosure category: NSE RSS Disclosure / Online Announcements"
+        ]
+      },
+      "high_priority_rationale": [
+        "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns."
+      ],
+      "interpretation": {
+        "methodology": "General Materiality Screen v1.0",
+        "rule_inputs": [
+          {
+            "label": "Classification Confidence",
+            "value": "NEEDS_REVIEW",
+            "status": "VERIFIED"
+          }
+        ],
+        "rule_notes": "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns.",
+        "what_to_monitor": [
+          "Verify attached filing PDF if further operational details are required."
+        ]
+      },
+      "positive_factors": [
+        "Formal exchange/regulator transparency preserved with direct source link."
+      ],
+      "risk_factors": [
+        "Full quantitative context should be verified directly in the attached source PDF."
+      ],
+      "unverified_fields": [
+        "Verified company-to-sector classification"
+      ],
+      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
+      "duplicate_group_id": "DUP-20261230-CC7A4BBF",
+      "last_updated": "2026-12-30T02:11:17+05:30"
+    },
+    {
+      "event_id": "MITS-EVT-20261230-NDLVENTURE-60275B72",
+      "is_demo": false,
+      "company_name": "NDL Ventures Limited",
+      "symbol": "NDLVENTURE",
+      "bse_code": null,
+      "isin": "INE353A01023",
+      "mapping_status": "VERIFIED_NSE_MASTER",
+      "exchange": "NSE",
+      "sector": "Others",
+      "company_profile": {
+        "industry": "NSE RSS Disclosure",
+        "market_cap_tier": "DATA NOT VERIFIED",
+        "listing_exchange": "NSE"
+      },
+      "headline": "Regarding Resignation of Ms Vandana Jaisingh as Non- Executive Independent Director of the company w.e.f. December 29, 2026.",
+      "original_announcement": "NDL Ventures Limited has informed the Exchange regarding Resignation of Ms Vandana Jaisingh as Non- Executive Independent Director of the company w.e.f. December 29, 2026. |SUBJECT: Resignation",
+      "summary": "NDL Ventures Limited — Other Important Announcements disclosure collected from NSE RSS Feeds.",
+      "event_category": "Other Important Announcements",
+      "classification_confidence": "NEEDS_REVIEW",
+      "needs_review": true,
+      "priority": "LOW PRIORITY",
+      "priority_score": 28,
+      "impact_classification": "INFORMATIONAL",
+      "event_date": "2026-12-30",
+      "published_at": "2026-12-30T01:57:56+05:30",
+      "collected_at": "2026-12-30T02:11:16+05:30",
+      "source_name": "NSE RSS Feeds",
+      "source_url": "https://nsearchives.nseindia.in/corporate/HINDUJAVEN_30122026015734_OUTCOMEOFBOARDMEETINGocr.pdf",
+      "alternate_sources": [
+        {
+          "exchange": "NSE",
+          "source_name": "NSE RSS Feeds",
+          "source_url": "https://nsearchives.nseindia.in/corporate/HINDUJAVEN_30122026015734_OUTCOMEOFBOARDMEETINGocr.pdf",
+          "published_at": "2026-12-30T01:57:56+05:30"
+        }
+      ],
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "DATA NOT VERIFIED",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "DATA NOT VERIFIED",
+        "promoter_holding_change": "DATA NOT VERIFIED",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "DATA NOT VERIFIED",
+        "counterparty": "DATA NOT VERIFIED",
+        "extracted_points": [
+          "Source: NSE RSS Feeds (NSE)",
+          "Original disclosure category: NSE RSS Disclosure / Online Announcements"
+        ]
+      },
+      "high_priority_rationale": [
+        "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns."
+      ],
+      "interpretation": {
+        "methodology": "General Materiality Screen v1.0",
+        "rule_inputs": [
+          {
+            "label": "Classification Confidence",
+            "value": "NEEDS_REVIEW",
+            "status": "VERIFIED"
+          }
+        ],
+        "rule_notes": "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns.",
+        "what_to_monitor": [
+          "Verify attached filing PDF if further operational details are required."
+        ]
+      },
+      "positive_factors": [
+        "Formal exchange/regulator transparency preserved with direct source link."
+      ],
+      "risk_factors": [
+        "Full quantitative context should be verified directly in the attached source PDF."
+      ],
+      "unverified_fields": [
+        "Verified company-to-sector classification"
+      ],
+      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
+      "duplicate_group_id": "DUP-20261230-60275B72",
+      "last_updated": "2026-12-30T02:11:17+05:30"
+    },
+    {
+      "event_id": "MITS-EVT-20261230-NDLVENTURE-027158F1",
+      "is_demo": false,
+      "company_name": "NDL Ventures Limited",
+      "symbol": "NDLVENTURE",
+      "bse_code": null,
+      "isin": "INE353A01023",
+      "mapping_status": "VERIFIED_NSE_MASTER",
+      "exchange": "NSE",
+      "sector": "Others",
+      "company_profile": {
+        "industry": "NSE RSS Disclosure",
+        "market_cap_tier": "DATA NOT VERIFIED",
+        "listing_exchange": "NSE"
+      },
+      "headline": "Regarding Resignation of Mr Debabrata Sarkar as Non- Executive Independent Director of the company w.e.f. December 29, 2026.",
+      "original_announcement": "NDL Ventures Limited has informed the Exchange regarding Resignation of Mr Debabrata Sarkar as Non- Executive Independent Director of the company w.e.f. December 29, 2026. |SUBJECT: Resignation",
+      "summary": "NDL Ventures Limited — Other Important Announcements disclosure collected from NSE RSS Feeds.",
+      "event_category": "Other Important Announcements",
+      "classification_confidence": "NEEDS_REVIEW",
+      "needs_review": true,
+      "priority": "LOW PRIORITY",
+      "priority_score": 28,
+      "impact_classification": "INFORMATIONAL",
+      "event_date": "2026-12-30",
+      "published_at": "2026-12-30T01:57:56+05:30",
+      "collected_at": "2026-12-30T02:11:16+05:30",
+      "source_name": "NSE RSS Feeds",
+      "source_url": "https://nsearchives.nseindia.in/corporate/HINDUJAVEN_30122026015623_OUTCOMEOFBOARDMEETINGocr.pdf",
+      "alternate_sources": [
+        {
+          "exchange": "NSE",
+          "source_name": "NSE RSS Feeds",
+          "source_url": "https://nsearchives.nseindia.in/corporate/HINDUJAVEN_30122026015623_OUTCOMEOFBOARDMEETINGocr.pdf",
+          "published_at": "2026-12-30T01:57:56+05:30"
+        }
+      ],
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "DATA NOT VERIFIED",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "DATA NOT VERIFIED",
+        "promoter_holding_change": "DATA NOT VERIFIED",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "DATA NOT VERIFIED",
+        "counterparty": "DATA NOT VERIFIED",
+        "extracted_points": [
+          "Source: NSE RSS Feeds (NSE)",
+          "Original disclosure category: NSE RSS Disclosure / Online Announcements"
+        ]
+      },
+      "high_priority_rationale": [
+        "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns."
+      ],
+      "interpretation": {
+        "methodology": "General Materiality Screen v1.0",
+        "rule_inputs": [
+          {
+            "label": "Classification Confidence",
+            "value": "NEEDS_REVIEW",
+            "status": "VERIFIED"
+          }
+        ],
+        "rule_notes": "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns.",
+        "what_to_monitor": [
+          "Verify attached filing PDF if further operational details are required."
+        ]
+      },
+      "positive_factors": [
+        "Formal exchange/regulator transparency preserved with direct source link."
+      ],
+      "risk_factors": [
+        "Full quantitative context should be verified directly in the attached source PDF."
+      ],
+      "unverified_fields": [
+        "Verified company-to-sector classification"
+      ],
+      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
+      "duplicate_group_id": "DUP-20261230-027158F1",
+      "last_updated": "2026-12-30T02:11:17+05:30"
+    },
+    {
+      "event_id": "MITS-EVT-20261230-NDLVENTURE-DCBD5829",
+      "is_demo": false,
+      "company_name": "NDL Ventures Limited",
+      "symbol": "NDLVENTURE",
+      "bse_code": null,
+      "isin": "INE353A01023",
+      "mapping_status": "VERIFIED_NSE_MASTER",
+      "exchange": "NSE",
+      "sector": "Others",
+      "company_profile": {
+        "industry": "NSE RSS Disclosure",
+        "market_cap_tier": "DATA NOT VERIFIED",
+        "listing_exchange": "NSE"
+      },
+      "headline": "Regarding Appointment of Mr Kidambi Balaji as Non- Executive Director of the company w.e.f. December 29, 2026.",
+      "original_announcement": "NDL Ventures Limited has informed the Exchange regarding Appointment of Mr Kidambi Balaji as Non- Executive Director of the company w.e.f. December 29, 2026. |SUBJECT: Appointment",
+      "summary": "NDL Ventures Limited — Other Important Announcements disclosure collected from NSE RSS Feeds.",
+      "event_category": "Other Important Announcements",
+      "classification_confidence": "NEEDS_REVIEW",
+      "needs_review": true,
+      "priority": "LOW PRIORITY",
+      "priority_score": 28,
+      "impact_classification": "INFORMATIONAL",
+      "event_date": "2026-12-30",
+      "published_at": "2026-12-30T01:57:56+05:30",
+      "collected_at": "2026-12-30T02:11:16+05:30",
+      "source_name": "NSE RSS Feeds",
+      "source_url": "https://nsearchives.nseindia.in/corporate/HINDUJAVEN_30122026015229_OUTCOMEOFBOARDMEETINGocr.pdf",
+      "alternate_sources": [
+        {
+          "exchange": "NSE",
+          "source_name": "NSE RSS Feeds",
+          "source_url": "https://nsearchives.nseindia.in/corporate/HINDUJAVEN_30122026015229_OUTCOMEOFBOARDMEETINGocr.pdf",
+          "published_at": "2026-12-30T01:57:56+05:30"
+        }
+      ],
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "DATA NOT VERIFIED",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "DATA NOT VERIFIED",
+        "promoter_holding_change": "DATA NOT VERIFIED",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "DATA NOT VERIFIED",
+        "counterparty": "DATA NOT VERIFIED",
+        "extracted_points": [
+          "Source: NSE RSS Feeds (NSE)",
+          "Original disclosure category: NSE RSS Disclosure / Online Announcements"
+        ]
+      },
+      "high_priority_rationale": [
+        "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns."
+      ],
+      "interpretation": {
+        "methodology": "General Materiality Screen v1.0",
+        "rule_inputs": [
+          {
+            "label": "Classification Confidence",
+            "value": "NEEDS_REVIEW",
+            "status": "VERIFIED"
+          }
+        ],
+        "rule_notes": "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns.",
+        "what_to_monitor": [
+          "Verify attached filing PDF if further operational details are required."
+        ]
+      },
+      "positive_factors": [
+        "Formal exchange/regulator transparency preserved with direct source link."
+      ],
+      "risk_factors": [
+        "Full quantitative context should be verified directly in the attached source PDF."
+      ],
+      "unverified_fields": [
+        "Verified company-to-sector classification"
+      ],
+      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
+      "duplicate_group_id": "DUP-20261230-DCBD5829",
+      "last_updated": "2026-12-30T02:11:17+05:30"
+    },
+    {
+      "event_id": "MITS-EVT-20261230-NDLVENTURE-D2A3593F",
+      "is_demo": false,
+      "company_name": "NDL Ventures Limited",
+      "symbol": "NDLVENTURE",
+      "bse_code": "500189",
+      "isin": "INE353A01023",
+      "mapping_status": "VERIFIED_NSE_MASTER",
+      "exchange": "BSE",
+      "sector": "Others",
+      "company_profile": {
+        "industry": "Company Update",
+        "market_cap_tier": "DATA NOT VERIFIED",
+        "listing_exchange": "BSE"
+      },
+      "headline": "The Excahnge and Investors are hereby informed that Mr.Sudhanshu Tripathi has resigned as Chairman and Non Executive Director of the Company with effect from Closure of Business hours of ....",
+      "original_announcement": "NDL Ventures Ltd - 500189 - Announcement under Regulation 30 (LODR)-Resignation of Chairman | The Excahnge and Investors are hereby informed that Mr.Sudhanshu Tripathi has resigned as Chairman and Non Executive Director of the Company with effect from Closure of Business hours of .... | The Excahnge and Investors are hereby informed that Mr.Sudhanshu Tripathi has resigned as Chairman and Non Executive Director of the Company with effect from Closure of Business hours of December 29,2026",
+      "summary": "NDL Ventures Limited — Other Important Announcements disclosure collected from BSE Corporate Announcements.",
+      "event_category": "Other Important Announcements",
+      "classification_confidence": "NEEDS_REVIEW",
+      "needs_review": true,
+      "priority": "LOW PRIORITY",
+      "priority_score": 28,
+      "impact_classification": "INFORMATIONAL",
+      "event_date": "2026-12-30",
+      "published_at": "2026-12-30T00:19:31+05:30",
+      "collected_at": "2026-12-30T02:11:15+05:30",
+      "source_name": "BSE Corporate Announcements",
+      "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/134d5bec-10b8-4b1f-a2ad-ca019d066bde.pdf",
+      "alternate_sources": [
+        {
+          "exchange": "BSE",
+          "source_name": "BSE Corporate Announcements",
+          "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/134d5bec-10b8-4b1f-a2ad-ca019d066bde.pdf",
+          "published_at": "2026-12-30T00:19:31+05:30"
+        }
+      ],
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "DATA NOT VERIFIED",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "DATA NOT VERIFIED",
+        "promoter_holding_change": "DATA NOT VERIFIED",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "DATA NOT VERIFIED",
+        "counterparty": "DATA NOT VERIFIED",
+        "extracted_points": [
+          "Source: BSE Corporate Announcements (BSE)",
+          "Original disclosure category: Company Update / Resignation of Chairman"
+        ]
+      },
+      "high_priority_rationale": [
+        "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns."
+      ],
+      "interpretation": {
+        "methodology": "General Materiality Screen v1.0",
+        "rule_inputs": [
+          {
+            "label": "Classification Confidence",
+            "value": "NEEDS_REVIEW",
+            "status": "VERIFIED"
+          }
+        ],
+        "rule_notes": "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns.",
+        "what_to_monitor": [
+          "Verify attached filing PDF if further operational details are required."
+        ]
+      },
+      "positive_factors": [
+        "Formal exchange/regulator transparency preserved with direct source link."
+      ],
+      "risk_factors": [
+        "Full quantitative context should be verified directly in the attached source PDF."
+      ],
+      "unverified_fields": [
+        "Verified company-to-sector classification"
+      ],
+      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
+      "duplicate_group_id": "DUP-20261230-D2A3593F",
+      "last_updated": "2026-12-30T02:11:17+05:30"
+    },
+    {
+      "event_id": "MITS-EVT-20261230-NDLVENTURE-321E78F0",
+      "is_demo": false,
+      "company_name": "NDL Ventures Limited",
+      "symbol": "NDLVENTURE",
+      "bse_code": "500189",
+      "isin": "INE353A01023",
+      "mapping_status": "VERIFIED_NSE_MASTER",
+      "exchange": "BSE",
+      "sector": "Others",
+      "company_profile": {
+        "industry": "Company Update",
+        "market_cap_tier": "DATA NOT VERIFIED",
+        "listing_exchange": "BSE"
+      },
+      "headline": "The Exchange and Investors are hereby informed that Boards of Director of the company at thier meeting held today had approved appoitments and taken note of resignations as per letter attached",
+      "original_announcement": "NDL Ventures Ltd - 500189 - Announcement under Regulation 30 (LODR)-Change in Management | The Exchange and Investors are hereby informed that Boards of Director of the company at thier meeting held today had approved appoitments and taken note of resignations as per letter attached",
+      "summary": "NDL Ventures Limited — Management Changes disclosure collected from BSE Corporate Announcements.",
+      "event_category": "Management Changes",
+      "classification_confidence": "MEDIUM",
+      "needs_review": false,
+      "priority": "IMPORTANT",
+      "priority_score": 64,
+      "impact_classification": "GOVERNANCE ALERT",
+      "event_date": "2026-12-30",
+      "published_at": "2026-12-30T00:16:21+05:30",
+      "collected_at": "2026-12-30T02:11:15+05:30",
+      "source_name": "BSE Corporate Announcements",
+      "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/bb25e62b-9425-466a-a52b-76ca12c3bf4a.pdf",
+      "alternate_sources": [
+        {
+          "exchange": "BSE",
+          "source_name": "BSE Corporate Announcements",
+          "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/bb25e62b-9425-466a-a52b-76ca12c3bf4a.pdf",
+          "published_at": "2026-12-30T00:16:21+05:30"
+        }
+      ],
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "DATA NOT VERIFIED",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "DATA NOT VERIFIED",
+        "promoter_holding_change": "DATA NOT VERIFIED",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "DATA NOT VERIFIED",
+        "counterparty": "DATA NOT VERIFIED",
+        "extracted_points": [
+          "Source: BSE Corporate Announcements (BSE)",
+          "Original disclosure category: Company Update / Change in Management"
+        ]
+      },
+      "high_priority_rationale": [
+        "Key executive / director resignation requires continuity assessment."
+      ],
+      "interpretation": {
+        "methodology": "Governance & Regulatory Analysis v1.0",
+        "rule_inputs": [
+          {
+            "label": "Financial Exposure",
+            "value": "DATA NOT VERIFIED",
+            "status": "UNVERIFIED"
+          },
+          {
+            "label": "Regulatory / Legal Signal",
+            "value": "GOVERNANCE ALERT",
+            "status": "VERIFIED"
+          }
+        ],
+        "rule_notes": "Key executive / director resignation requires continuity assessment.",
+        "what_to_monitor": [
+          "Full exchange PDF attachment, statutory annexures, and management response."
+        ]
+      },
+      "positive_factors": [
+        "Formal exchange/regulator transparency preserved with direct source link."
+      ],
+      "risk_factors": [
+        "Full quantitative context should be verified directly in the attached source PDF."
+      ],
+      "unverified_fields": [
+        "Verified company-to-sector classification"
+      ],
+      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
+      "duplicate_group_id": "DUP-20261230-321E78F0",
+      "last_updated": "2026-12-30T02:11:17+05:30"
+    },
+    {
+      "event_id": "MITS-EVT-20261230-NDLVENTURE-7920285C",
+      "is_demo": false,
+      "company_name": "NDL Ventures Limited",
+      "symbol": "NDLVENTURE",
+      "bse_code": null,
+      "isin": "INE353A01023",
+      "mapping_status": "VERIFIED_NSE_MASTER",
+      "exchange": "NSE",
+      "sector": "Others",
+      "company_profile": {
+        "industry": "NSE RSS Disclosure",
+        "market_cap_tier": "DATA NOT VERIFIED",
+        "listing_exchange": "NSE"
+      },
+      "headline": "Regarding Outcome of Board Meeting held on December 29, 2026.",
+      "original_announcement": "NDL Ventures Limited has informed the Exchange regarding Outcome of Board Meeting held on December 29, 2026. |SUBJECT: Outcome of Board Meeting",
+      "summary": "NDL Ventures Limited — Other Important Announcements disclosure collected from NSE RSS Feeds.",
+      "event_category": "Other Important Announcements",
+      "classification_confidence": "NEEDS_REVIEW",
+      "needs_review": true,
+      "priority": "LOW PRIORITY",
+      "priority_score": 28,
+      "impact_classification": "INFORMATIONAL",
+      "event_date": "2026-12-30",
+      "published_at": "2026-12-30T00:11:54+05:30",
+      "collected_at": "2026-12-30T02:11:16+05:30",
+      "source_name": "NSE RSS Feeds",
+      "source_url": "https://nsearchives.nseindia.in/corporate/HINDUJAVEN_30122026001140_OUTCOMEOFBOARDMEETINGocr.pdf",
+      "alternate_sources": [
+        {
+          "exchange": "NSE",
+          "source_name": "NSE RSS Feeds",
+          "source_url": "https://nsearchives.nseindia.in/corporate/HINDUJAVEN_30122026001140_OUTCOMEOFBOARDMEETINGocr.pdf",
+          "published_at": "2026-12-30T00:11:54+05:30"
+        }
+      ],
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "DATA NOT VERIFIED",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "DATA NOT VERIFIED",
+        "promoter_holding_change": "DATA NOT VERIFIED",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "DATA NOT VERIFIED",
+        "counterparty": "DATA NOT VERIFIED",
+        "extracted_points": [
+          "Source: NSE RSS Feeds (NSE)",
+          "Original disclosure category: NSE RSS Disclosure / Online Announcements"
+        ]
+      },
+      "high_priority_rationale": [
+        "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns."
+      ],
+      "interpretation": {
+        "methodology": "General Materiality Screen v1.0",
+        "rule_inputs": [
+          {
+            "label": "Classification Confidence",
+            "value": "NEEDS_REVIEW",
+            "status": "VERIFIED"
+          }
+        ],
+        "rule_notes": "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns.",
+        "what_to_monitor": [
+          "Verify attached filing PDF if further operational details are required."
+        ]
+      },
+      "positive_factors": [
+        "Formal exchange/regulator transparency preserved with direct source link."
+      ],
+      "risk_factors": [
+        "Full quantitative context should be verified directly in the attached source PDF."
+      ],
+      "unverified_fields": [
+        "Verified company-to-sector classification"
+      ],
+      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
+      "duplicate_group_id": "DUP-20261230-7920285C",
+      "last_updated": "2026-12-30T02:11:17+05:30"
+    },
+    {
+      "event_id": "MITS-EVT-20261230-NDLVENTURE-366E5DB9",
+      "is_demo": false,
+      "company_name": "NDL Ventures Limited",
+      "symbol": "NDLVENTURE",
+      "bse_code": "500189",
+      "isin": "INE353A01023",
+      "mapping_status": "VERIFIED_NSE_MASTER",
+      "exchange": "BSE",
+      "sector": "Others",
+      "company_profile": {
+        "industry": "Others",
+        "market_cap_tier": "DATA NOT VERIFIED",
+        "listing_exchange": "BSE"
+      },
+      "headline": "The Board of Directors of the Company, at its meeting held on December 29, 2026, inter alia, considered and approved the business as per outcome letter attached",
+      "original_announcement": "NDL Ventures Ltd - 500189 - Board Meeting Outcome for Meeting Held On December 29,2026 For Considering Various Businesses | The Board of Directors of the Company, at its meeting held on December 29, 2026, inter alia, considered and approved the business as per outcome letter attached",
+      "summary": "NDL Ventures Limited — Other Important Announcements disclosure collected from BSE Corporate Announcements.",
+      "event_category": "Other Important Announcements",
+      "classification_confidence": "NEEDS_REVIEW",
+      "needs_review": true,
+      "priority": "LOW PRIORITY",
+      "priority_score": 28,
+      "impact_classification": "INFORMATIONAL",
+      "event_date": "2026-12-30",
+      "published_at": "2026-12-30T00:09:35+05:30",
+      "collected_at": "2026-12-30T02:11:15+05:30",
+      "source_name": "BSE Corporate Announcements",
+      "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/1eb4e2ee-a007-40c4-a440-19f97dc2b86d.pdf",
+      "alternate_sources": [
+        {
+          "exchange": "BSE",
+          "source_name": "BSE Corporate Announcements",
+          "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/1eb4e2ee-a007-40c4-a440-19f97dc2b86d.pdf",
+          "published_at": "2026-12-30T00:09:35+05:30"
+        }
+      ],
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "DATA NOT VERIFIED",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "DATA NOT VERIFIED",
+        "promoter_holding_change": "DATA NOT VERIFIED",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "DATA NOT VERIFIED",
+        "counterparty": "DATA NOT VERIFIED",
+        "extracted_points": [
+          "Source: BSE Corporate Announcements (BSE)",
+          "Original disclosure category: Others / Outcome without intimation"
+        ]
+      },
+      "high_priority_rationale": [
+        "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns."
+      ],
+      "interpretation": {
+        "methodology": "General Materiality Screen v1.0",
+        "rule_inputs": [
+          {
+            "label": "Classification Confidence",
+            "value": "NEEDS_REVIEW",
+            "status": "VERIFIED"
+          }
+        ],
+        "rule_notes": "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns.",
+        "what_to_monitor": [
+          "Verify attached filing PDF if further operational details are required."
+        ]
+      },
+      "positive_factors": [
+        "Formal exchange/regulator transparency preserved with direct source link."
+      ],
+      "risk_factors": [
+        "Full quantitative context should be verified directly in the attached source PDF."
+      ],
+      "unverified_fields": [
+        "Verified company-to-sector classification"
+      ],
+      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
+      "duplicate_group_id": "DUP-20261230-366E5DB9",
+      "last_updated": "2026-12-30T02:11:17+05:30"
+    }
+  ]
+}
