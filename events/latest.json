@@ -2,10 +2,512 @@
   "schema_version": "1.0.0",
   "dataset_mode": "LIVE",
   "notice": "LIVE PRODUCTION DATASET — Collected from verified official exchange/regulator feeds. Rule-based classifications are informational only and NOT investment advice.",
-  "generated_at": "2026-12-30T05:23:50+05:30",
-  "last_data_refresh_at": "2026-12-30T05:23:50+05:30",
-  "active_reference_date": "2026-12-30",
+  "generated_at": "2026-12-31T04:27:29+05:30",
+  "last_data_refresh_at": "2026-12-31T04:27:29+05:30",
+  "active_reference_date": "2026-12-31",
   "events": [
+    {
+      "event_id": "MITS-EVT-20261231-539428-F2A1B46A",
+      "is_demo": false,
+      "company_name": "Tejnaksh Healthcare Ltd",
+      "symbol": null,
+      "bse_code": "539428",
+      "isin": null,
+      "mapping_status": "BSE_SCRIP_ONLY",
+      "exchange": "BSE",
+      "sector": "Others",
+      "company_profile": {
+        "industry": "Insider Trading / SAST",
+        "market_cap_tier": "DATA NOT VERIFIED",
+        "listing_exchange": "BSE"
+      },
+      "headline": "Respected Sir/Madam, Please find attached letter for closure of trading intimation",
+      "original_announcement": "Tejnaksh Healthcare Ltd - 539428 - Closure of Trading Window | Respected Sir/Madam, Please find attached letter for closure of trading intimation",
+      "summary": "Tejnaksh Healthcare Ltd — Other Important Announcements disclosure collected from BSE Corporate Announcements.",
+      "event_category": "Other Important Announcements",
+      "classification_confidence": "NEEDS_REVIEW",
+      "needs_review": true,
+      "priority": "LOW PRIORITY",
+      "priority_score": 28,
+      "impact_classification": "INFORMATIONAL",
+      "event_date": "2026-12-31",
+      "published_at": "2026-12-31T00:46:37+05:30",
+      "collected_at": "2026-12-31T04:27:27+05:30",
+      "source_name": "BSE Corporate Announcements",
+      "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/ab6f1c24-a6a1-4567-b41b-a9b32241d1b7.pdf",
+      "alternate_sources": [
+        {
+          "exchange": "BSE",
+          "source_name": "BSE Corporate Announcements",
+          "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/ab6f1c24-a6a1-4567-b41b-a9b32241d1b7.pdf",
+          "published_at": "2026-12-31T00:46:37+05:30"
+        }
+      ],
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "DATA NOT VERIFIED",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "DATA NOT VERIFIED",
+        "promoter_holding_change": "DATA NOT VERIFIED",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "DATA NOT VERIFIED",
+        "counterparty": "DATA NOT VERIFIED",
+        "extracted_points": [
+          "Source: BSE Corporate Announcements (BSE)",
+          "Original disclosure category: Insider Trading / SAST / Closure of Trading Window"
+        ]
+      },
+      "high_priority_rationale": [
+        "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns."
+      ],
+      "interpretation": {
+        "methodology": "General Materiality Screen v1.0",
+        "rule_inputs": [
+          {
+            "label": "Classification Confidence",
+            "value": "NEEDS_REVIEW",
+            "status": "VERIFIED"
+          }
+        ],
+        "rule_notes": "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns.",
+        "what_to_monitor": [
+          "Verify attached filing PDF if further operational details are required."
+        ]
+      },
+      "positive_factors": [
+        "Formal exchange/regulator transparency preserved with direct source link."
+      ],
+      "risk_factors": [
+        "Full quantitative context should be verified directly in the attached source PDF."
+      ],
+      "unverified_fields": [
+        "Verified NSE trading symbol (BSE code or unmapped entity only)",
+        "Verified company-to-sector classification"
+      ],
+      "data_verification_status": "PARTIAL_DATA_NOT_VERIFIED",
+      "duplicate_group_id": "DUP-20261231-F2A1B46A",
+      "last_updated": "2026-12-31T04:27:29+05:30"
+    },
+    {
+      "event_id": "MITS-EVT-20261231-CTE-7463BFE1",
+      "is_demo": false,
+      "company_name": "Cambridge Technology Enterprises Limited",
+      "symbol": "CTE",
+      "bse_code": null,
+      "isin": "INE627H01017",
+      "mapping_status": "VERIFIED_NSE_MASTER",
+      "exchange": "NSE",
+      "sector": "Others",
+      "company_profile": {
+        "industry": "NSE RSS Disclosure",
+        "market_cap_tier": "DATA NOT VERIFIED",
+        "listing_exchange": "NSE"
+      },
+      "headline": "About Closure of Trading Window",
+      "original_announcement": "Cambridge Technology Enterprises Limited has informed the Exchange about Closure of Trading Window |SUBJECT: Trading Window-XBRL",
+      "summary": "Cambridge Technology Enterprises Limited — Other Important Announcements disclosure collected from NSE RSS Feeds.",
+      "event_category": "Other Important Announcements",
+      "classification_confidence": "NEEDS_REVIEW",
+      "needs_review": true,
+      "priority": "LOW PRIORITY",
+      "priority_score": 28,
+      "impact_classification": "INFORMATIONAL",
+      "event_date": "2026-12-31",
+      "published_at": "2026-12-31T00:15:11+05:30",
+      "collected_at": "2026-12-31T04:27:28+05:30",
+      "source_name": "NSE RSS Feeds",
+      "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/CLOSURE_TRADING_WINDOW_2522_WebXMLFile_20261231_001509958.xml",
+      "alternate_sources": [
+        {
+          "exchange": "NSE",
+          "source_name": "NSE RSS Feeds",
+          "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/CLOSURE_TRADING_WINDOW_2522_WebXMLFile_20261231_001509958.xml",
+          "published_at": "2026-12-31T00:15:11+05:30"
+        },
+        {
+          "exchange": "NSE",
+          "source_name": "NSE RSS Feeds",
+          "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/CLOSURE_TRADING_WINDOW_2522_WebXMLFile_20261231_001439879.xml",
+          "published_at": "2026-12-31T00:14:41+05:30"
+        },
+        {
+          "exchange": "NSE",
+          "source_name": "NSE RSS Feeds",
+          "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/CLOSURE_TRADING_WINDOW_2522_WebXMLFile_20261231_000735482.xml",
+          "published_at": "2026-12-31T00:07:37+05:30"
+        }
+      ],
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "DATA NOT VERIFIED",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "DATA NOT VERIFIED",
+        "promoter_holding_change": "DATA NOT VERIFIED",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "DATA NOT VERIFIED",
+        "counterparty": "DATA NOT VERIFIED",
+        "extracted_points": [
+          "Source: NSE RSS Feeds (NSE)",
+          "Original disclosure category: NSE RSS Disclosure / Online Announcements"
+        ]
+      },
+      "high_priority_rationale": [
+        "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns."
+      ],
+      "interpretation": {
+        "methodology": "General Materiality Screen v1.0",
+        "rule_inputs": [
+          {
+            "label": "Classification Confidence",
+            "value": "NEEDS_REVIEW",
+            "status": "VERIFIED"
+          }
+        ],
+        "rule_notes": "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns.",
+        "what_to_monitor": [
+          "Verify attached filing PDF if further operational details are required."
+        ]
+      },
+      "positive_factors": [
+        "Formal exchange/regulator transparency preserved with direct source link."
+      ],
+      "risk_factors": [
+        "Full quantitative context should be verified directly in the attached source PDF."
+      ],
+      "unverified_fields": [
+        "Verified company-to-sector classification"
+      ],
+      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
+      "duplicate_group_id": "DUP-20261231-7463BFE1",
+      "last_updated": "2026-12-31T04:27:29+05:30"
+    },
+    {
+      "event_id": "MITS-EVT-20261231-NDLVENTURE-73DED304",
+      "is_demo": false,
+      "company_name": "NDL Ventures Limited",
+      "symbol": "NDLVENTURE",
+      "bse_code": null,
+      "isin": "INE353A01023",
+      "mapping_status": "VERIFIED_NSE_MASTER",
+      "exchange": "NSE",
+      "sector": "Others",
+      "company_profile": {
+        "industry": "NSE RSS Disclosure",
+        "market_cap_tier": "DATA NOT VERIFIED",
+        "listing_exchange": "NSE"
+      },
+      "headline": "About Scheme of Arrangement",
+      "original_announcement": "NDL Ventures Limited has informed the Exchange about Scheme of Arrangement |SUBJECT: Scheme of Arrangement",
+      "summary": "NDL Ventures Limited — Other Important Announcements disclosure collected from NSE RSS Feeds.",
+      "event_category": "Other Important Announcements",
+      "classification_confidence": "NEEDS_REVIEW",
+      "needs_review": true,
+      "priority": "LOW PRIORITY",
+      "priority_score": 28,
+      "impact_classification": "INFORMATIONAL",
+      "event_date": "2026-12-31",
+      "published_at": "2026-12-31T00:14:08+05:30",
+      "collected_at": "2026-12-31T04:27:28+05:30",
+      "source_name": "NSE RSS Feeds",
+      "source_url": "https://nsearchives.nseindia.in/corporate/HINDUJAVEN_31122026001325_REVISEDINTIMATIONCTC.pdf",
+      "alternate_sources": [
+        {
+          "exchange": "NSE",
+          "source_name": "NSE RSS Feeds",
+          "source_url": "https://nsearchives.nseindia.in/corporate/HINDUJAVEN_31122026001325_REVISEDINTIMATIONCTC.pdf",
+          "published_at": "2026-12-31T00:14:08+05:30"
+        }
+      ],
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "DATA NOT VERIFIED",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "DATA NOT VERIFIED",
+        "promoter_holding_change": "DATA NOT VERIFIED",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "DATA NOT VERIFIED",
+        "counterparty": "DATA NOT VERIFIED",
+        "extracted_points": [
+          "Source: NSE RSS Feeds (NSE)",
+          "Original disclosure category: NSE RSS Disclosure / Online Announcements"
+        ]
+      },
+      "high_priority_rationale": [
+        "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns."
+      ],
+      "interpretation": {
+        "methodology": "General Materiality Screen v1.0",
+        "rule_inputs": [
+          {
+            "label": "Classification Confidence",
+            "value": "NEEDS_REVIEW",
+            "status": "VERIFIED"
+          }
+        ],
+        "rule_notes": "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns.",
+        "what_to_monitor": [
+          "Verify attached filing PDF if further operational details are required."
+        ]
+      },
+      "positive_factors": [
+        "Formal exchange/regulator transparency preserved with direct source link."
+      ],
+      "risk_factors": [
+        "Full quantitative context should be verified directly in the attached source PDF."
+      ],
+      "unverified_fields": [
+        "Verified company-to-sector classification"
+      ],
+      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
+      "duplicate_group_id": "DUP-20261231-73DED304",
+      "last_updated": "2026-12-31T04:27:29+05:30"
+    },
+    {
+      "event_id": "MITS-EVT-20261231-NDLVENTURE-B101E6AC",
+      "is_demo": false,
+      "company_name": "NDL Ventures Limited",
+      "symbol": "NDLVENTURE",
+      "bse_code": null,
+      "isin": "INE353A01023",
+      "mapping_status": "VERIFIED_NSE_MASTER",
+      "exchange": "NSE",
+      "sector": "Others",
+      "company_profile": {
+        "industry": "NSE RSS Disclosure",
+        "market_cap_tier": "DATA NOT VERIFIED",
+        "listing_exchange": "NSE"
+      },
+      "headline": "Regarding a press release dated December 30, 2026, titled \"Intimation regarding issuance of Press Release on the completion of Merger ofHinduja Leyland Finance Limited with NDL...",
+      "original_announcement": "NDL Ventures Limited has informed the Exchange regarding a press release dated December 30, 2026, titled \"Intimation regarding issuance of Press Release on the completion of Merger ofHinduja Leyland Finance Limited with NDL Ventures Limited\". |SUBJECT: Press Release",
+      "summary": "NDL Ventures Limited — Major Business Developments disclosure collected from NSE RSS Feeds.",
+      "event_category": "Major Business Developments",
+      "classification_confidence": "HIGH",
+      "needs_review": false,
+      "priority": "MODERATE",
+      "priority_score": 42,
+      "impact_classification": "INFORMATIONAL",
+      "event_date": "2026-12-31",
+      "published_at": "2026-12-31T00:12:03+05:30",
+      "collected_at": "2026-12-31T04:27:28+05:30",
+      "source_name": "NSE RSS Feeds",
+      "source_url": "https://nsearchives.nseindia.in/corporate/HINDUJAVEN_31122026001154_PRESSRELEASEPR.pdf",
+      "alternate_sources": [
+        {
+          "exchange": "NSE",
+          "source_name": "NSE RSS Feeds",
+          "source_url": "https://nsearchives.nseindia.in/corporate/HINDUJAVEN_31122026001154_PRESSRELEASEPR.pdf",
+          "published_at": "2026-12-31T00:12:03+05:30"
+        }
+      ],
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "DATA NOT VERIFIED",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "DATA NOT VERIFIED",
+        "promoter_holding_change": "DATA NOT VERIFIED",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "DATA NOT VERIFIED",
+        "counterparty": "DATA NOT VERIFIED",
+        "extracted_points": [
+          "Source: NSE RSS Feeds (NSE)",
+          "Original disclosure category: NSE RSS Disclosure / Online Announcements"
+        ]
+      },
+      "high_priority_rationale": [
+        "Routine or non-quantified corporate disclosure retained for completeness."
+      ],
+      "interpretation": {
+        "methodology": "General Materiality Screen v1.0",
+        "rule_inputs": [
+          {
+            "label": "Classification Confidence",
+            "value": "HIGH",
+            "status": "VERIFIED"
+          }
+        ],
+        "rule_notes": "Routine or non-quantified corporate disclosure retained for completeness.",
+        "what_to_monitor": [
+          "Verify attached filing PDF if further operational details are required."
+        ]
+      },
+      "positive_factors": [
+        "Formal exchange/regulator transparency preserved with direct source link."
+      ],
+      "risk_factors": [
+        "Full quantitative context should be verified directly in the attached source PDF."
+      ],
+      "unverified_fields": [
+        "Verified company-to-sector classification"
+      ],
+      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
+      "duplicate_group_id": "DUP-20261231-B101E6AC",
+      "last_updated": "2026-12-31T04:27:29+05:30"
+    },
+    {
+      "event_id": "MITS-EVT-20261231-522231-6A631317",
+      "is_demo": false,
+      "company_name": "Conart Engineers Ltd-$",
+      "symbol": null,
+      "bse_code": "522231",
+      "isin": null,
+      "mapping_status": "BSE_SCRIP_ONLY",
+      "exchange": "BSE",
+      "sector": "Others",
+      "company_profile": {
+        "industry": "Company Update",
+        "market_cap_tier": "DATA NOT VERIFIED",
+        "listing_exchange": "BSE"
+      },
+      "headline": "The company has received disclosure From Mr.Jimish Sura under under Reg.7(2) SEBI PIT Regulations",
+      "original_announcement": "Conart Engineers Ltd-$ - 522231 - The Company Has Received Disclosure From Mr. Jimish Sura (Seller) Promoter Of The Company For Disposal Of 11,50,000 Equity Shares Constituting 18.31% Of The Shareholding Of The Company Pursuant To Inter-Se Transfer Of Shares Through Gift Deed Off-Market Transactions. | The company has received disclosure From Mr.Jimish Sura under under Reg.7(2) SEBI PIT Regulations",
+      "summary": "Conart Engineers Ltd-$ — Promoter Transactions disclosure collected from BSE Corporate Announcements.",
+      "event_category": "Promoter Transactions",
+      "classification_confidence": "HIGH",
+      "needs_review": false,
+      "priority": "IMPORTANT",
+      "priority_score": 66,
+      "impact_classification": "MIXED IMPACT",
+      "event_date": "2026-12-31",
+      "published_at": "2026-12-31T00:06:21+05:30",
+      "collected_at": "2026-12-31T04:27:27+05:30",
+      "source_name": "BSE Corporate Announcements",
+      "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/89b30bfa-a464-4839-a3b4-8ceaaecebe68.pdf",
+      "alternate_sources": [
+        {
+          "exchange": "BSE",
+          "source_name": "BSE Corporate Announcements",
+          "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/89b30bfa-a464-4839-a3b4-8ceaaecebe68.pdf",
+          "published_at": "2026-12-31T00:06:21+05:30"
+        }
+      ],
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "DATA NOT VERIFIED",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "DATA NOT VERIFIED",
+        "promoter_holding_change": "18.31%",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "DATA NOT VERIFIED",
+        "counterparty": "DATA NOT VERIFIED",
+        "extracted_points": [
+          "Source: BSE Corporate Announcements (BSE)",
+          "Original disclosure category: Company Update / General"
+        ]
+      },
+      "high_priority_rationale": [
+        "Promoter stake sale disclosed; evaluate sale size vs post-sale holding."
+      ],
+      "interpretation": {
+        "methodology": "Promoter Transaction & Pledge Analysis v1.0",
+        "rule_inputs": [
+          {
+            "label": "Shareholding / Pledge %",
+            "value": "18.31%",
+            "status": "VERIFIED"
+          }
+        ],
+        "rule_notes": "Promoter stake sale disclosed; evaluate sale size vs post-sale holding.",
+        "what_to_monitor": [
+          "Updated quarterly shareholding pattern and remaining pledged shares."
+        ]
+      },
+      "positive_factors": [
+        "Formal exchange/regulator transparency preserved with direct source link."
+      ],
+      "risk_factors": [
+        "Full quantitative context should be verified directly in the attached source PDF."
+      ],
+      "unverified_fields": [
+        "Post-transaction total promoter encumbrance %",
+        "Verified NSE trading symbol (BSE code or unmapped entity only)",
+        "Verified company-to-sector classification"
+      ],
+      "data_verification_status": "PARTIAL_DATA_NOT_VERIFIED",
+      "duplicate_group_id": "DUP-20261231-6A631317",
+      "last_updated": "2026-12-31T04:27:29+05:30"
+    },
+    {
+      "event_id": "MITS-EVT-20261231-531832-4329D7BC",
+      "is_demo": false,
+      "company_name": "Nagarjuna Agri Tech Ltd",
+      "symbol": null,
+      "bse_code": "531832",
+      "isin": null,
+      "mapping_status": "BSE_SCRIP_ONLY",
+      "exchange": "BSE",
+      "sector": "Others",
+      "company_profile": {
+        "industry": "Insider Trading / SAST",
+        "market_cap_tier": "DATA NOT VERIFIED",
+        "listing_exchange": "BSE"
+      },
+      "headline": "Intimation of Closure of Trading Window.",
+      "original_announcement": "Nagarjuna Agri Tech Ltd - 531832 - Closure of Trading Window | Intimation of Closure of Trading Window.",
+      "summary": "Nagarjuna Agri Tech Ltd — Other Important Announcements disclosure collected from BSE Corporate Announcements.",
+      "event_category": "Other Important Announcements",
+      "classification_confidence": "NEEDS_REVIEW",
+      "needs_review": true,
+      "priority": "LOW PRIORITY",
+      "priority_score": 28,
+      "impact_classification": "INFORMATIONAL",
+      "event_date": "2026-12-31",
+      "published_at": "2026-12-31T00:05:56+05:30",
+      "collected_at": "2026-12-31T04:27:27+05:30",
+      "source_name": "BSE Corporate Announcements",
+      "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/868c3bb1-9e3d-4fcf-9eea-83409609f060.pdf",
+      "alternate_sources": [
+        {
+          "exchange": "BSE",
+          "source_name": "BSE Corporate Announcements",
+          "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/868c3bb1-9e3d-4fcf-9eea-83409609f060.pdf",
+          "published_at": "2026-12-31T00:05:56+05:30"
+        }
+      ],
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "DATA NOT VERIFIED",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "DATA NOT VERIFIED",
+        "promoter_holding_change": "DATA NOT VERIFIED",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "DATA NOT VERIFIED",
+        "counterparty": "DATA NOT VERIFIED",
+        "extracted_points": [
+          "Source: BSE Corporate Announcements (BSE)",
+          "Original disclosure category: Insider Trading / SAST / Closure of Trading Window"
+        ]
+      },
+      "high_priority_rationale": [
+        "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns."
+      ],
+      "interpretation": {
+        "methodology": "General Materiality Screen v1.0",
+        "rule_inputs": [
+          {
+            "label": "Classification Confidence",
+            "value": "NEEDS_REVIEW",
+            "status": "VERIFIED"
+          }
+        ],
+        "rule_notes": "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns.",
+        "what_to_monitor": [
+          "Verify attached filing PDF if further operational details are required."
+        ]
+      },
+      "positive_factors": [
+        "Formal exchange/regulator transparency preserved with direct source link."
+      ],
+      "risk_factors": [
+        "Full quantitative context should be verified directly in the attached source PDF."
+      ],
+      "unverified_fields": [
+        "Verified NSE trading symbol (BSE code or unmapped entity only)",
+        "Verified company-to-sector classification"
+      ],
+      "data_verification_status": "PARTIAL_DATA_NOT_VERIFIED",
+      "duplicate_group_id": "DUP-20261231-4329D7BC",
+      "last_updated": "2026-12-31T04:27:29+05:30"
+    },
     {
       "event_id": "MITS-EVT-20261230-NDLVENTURE-994917CB",
       "is_demo": false,
@@ -20341,513 +20843,6 @@
       ],
       "data_verification_status": "VERIFIED_EXCHANGE_FILING",
       "duplicate_group_id": "DUP-20261226-DF0DCFDA",
-      "last_updated": "2026-12-26T23:28:44+05:30"
-    },
-    {
-      "event_id": "MITS-EVT-20261226-DICIND-0450CB64",
-      "is_demo": false,
-      "company_name": "DIC India Limited",
-      "symbol": "DICIND",
-      "bse_code": null,
-      "isin": "INE303A01010",
-      "mapping_status": "VERIFIED_NSE_MASTER",
-      "exchange": "NSE",
-      "sector": "Others",
-      "company_profile": {
-        "industry": "NSE RSS Disclosure",
-        "market_cap_tier": "DATA NOT VERIFIED",
-        "listing_exchange": "NSE"
-      },
-      "headline": "Regarding Proceedings of Postal Ballot conducted through remote e voting process concluded on December 26, 2026 at 5 pm today.",
-      "original_announcement": "DIC India Limited has informed the Exchange regarding Proceedings of Postal Ballot conducted through remote e voting process concluded on December 26, 2026 at 5 pm today. |SUBJECT: Shareholders meeting",
-      "summary": "DIC India Limited — Corporate Governance disclosure collected from NSE RSS Feeds.",
-      "event_category": "Corporate Governance",
-      "classification_confidence": "HIGH",
-      "needs_review": false,
-      "priority": "MODERATE",
-      "priority_score": 42,
-      "impact_classification": "INFORMATIONAL",
-      "event_date": "2026-12-26",
-      "published_at": "2026-12-26T17:21:51+05:30",
-      "collected_at": "2026-12-26T23:28:41+05:30",
-      "source_name": "NSE RSS Feeds",
-      "source_url": "https://nsearchives.nseindia.in/corporate/DICIND_26122026172116_Sd_Proceedings_Postal_Ballot_December_2026.pdf",
-      "alternate_sources": [
-        {
-          "exchange": "NSE",
-          "source_name": "NSE RSS Feeds",
-          "source_url": "https://nsearchives.nseindia.in/corporate/DICIND_26122026172116_Sd_Proceedings_Postal_Ballot_December_2026.pdf",
-          "published_at": "2026-12-26T17:21:51+05:30"
-        }
-      ],
-      "facts": {
-        "deal_value": "DATA NOT VERIFIED",
-        "order_value": "DATA NOT VERIFIED",
-        "revenue_comparison": "DATA NOT VERIFIED",
-        "equity_dilution_pct": "DATA NOT VERIFIED",
-        "promoter_holding_change": "DATA NOT VERIFIED",
-        "financial_exposure": "DATA NOT VERIFIED",
-        "execution_timeline": "DATA NOT VERIFIED",
-        "counterparty": "DATA NOT VERIFIED",
-        "extracted_points": [
-          "Source: NSE RSS Feeds (NSE)",
-          "Original disclosure category: NSE RSS Disclosure / Online Announcements"
-        ]
-      },
-      "high_priority_rationale": [
-        "Governance/regulatory disclosure logged under Corporate Governance."
-      ],
-      "interpretation": {
-        "methodology": "Governance & Regulatory Analysis v1.0",
-        "rule_inputs": [
-          {
-            "label": "Financial Exposure",
-            "value": "DATA NOT VERIFIED",
-            "status": "UNVERIFIED"
-          },
-          {
-            "label": "Regulatory / Legal Signal",
-            "value": "INFORMATIONAL",
-            "status": "VERIFIED"
-          }
-        ],
-        "rule_notes": "Governance/regulatory disclosure logged under Corporate Governance.",
-        "what_to_monitor": [
-          "Full exchange PDF attachment, statutory annexures, and management response."
-        ]
-      },
-      "positive_factors": [
-        "Formal exchange/regulator transparency preserved with direct source link."
-      ],
-      "risk_factors": [
-        "Full quantitative context should be verified directly in the attached source PDF."
-      ],
-      "unverified_fields": [
-        "Verified company-to-sector classification"
-      ],
-      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
-      "duplicate_group_id": "DUP-20261226-0450CB64",
-      "last_updated": "2026-12-26T23:28:44+05:30"
-    },
-    {
-      "event_id": "MITS-EVT-20261226-VIRINCHI-DD2A8346",
-      "is_demo": false,
-      "company_name": "Virinchi Limited",
-      "symbol": "VIRINCHI",
-      "bse_code": "532372",
-      "isin": "INE539B01017",
-      "mapping_status": "VERIFIED_NSE_MASTER",
-      "exchange": "BSE",
-      "sector": "Others",
-      "company_profile": {
-        "industry": "Insider Trading / SAST",
-        "market_cap_tier": "DATA NOT VERIFIED",
-        "listing_exchange": "BSE"
-      },
-      "headline": "Please find enclosed the Closure of Trading window Notice",
-      "original_announcement": "Virinchi Ltd - 532372 - Closure of Trading Window | Please find enclosed the Closure of Trading window Notice",
-      "summary": "Virinchi Limited — Other Important Announcements disclosure collected from BSE Corporate Announcements.",
-      "event_category": "Other Important Announcements",
-      "classification_confidence": "NEEDS_REVIEW",
-      "needs_review": true,
-      "priority": "LOW PRIORITY",
-      "priority_score": 28,
-      "impact_classification": "INFORMATIONAL",
-      "event_date": "2026-12-26",
-      "published_at": "2026-12-26T17:21:33+05:30",
-      "collected_at": "2026-12-26T23:28:35+05:30",
-      "source_name": "BSE Corporate Announcements",
-      "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/21e2ff27-a41d-40e4-b4c6-ab7ec8a624c7.pdf",
-      "alternate_sources": [
-        {
-          "exchange": "BSE",
-          "source_name": "BSE Corporate Announcements",
-          "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/21e2ff27-a41d-40e4-b4c6-ab7ec8a624c7.pdf",
-          "published_at": "2026-12-26T17:21:33+05:30"
-        }
-      ],
-      "facts": {
-        "deal_value": "DATA NOT VERIFIED",
-        "order_value": "DATA NOT VERIFIED",
-        "revenue_comparison": "DATA NOT VERIFIED",
-        "equity_dilution_pct": "DATA NOT VERIFIED",
-        "promoter_holding_change": "DATA NOT VERIFIED",
-        "financial_exposure": "DATA NOT VERIFIED",
-        "execution_timeline": "DATA NOT VERIFIED",
-        "counterparty": "DATA NOT VERIFIED",
-        "extracted_points": [
-          "Source: BSE Corporate Announcements (BSE)",
-          "Original disclosure category: Insider Trading / SAST / Closure of Trading Window"
-        ]
-      },
-      "high_priority_rationale": [
-        "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns."
-      ],
-      "interpretation": {
-        "methodology": "General Materiality Screen v1.0",
-        "rule_inputs": [
-          {
-            "label": "Classification Confidence",
-            "value": "NEEDS_REVIEW",
-            "status": "VERIFIED"
-          }
-        ],
-        "rule_notes": "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns.",
-        "what_to_monitor": [
-          "Verify attached filing PDF if further operational details are required."
-        ]
-      },
-      "positive_factors": [
-        "Formal exchange/regulator transparency preserved with direct source link."
-      ],
-      "risk_factors": [
-        "Full quantitative context should be verified directly in the attached source PDF."
-      ],
-      "unverified_fields": [
-        "Verified company-to-sector classification"
-      ],
-      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
-      "duplicate_group_id": "DUP-20261226-DD2A8346",
-      "last_updated": "2026-12-26T23:28:44+05:30"
-    },
-    {
-      "event_id": "MITS-EVT-20261226-SAMPANN-91989088",
-      "is_demo": false,
-      "company_name": "Sampann Utpadan India Limited",
-      "symbol": "SAMPANN",
-      "bse_code": "534598",
-      "isin": "INE735M01018",
-      "mapping_status": "VERIFIED_NSE_MASTER",
-      "exchange": "NSE & BSE",
-      "sector": "Others",
-      "company_profile": {
-        "industry": "Insider Trading / SAST",
-        "market_cap_tier": "DATA NOT VERIFIED",
-        "listing_exchange": "NSE & BSE"
-      },
-      "headline": "Closure of Trading Window",
-      "original_announcement": "Sampann Utpadan India Ltd - 534598 - Closure of Trading Window | Closure of Trading Window",
-      "summary": "Sampann Utpadan India Limited — Other Important Announcements disclosure collected from BSE Corporate Announcements.",
-      "event_category": "Other Important Announcements",
-      "classification_confidence": "NEEDS_REVIEW",
-      "needs_review": true,
-      "priority": "LOW PRIORITY",
-      "priority_score": 28,
-      "impact_classification": "INFORMATIONAL",
-      "event_date": "2026-12-26",
-      "published_at": "2026-12-26T17:20:43+05:30",
-      "collected_at": "2026-12-26T23:28:35+05:30",
-      "source_name": "BSE Corporate Announcements",
-      "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/6daf3f5e-6b2e-4bfc-873b-d80caeea77bd.pdf",
-      "alternate_sources": [
-        {
-          "exchange": "BSE",
-          "source_name": "BSE Corporate Announcements",
-          "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/6daf3f5e-6b2e-4bfc-873b-d80caeea77bd.pdf",
-          "published_at": "2026-12-26T17:20:43+05:30"
-        },
-        {
-          "exchange": "NSE",
-          "source_name": "NSE RSS Feeds",
-          "source_url": "https://nsearchives.nseindia.in/corporate/xbrl/CLOSURE_TRADING_WINDOW_6066_WebXMLFile_20261226_171910095.xml",
-          "published_at": "2026-12-26T17:19:10+05:30"
-        }
-      ],
-      "facts": {
-        "deal_value": "DATA NOT VERIFIED",
-        "order_value": "DATA NOT VERIFIED",
-        "revenue_comparison": "DATA NOT VERIFIED",
-        "equity_dilution_pct": "DATA NOT VERIFIED",
-        "promoter_holding_change": "DATA NOT VERIFIED",
-        "financial_exposure": "DATA NOT VERIFIED",
-        "execution_timeline": "DATA NOT VERIFIED",
-        "counterparty": "DATA NOT VERIFIED",
-        "extracted_points": [
-          "Source: BSE Corporate Announcements (NSE & BSE)",
-          "Original disclosure category: Insider Trading / SAST / Closure of Trading Window"
-        ]
-      },
-      "high_priority_rationale": [
-        "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns."
-      ],
-      "interpretation": {
-        "methodology": "General Materiality Screen v1.0",
-        "rule_inputs": [
-          {
-            "label": "Classification Confidence",
-            "value": "NEEDS_REVIEW",
-            "status": "VERIFIED"
-          }
-        ],
-        "rule_notes": "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns.",
-        "what_to_monitor": [
-          "Verify attached filing PDF if further operational details are required."
-        ]
-      },
-      "positive_factors": [
-        "Formal exchange/regulator transparency preserved with direct source link."
-      ],
-      "risk_factors": [
-        "Full quantitative context should be verified directly in the attached source PDF."
-      ],
-      "unverified_fields": [
-        "Verified company-to-sector classification"
-      ],
-      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
-      "duplicate_group_id": "DUP-20261226-91989088",
-      "last_updated": "2026-12-26T23:28:44+05:30"
-    },
-    {
-      "event_id": "MITS-EVT-20261226-TCI-90A25E3F",
-      "is_demo": false,
-      "company_name": "Transport Corporation of India Limited",
-      "symbol": "TCI",
-      "bse_code": null,
-      "isin": "INE688A01022",
-      "mapping_status": "VERIFIED_NSE_MASTER",
-      "exchange": "NSE",
-      "sector": "Others",
-      "company_profile": {
-        "industry": "NSE RSS Disclosure",
-        "market_cap_tier": "DATA NOT VERIFIED",
-        "listing_exchange": "NSE"
-      },
-      "headline": "Regarding voting results.",
-      "original_announcement": "Transport Corporation of India Limited has submitted the Exchange a copy Srutinizers report of Postal Ballot. Further, the company has informed the Exchange regarding voting results. |SUBJECT: Shareholders meeting",
-      "summary": "Transport Corporation of India Limited — Corporate Governance disclosure collected from NSE RSS Feeds.",
-      "event_category": "Corporate Governance",
-      "classification_confidence": "HIGH",
-      "needs_review": false,
-      "priority": "MODERATE",
-      "priority_score": 42,
-      "impact_classification": "INFORMATIONAL",
-      "event_date": "2026-12-26",
-      "published_at": "2026-12-26T17:18:38+05:30",
-      "collected_at": "2026-12-26T23:28:41+05:30",
-      "source_name": "NSE RSS Feeds",
-      "source_url": "https://nsearchives.nseindia.in/corporate/ak_bansal_tcil_com_26122026171744_TCI.pdf",
-      "alternate_sources": [
-        {
-          "exchange": "NSE",
-          "source_name": "NSE RSS Feeds",
-          "source_url": "https://nsearchives.nseindia.in/corporate/ak_bansal_tcil_com_26122026171744_TCI.pdf",
-          "published_at": "2026-12-26T17:18:38+05:30"
-        }
-      ],
-      "facts": {
-        "deal_value": "DATA NOT VERIFIED",
-        "order_value": "DATA NOT VERIFIED",
-        "revenue_comparison": "DATA NOT VERIFIED",
-        "equity_dilution_pct": "DATA NOT VERIFIED",
-        "promoter_holding_change": "DATA NOT VERIFIED",
-        "financial_exposure": "DATA NOT VERIFIED",
-        "execution_timeline": "DATA NOT VERIFIED",
-        "counterparty": "DATA NOT VERIFIED",
-        "extracted_points": [
-          "Source: NSE RSS Feeds (NSE)",
-          "Original disclosure category: NSE RSS Disclosure / Online Announcements"
-        ]
-      },
-      "high_priority_rationale": [
-        "Governance/regulatory disclosure logged under Corporate Governance."
-      ],
-      "interpretation": {
-        "methodology": "Governance & Regulatory Analysis v1.0",
-        "rule_inputs": [
-          {
-            "label": "Financial Exposure",
-            "value": "DATA NOT VERIFIED",
-            "status": "UNVERIFIED"
-          },
-          {
-            "label": "Regulatory / Legal Signal",
-            "value": "INFORMATIONAL",
-            "status": "VERIFIED"
-          }
-        ],
-        "rule_notes": "Governance/regulatory disclosure logged under Corporate Governance.",
-        "what_to_monitor": [
-          "Full exchange PDF attachment, statutory annexures, and management response."
-        ]
-      },
-      "positive_factors": [
-        "Formal exchange/regulator transparency preserved with direct source link."
-      ],
-      "risk_factors": [
-        "Full quantitative context should be verified directly in the attached source PDF."
-      ],
-      "unverified_fields": [
-        "Verified company-to-sector classification"
-      ],
-      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
-      "duplicate_group_id": "DUP-20261226-90A25E3F",
-      "last_updated": "2026-12-26T23:28:44+05:30"
-    },
-    {
-      "event_id": "MITS-EVT-20261226-UDS-E1E4C81A",
-      "is_demo": false,
-      "company_name": "Updater Services Limited",
-      "symbol": "UDS",
-      "bse_code": "543996",
-      "isin": "INE851I01011",
-      "mapping_status": "VERIFIED_NSE_MASTER",
-      "exchange": "BSE",
-      "sector": "Others",
-      "company_profile": {
-        "industry": "Company Update",
-        "market_cap_tier": "DATA NOT VERIFIED",
-        "listing_exchange": "BSE"
-      },
-      "headline": "Updater Services Limited has informed the Stock Exchanges about the schedule of its Investor Meet, pursuant to the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, ....",
-      "original_announcement": "Updater Services Ltd - 543996 - Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation | Updater Services Limited has informed the Stock Exchanges about the schedule of its Investor Meet, pursuant to the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, .... | Updater Services Limited has informed the Stock Exchanges about the schedule of its Investor Meet, pursuant to the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, scheduled to be held on December 30, 2026, at 3:00 P.M.",
-      "summary": "Updater Services Limited — Other Important Announcements disclosure collected from BSE Corporate Announcements.",
-      "event_category": "Other Important Announcements",
-      "classification_confidence": "NEEDS_REVIEW",
-      "needs_review": true,
-      "priority": "LOW PRIORITY",
-      "priority_score": 28,
-      "impact_classification": "INFORMATIONAL",
-      "event_date": "2026-12-26",
-      "published_at": "2026-12-26T17:18:20+05:30",
-      "collected_at": "2026-12-26T23:28:35+05:30",
-      "source_name": "BSE Corporate Announcements",
-      "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/8e20c58e-4c29-4fbd-bffd-6442c3b3ae94.pdf",
-      "alternate_sources": [
-        {
-          "exchange": "BSE",
-          "source_name": "BSE Corporate Announcements",
-          "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/8e20c58e-4c29-4fbd-bffd-6442c3b3ae94.pdf",
-          "published_at": "2026-12-26T17:18:20+05:30"
-        }
-      ],
-      "facts": {
-        "deal_value": "DATA NOT VERIFIED",
-        "order_value": "DATA NOT VERIFIED",
-        "revenue_comparison": "DATA NOT VERIFIED",
-        "equity_dilution_pct": "DATA NOT VERIFIED",
-        "promoter_holding_change": "DATA NOT VERIFIED",
-        "financial_exposure": "DATA NOT VERIFIED",
-        "execution_timeline": "DATA NOT VERIFIED",
-        "counterparty": "DATA NOT VERIFIED",
-        "extracted_points": [
-          "Source: BSE Corporate Announcements (BSE)",
-          "Original disclosure category: Company Update / Analyst / Investor Meet"
-        ]
-      },
-      "high_priority_rationale": [
-        "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns."
-      ],
-      "interpretation": {
-        "methodology": "General Materiality Screen v1.0",
-        "rule_inputs": [
-          {
-            "label": "Classification Confidence",
-            "value": "NEEDS_REVIEW",
-            "status": "VERIFIED"
-          }
-        ],
-        "rule_notes": "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns.",
-        "what_to_monitor": [
-          "Verify attached filing PDF if further operational details are required."
-        ]
-      },
-      "positive_factors": [
-        "Formal exchange/regulator transparency preserved with direct source link."
-      ],
-      "risk_factors": [
-        "Full quantitative context should be verified directly in the attached source PDF."
-      ],
-      "unverified_fields": [
-        "Verified company-to-sector classification"
-      ],
-      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
-      "duplicate_group_id": "DUP-20261226-E1E4C81A",
-      "last_updated": "2026-12-26T23:28:44+05:30"
-    },
-    {
-      "event_id": "MITS-EVT-20261226-DICIND-2D7B8CEE",
-      "is_demo": false,
-      "company_name": "DIC India Limited",
-      "symbol": "DICIND",
-      "bse_code": "500089",
-      "isin": "INE303A01010",
-      "mapping_status": "VERIFIED_NSE_MASTER",
-      "exchange": "BSE",
-      "sector": "Others",
-      "company_profile": {
-        "industry": "AGM/EGM",
-        "market_cap_tier": "DATA NOT VERIFIED",
-        "listing_exchange": "BSE"
-      },
-      "headline": "Summary of postal ballot proceedings concluded on December 26, 2026",
-      "original_announcement": "DIC India Ltd - 500089 - Shareholder Meeting / Postal Ballot-Outcome of Postal_Ballot | Summary of postal ballot proceedings concluded on December 26, 2026",
-      "summary": "DIC India Limited — Corporate Governance disclosure collected from BSE Corporate Announcements.",
-      "event_category": "Corporate Governance",
-      "classification_confidence": "HIGH",
-      "needs_review": false,
-      "priority": "MODERATE",
-      "priority_score": 42,
-      "impact_classification": "INFORMATIONAL",
-      "event_date": "2026-12-26",
-      "published_at": "2026-12-26T17:18:09+05:30",
-      "collected_at": "2026-12-26T23:28:36+05:30",
-      "source_name": "BSE Corporate Announcements",
-      "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/f7df6474-1a13-4a8d-9bda-5dfa7a7ff675.pdf",
-      "alternate_sources": [
-        {
-          "exchange": "BSE",
-          "source_name": "BSE Corporate Announcements",
-          "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/f7df6474-1a13-4a8d-9bda-5dfa7a7ff675.pdf",
-          "published_at": "2026-12-26T17:18:09+05:30"
-        }
-      ],
-      "facts": {
-        "deal_value": "DATA NOT VERIFIED",
-        "order_value": "DATA NOT VERIFIED",
-        "revenue_comparison": "DATA NOT VERIFIED",
-        "equity_dilution_pct": "DATA NOT VERIFIED",
-        "promoter_holding_change": "DATA NOT VERIFIED",
-        "financial_exposure": "DATA NOT VERIFIED",
-        "execution_timeline": "DATA NOT VERIFIED",
-        "counterparty": "DATA NOT VERIFIED",
-        "extracted_points": [
-          "Source: BSE Corporate Announcements (BSE)",
-          "Original disclosure category: AGM/EGM / Postal Ballot"
-        ]
-      },
-      "high_priority_rationale": [
-        "Governance/regulatory disclosure logged under Corporate Governance."
-      ],
-      "interpretation": {
-        "methodology": "Governance & Regulatory Analysis v1.0",
-        "rule_inputs": [
-          {
-            "label": "Financial Exposure",
-            "value": "DATA NOT VERIFIED",
-            "status": "UNVERIFIED"
-          },
-          {
-            "label": "Regulatory / Legal Signal",
-            "value": "INFORMATIONAL",
-            "status": "VERIFIED"
-          }
-        ],
-        "rule_notes": "Governance/regulatory disclosure logged under Corporate Governance.",
-        "what_to_monitor": [
-          "Full exchange PDF attachment, statutory annexures, and management response."
-        ]
-      },
-      "positive_factors": [
-        "Formal exchange/regulator transparency preserved with direct source link."
-      ],
-      "risk_factors": [
-        "Full quantitative context should be verified directly in the attached source PDF."
-      ],
-      "unverified_fields": [
-        "Verified company-to-sector classification"
-      ],
-      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
-      "duplicate_group_id": "DUP-20261226-2D7B8CEE",
       "last_updated": "2026-12-26T23:28:44+05:30"
     }
   ]

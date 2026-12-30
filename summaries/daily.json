@@ -1,28 +1,28 @@
 {
   "schema_version": "1.0.0",
   "dataset_mode": "LIVE",
-  "last_updated": "2026-12-30T05:23:50+05:30",
-  "active_reference_date": "2026-12-30",
+  "last_updated": "2026-12-31T04:27:29+05:30",
+  "active_reference_date": "2026-12-31",
   "rolling_window_totals": {
     "total_events": 250,
     "high_attention": 7,
-    "important": 8,
+    "important": 9,
     "positive_candidates": 0,
     "negative_risks": 1,
     "dilution_checks": 5,
     "governance_alerts": 2,
     "shareholder_events": 0,
     "by_priority": {
-      "LOW PRIORITY": 196,
-      "IMPORTANT": 8,
-      "MODERATE": 39,
+      "LOW PRIORITY": 197,
+      "MODERATE": 37,
+      "IMPORTANT": 9,
       "HIGH ATTENTION": 7
     },
     "by_impact": {
-      "INFORMATIONAL": 236,
+      "INFORMATIONAL": 235,
+      "MIXED IMPACT": 7,
       "GOVERNANCE ALERT": 2,
       "DILUTION CHECK": 5,
-      "MIXED IMPACT": 6,
       "NEGATIVE RISK": 1
     },
     "by_sector": {
@@ -44,6 +44,36 @@
     ]
   },
   "summaries_by_date": {
+    "2026-12-31": {
+      "total_events": 6,
+      "high_attention": 0,
+      "important": 1,
+      "positive_candidates": 0,
+      "negative_risks": 0,
+      "dilution_checks": 0,
+      "governance_alerts": 0,
+      "shareholder_events": 0,
+      "by_priority": {
+        "LOW PRIORITY": 4,
+        "MODERATE": 1,
+        "IMPORTANT": 1
+      },
+      "by_impact": {
+        "INFORMATIONAL": 5,
+        "MIXED IMPACT": 1
+      },
+      "by_sector": {
+        "Others": 6
+      },
+      "top_important_event_ids": [
+        "MITS-EVT-20261231-522231-6A631317",
+        "MITS-EVT-20261231-NDLVENTURE-B101E6AC",
+        "MITS-EVT-20261231-539428-F2A1B46A",
+        "MITS-EVT-20261231-CTE-7463BFE1",
+        "MITS-EVT-20261231-NDLVENTURE-73DED304",
+        "MITS-EVT-20261231-531832-4329D7BC"
+      ]
+    },
     "2026-12-30": {
       "total_events": 11,
       "high_attention": 0,
