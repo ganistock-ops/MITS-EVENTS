@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "dataset_mode": "LIVE",
-  "last_updated": "2027-01-01T01:58:01+05:30",
+  "last_updated": "2027-01-01T05:20:46+05:30",
   "active_reference_date": "2027-01-01",
   "rolling_window_totals": {
     "total_events": 250,
@@ -13,14 +13,14 @@
     "governance_alerts": 2,
     "shareholder_events": 0,
     "by_priority": {
+      "LOW PRIORITY": 190,
       "HIGH ATTENTION": 15,
       "MODERATE": 36,
-      "LOW PRIORITY": 190,
       "IMPORTANT": 9
     },
     "by_impact": {
-      "MIXED IMPACT": 15,
       "INFORMATIONAL": 227,
+      "MIXED IMPACT": 15,
       "GOVERNANCE ALERT": 2,
       "DILUTION CHECK": 5,
       "NEGATIVE RISK": 1
@@ -45,7 +45,7 @@
   },
   "summaries_by_date": {
     "2027-01-01": {
-      "total_events": 13,
+      "total_events": 15,
       "high_attention": 8,
       "important": 0,
       "positive_candidates": 0,
@@ -54,16 +54,16 @@
       "governance_alerts": 0,
       "shareholder_events": 0,
       "by_priority": {
+        "LOW PRIORITY": 5,
         "HIGH ATTENTION": 8,
-        "MODERATE": 2,
-        "LOW PRIORITY": 3
+        "MODERATE": 2
       },
       "by_impact": {
-        "MIXED IMPACT": 8,
-        "INFORMATIONAL": 5
+        "INFORMATIONAL": 7,
+        "MIXED IMPACT": 8
       },
       "by_sector": {
-        "Others": 10,
+        "Others": 12,
         "Banking": 3
       },
       "top_important_event_ids": [

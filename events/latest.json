@@ -2,10 +2,178 @@
   "schema_version": "1.0.0",
   "dataset_mode": "LIVE",
   "notice": "LIVE PRODUCTION DATASET — Collected from verified official exchange/regulator feeds. Rule-based classifications are informational only and NOT investment advice.",
-  "generated_at": "2027-01-01T01:58:01+05:30",
-  "last_data_refresh_at": "2027-01-01T01:58:01+05:30",
+  "generated_at": "2027-01-01T05:20:46+05:30",
+  "last_data_refresh_at": "2027-01-01T05:20:46+05:30",
   "active_reference_date": "2027-01-01",
   "events": [
+    {
+      "event_id": "MITS-EVT-20270101-FORCEMOT-5A91F594",
+      "is_demo": false,
+      "company_name": "FORCE MOTORS LTD",
+      "symbol": "FORCEMOT",
+      "bse_code": "500033",
+      "isin": "INE451A01017",
+      "mapping_status": "VERIFIED_NSE_MASTER",
+      "exchange": "NSE & BSE",
+      "sector": "Others",
+      "company_profile": {
+        "industry": "Company Update",
+        "market_cap_tier": "DATA NOT VERIFIED",
+        "listing_exchange": "NSE & BSE"
+      },
+      "headline": "Montly Sales Data for the month of December, 2026",
+      "original_announcement": "Force Motors Ltd-$ - 500033 - Announcement under Regulation 30 (LODR)-Monthly Business Updates | Montly Sales Data for the month of December, 2026",
+      "summary": "FORCE MOTORS LTD — Other Important Announcements disclosure collected from BSE Corporate Announcements.",
+      "event_category": "Other Important Announcements",
+      "classification_confidence": "NEEDS_REVIEW",
+      "needs_review": true,
+      "priority": "LOW PRIORITY",
+      "priority_score": 28,
+      "impact_classification": "INFORMATIONAL",
+      "event_date": "2027-01-01",
+      "published_at": "2027-01-01T02:23:45+05:30",
+      "collected_at": "2027-01-01T05:20:44+05:30",
+      "source_name": "BSE Corporate Announcements",
+      "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/d05a3adb-d8d5-41e5-b3f8-9fdc1042501d.pdf",
+      "alternate_sources": [
+        {
+          "exchange": "BSE",
+          "source_name": "BSE Corporate Announcements",
+          "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/d05a3adb-d8d5-41e5-b3f8-9fdc1042501d.pdf",
+          "published_at": "2027-01-01T02:23:45+05:30"
+        },
+        {
+          "exchange": "NSE",
+          "source_name": "NSE RSS Feeds",
+          "source_url": "https://nsearchives.nseindia.in/corporate/FORCEMOTORS_01012027022502_166R30BSENSELimited31122026.pdf",
+          "published_at": "2027-01-01T02:25:31+05:30"
+        }
+      ],
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "DATA NOT VERIFIED",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "DATA NOT VERIFIED",
+        "promoter_holding_change": "DATA NOT VERIFIED",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "DATA NOT VERIFIED",
+        "counterparty": "DATA NOT VERIFIED",
+        "extracted_points": [
+          "Source: BSE Corporate Announcements (NSE & BSE)",
+          "Original disclosure category: Company Update / Monthly Business Updates"
+        ]
+      },
+      "high_priority_rationale": [
+        "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns."
+      ],
+      "interpretation": {
+        "methodology": "General Materiality Screen v1.0",
+        "rule_inputs": [
+          {
+            "label": "Classification Confidence",
+            "value": "NEEDS_REVIEW",
+            "status": "VERIFIED"
+          }
+        ],
+        "rule_notes": "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns.",
+        "what_to_monitor": [
+          "Verify attached filing PDF if further operational details are required."
+        ]
+      },
+      "positive_factors": [
+        "Formal exchange/regulator transparency preserved with direct source link."
+      ],
+      "risk_factors": [
+        "Full quantitative context should be verified directly in the attached source PDF."
+      ],
+      "unverified_fields": [
+        "Verified company-to-sector classification"
+      ],
+      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
+      "duplicate_group_id": "DUP-20270101-5A91F594",
+      "last_updated": "2027-01-01T05:20:46+05:30"
+    },
+    {
+      "event_id": "MITS-EVT-20270101-AMBUJACEM-DB442B0F",
+      "is_demo": false,
+      "company_name": "Ambuja Cements Limited",
+      "symbol": "AMBUJACEM",
+      "bse_code": null,
+      "isin": "INE079A01024",
+      "mapping_status": "VERIFIED_NSE_MASTER",
+      "exchange": "NSE",
+      "sector": "Others",
+      "company_profile": {
+        "industry": "NSE RSS Disclosure",
+        "market_cap_tier": "DATA NOT VERIFIED",
+        "listing_exchange": "NSE"
+      },
+      "headline": "Regarding the Amendment to AOA/MOA of the company.",
+      "original_announcement": "Ambuja Cements Limited has informed the Exchange regarding the Amendment to AOA/MOA of the company. |SUBJECT: Amendment to AOA/MOA",
+      "summary": "Ambuja Cements Limited — Other Important Announcements disclosure collected from NSE RSS Feeds.",
+      "event_category": "Other Important Announcements",
+      "classification_confidence": "NEEDS_REVIEW",
+      "needs_review": true,
+      "priority": "LOW PRIORITY",
+      "priority_score": 28,
+      "impact_classification": "INFORMATIONAL",
+      "event_date": "2027-01-01",
+      "published_at": "2027-01-01T02:09:26+05:30",
+      "collected_at": "2027-01-01T05:20:44+05:30",
+      "source_name": "NSE RSS Feeds",
+      "source_url": "https://nsearchives.nseindia.in/corporate/AMBUJACEM_01012027020824_ACL_Alteration_MOA.pdf",
+      "alternate_sources": [
+        {
+          "exchange": "NSE",
+          "source_name": "NSE RSS Feeds",
+          "source_url": "https://nsearchives.nseindia.in/corporate/AMBUJACEM_01012027020824_ACL_Alteration_MOA.pdf",
+          "published_at": "2027-01-01T02:09:26+05:30"
+        }
+      ],
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "DATA NOT VERIFIED",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "DATA NOT VERIFIED",
+        "promoter_holding_change": "DATA NOT VERIFIED",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "DATA NOT VERIFIED",
+        "counterparty": "DATA NOT VERIFIED",
+        "extracted_points": [
+          "Source: NSE RSS Feeds (NSE)",
+          "Original disclosure category: NSE RSS Disclosure / Online Announcements"
+        ]
+      },
+      "high_priority_rationale": [
+        "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns."
+      ],
+      "interpretation": {
+        "methodology": "General Materiality Screen v1.0",
+        "rule_inputs": [
+          {
+            "label": "Classification Confidence",
+            "value": "NEEDS_REVIEW",
+            "status": "VERIFIED"
+          }
+        ],
+        "rule_notes": "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns.",
+        "what_to_monitor": [
+          "Verify attached filing PDF if further operational details are required."
+        ]
+      },
+      "positive_factors": [
+        "Formal exchange/regulator transparency preserved with direct source link."
+      ],
+      "risk_factors": [
+        "Full quantitative context should be verified directly in the attached source PDF."
+      ],
+      "unverified_fields": [
+        "Verified company-to-sector classification"
+      ],
+      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
+      "duplicate_group_id": "DUP-20270101-DB442B0F",
+      "last_updated": "2027-01-01T05:20:46+05:30"
+    },
     {
       "event_id": "MITS-EVT-20270101-AMBUJACEM-B64DCC2C",
       "is_demo": false,
@@ -32,7 +200,7 @@
       "impact_classification": "MIXED IMPACT",
       "event_date": "2027-01-01",
       "published_at": "2027-01-01T01:52:16+05:30",
-      "collected_at": "2027-01-01T01:58:00+05:30",
+      "collected_at": "2027-01-01T05:20:44+05:30",
       "source_name": "BSE Corporate Announcements",
       "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/fd5b72fc-2615-4626-9ce5-0e834e1e69a5.pdf",
       "alternate_sources": [
@@ -90,7 +258,7 @@
       ],
       "data_verification_status": "VERIFIED_EXCHANGE_FILING",
       "duplicate_group_id": "DUP-20270101-B64DCC2C",
-      "last_updated": "2027-01-01T01:58:01+05:30"
+      "last_updated": "2027-01-01T05:20:46+05:30"
     },
     {
       "event_id": "MITS-EVT-20270101-AMBUJACEM-A0BF598C",
@@ -118,7 +286,7 @@
       "impact_classification": "MIXED IMPACT",
       "event_date": "2027-01-01",
       "published_at": "2027-01-01T01:46:30+05:30",
-      "collected_at": "2027-01-01T01:58:00+05:30",
+      "collected_at": "2027-01-01T05:20:44+05:30",
       "source_name": "BSE Corporate Announcements",
       "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/b4a1bcc3-e480-4b56-a39f-63de32f3c6e4.pdf",
       "alternate_sources": [
@@ -176,7 +344,7 @@
       ],
       "data_verification_status": "VERIFIED_EXCHANGE_FILING",
       "duplicate_group_id": "DUP-20270101-A0BF598C",
-      "last_updated": "2027-01-01T01:58:01+05:30"
+      "last_updated": "2027-01-01T05:20:46+05:30"
     },
     {
       "event_id": "MITS-EVT-20270101-ACC-3269683D",
@@ -204,7 +372,7 @@
       "impact_classification": "MIXED IMPACT",
       "event_date": "2027-01-01",
       "published_at": "2027-01-01T01:33:41+05:30",
-      "collected_at": "2027-01-01T01:58:00+05:30",
+      "collected_at": "2027-01-01T05:20:44+05:30",
       "source_name": "BSE Corporate Announcements",
       "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/f4467b05-81b3-44a7-815d-eccb9a7536b6.pdf",
       "alternate_sources": [
@@ -274,7 +442,7 @@
       ],
       "data_verification_status": "VERIFIED_EXCHANGE_FILING",
       "duplicate_group_id": "DUP-20270101-3269683D",
-      "last_updated": "2027-01-01T01:58:01+05:30"
+      "last_updated": "2027-01-01T05:20:46+05:30"
     },
     {
       "event_id": "MITS-EVT-20270101-ACC-2070EEC6",
@@ -302,7 +470,7 @@
       "impact_classification": "MIXED IMPACT",
       "event_date": "2027-01-01",
       "published_at": "2027-01-01T01:30:03+05:30",
-      "collected_at": "2027-01-01T01:58:00+05:30",
+      "collected_at": "2027-01-01T05:20:44+05:30",
       "source_name": "BSE Corporate Announcements",
       "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/4452c003-cde6-439e-999d-56d6eeed2f58.pdf",
       "alternate_sources": [
@@ -360,7 +528,7 @@
       ],
       "data_verification_status": "VERIFIED_EXCHANGE_FILING",
       "duplicate_group_id": "DUP-20270101-2070EEC6",
-      "last_updated": "2027-01-01T01:58:01+05:30"
+      "last_updated": "2027-01-01T05:20:46+05:30"
     },
     {
       "event_id": "MITS-EVT-20270101-AMBUJACEM-8838E7B1",
@@ -388,7 +556,7 @@
       "impact_classification": "MIXED IMPACT",
       "event_date": "2027-01-01",
       "published_at": "2027-01-01T01:28:44+05:30",
-      "collected_at": "2027-01-01T01:58:00+05:30",
+      "collected_at": "2027-01-01T05:20:44+05:30",
       "source_name": "BSE Corporate Announcements",
       "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/6863ce6d-4604-42a7-a15e-8c6f6291706b.pdf",
       "alternate_sources": [
@@ -413,8 +581,20 @@
         {
           "exchange": "NSE",
           "source_name": "NSE RSS Feeds",
+          "source_url": "https://nsearchives.nseindia.in/corporate/AMBUJACEM_01012027015512_ACL_Record_date.pdf",
+          "published_at": "2027-01-01T01:58:34+05:30"
+        },
+        {
+          "exchange": "NSE",
+          "source_name": "NSE RSS Feeds",
           "source_url": "https://nsearchives.nseindia.in/corporate/AMBUJACEM_01012027013936_ACL_EffectivenessofScheme.pdf",
           "published_at": "2027-01-01T01:40:04+05:30"
+        },
+        {
+          "exchange": "NSE",
+          "source_name": "NSE RSS Feeds",
+          "source_url": "https://nsearchives.nseindia.in/corporate/AMBUJACEM_01012027020206_ACL_Effectiveness.pdf",
+          "published_at": "2027-01-01T02:03:23+05:30"
         }
       ],
       "facts": {
@@ -464,7 +644,7 @@
       ],
       "data_verification_status": "VERIFIED_EXCHANGE_FILING",
       "duplicate_group_id": "DUP-20270101-8838E7B1",
-      "last_updated": "2027-01-01T01:58:01+05:30"
+      "last_updated": "2027-01-01T05:20:46+05:30"
     },
     {
       "event_id": "MITS-EVT-20270101-AMBUJACEM-9B74BDA7",
@@ -492,7 +672,7 @@
       "impact_classification": "MIXED IMPACT",
       "event_date": "2027-01-01",
       "published_at": "2027-01-01T01:27:04+05:30",
-      "collected_at": "2027-01-01T01:58:00+05:30",
+      "collected_at": "2027-01-01T05:20:44+05:30",
       "source_name": "BSE Corporate Announcements",
       "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/e23eb4c7-55e4-4c0d-b7df-679d4e84fef7.pdf",
       "alternate_sources": [
@@ -550,7 +730,7 @@
       ],
       "data_verification_status": "VERIFIED_EXCHANGE_FILING",
       "duplicate_group_id": "DUP-20270101-9B74BDA7",
-      "last_updated": "2027-01-01T01:58:01+05:30"
+      "last_updated": "2027-01-01T05:20:46+05:30"
     },
     {
       "event_id": "MITS-EVT-20270101-ORIENTCEM-62874852",
@@ -578,7 +758,7 @@
       "impact_classification": "MIXED IMPACT",
       "event_date": "2027-01-01",
       "published_at": "2027-01-01T01:18:58+05:30",
-      "collected_at": "2027-01-01T01:58:00+05:30",
+      "collected_at": "2027-01-01T05:20:44+05:30",
       "source_name": "BSE Corporate Announcements",
       "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/50691a70-d3e4-4e50-a3cf-295ff6d3e530.pdf",
       "alternate_sources": [
@@ -648,7 +828,7 @@
       ],
       "data_verification_status": "VERIFIED_EXCHANGE_FILING",
       "duplicate_group_id": "DUP-20270101-62874852",
-      "last_updated": "2027-01-01T01:58:01+05:30"
+      "last_updated": "2027-01-01T05:20:46+05:30"
     },
     {
       "event_id": "MITS-EVT-20270101-SETL-94E92054",
@@ -676,7 +856,7 @@
       "impact_classification": "INFORMATIONAL",
       "event_date": "2027-01-01",
       "published_at": "2027-01-01T01:18:45+05:30",
-      "collected_at": "2027-01-01T01:58:00+05:30",
+      "collected_at": "2027-01-01T05:20:44+05:30",
       "source_name": "BSE Corporate Announcements",
       "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/0c4d87b1-2a11-4665-87f0-b0c077e6f3be.pdf",
       "alternate_sources": [
@@ -729,7 +909,7 @@
       ],
       "data_verification_status": "VERIFIED_EXCHANGE_FILING",
       "duplicate_group_id": "DUP-20270101-94E92054",
-      "last_updated": "2027-01-01T01:58:01+05:30"
+      "last_updated": "2027-01-01T05:20:46+05:30"
     },
     {
       "event_id": "MITS-EVT-20270101-SETL-BC96146A",
@@ -757,7 +937,7 @@
       "impact_classification": "INFORMATIONAL",
       "event_date": "2027-01-01",
       "published_at": "2027-01-01T01:15:52+05:30",
-      "collected_at": "2027-01-01T01:58:00+05:30",
+      "collected_at": "2027-01-01T05:20:44+05:30",
       "source_name": "NSE RSS Feeds",
       "source_url": "https://nsearchives.nseindia.in/corporate/SGLTPL_01012027011523_SETLCrisilRatingIntimation01Jan2027final.pdf",
       "alternate_sources": [
@@ -810,7 +990,7 @@
       ],
       "data_verification_status": "VERIFIED_EXCHANGE_FILING",
       "duplicate_group_id": "DUP-20270101-BC96146A",
-      "last_updated": "2027-01-01T01:58:01+05:30"
+      "last_updated": "2027-01-01T05:20:46+05:30"
     },
     {
       "event_id": "MITS-EVT-20270101-ORIENTCEM-BF83B881",
@@ -838,7 +1018,7 @@
       "impact_classification": "MIXED IMPACT",
       "event_date": "2027-01-01",
       "published_at": "2027-01-01T01:12:12+05:30",
-      "collected_at": "2027-01-01T01:58:00+05:30",
+      "collected_at": "2027-01-01T05:20:44+05:30",
       "source_name": "BSE Corporate Announcements",
       "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/9bcbd048-bf5e-4af2-9fa9-2aa0669041d5.pdf",
       "alternate_sources": [
@@ -896,7 +1076,7 @@
       ],
       "data_verification_status": "VERIFIED_EXCHANGE_FILING",
       "duplicate_group_id": "DUP-20270101-BF83B881",
-      "last_updated": "2027-01-01T01:58:01+05:30"
+      "last_updated": "2027-01-01T05:20:46+05:30"
     },
     {
       "event_id": "MITS-EVT-20270101-KOTAKBANK-7168CFC2",
@@ -924,7 +1104,7 @@
       "impact_classification": "INFORMATIONAL",
       "event_date": "2027-01-01",
       "published_at": "2027-01-01T00:26:22+05:30",
-      "collected_at": "2027-01-01T01:58:00+05:30",
+      "collected_at": "2027-01-01T05:20:44+05:30",
       "source_name": "NSE RSS Feeds",
       "source_url": "https://nsearchives.nseindia.in/content/debt/WDM/KMBLOMKAR_01012027002517_KMBLReg30_5_.pdf",
       "alternate_sources": [
@@ -981,7 +1161,7 @@
       "unverified_fields": [],
       "data_verification_status": "VERIFIED_EXCHANGE_FILING",
       "duplicate_group_id": "DUP-20270101-7168CFC2",
-      "last_updated": "2027-01-01T01:58:01+05:30"
+      "last_updated": "2027-01-01T05:20:46+05:30"
     },
     {
       "event_id": "MITS-EVT-20270101-KOTAKBANK-74101384",
@@ -1009,7 +1189,7 @@
       "impact_classification": "INFORMATIONAL",
       "event_date": "2027-01-01",
       "published_at": "2027-01-01T00:19:52+05:30",
-      "collected_at": "2027-01-01T01:58:00+05:30",
+      "collected_at": "2027-01-01T05:20:44+05:30",
       "source_name": "BSE Corporate Announcements",
       "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/fab832de-1028-401c-9f96-fd67d7a436d5.pdf",
       "alternate_sources": [
@@ -1066,7 +1246,7 @@
       "unverified_fields": [],
       "data_verification_status": "VERIFIED_EXCHANGE_FILING",
       "duplicate_group_id": "DUP-20270101-74101384",
-      "last_updated": "2027-01-01T01:58:01+05:30"
+      "last_updated": "2027-01-01T05:20:46+05:30"
     },
     {
       "event_id": "MITS-EVT-20270101-KOTAKBANK-D7765343",
@@ -1094,7 +1274,7 @@
       "impact_classification": "INFORMATIONAL",
       "event_date": "2027-01-01",
       "published_at": "2027-01-01T00:09:12+05:30",
-      "collected_at": "2027-01-01T01:58:00+05:30",
+      "collected_at": "2027-01-01T05:20:44+05:30",
       "source_name": "NSE RSS Feeds",
       "source_url": "https://nsearchives.nseindia.in/corporate/KMBLOMKAR_01012027000749_KMBLUpdateJan12027.pdf",
       "alternate_sources": [
@@ -1145,7 +1325,7 @@
       "unverified_fields": [],
       "data_verification_status": "VERIFIED_EXCHANGE_FILING",
       "duplicate_group_id": "DUP-20270101-D7765343",
-      "last_updated": "2027-01-01T01:58:01+05:30"
+      "last_updated": "2027-01-01T05:20:46+05:30"
     },
     {
       "event_id": "MITS-EVT-20261231-539428-F2A1B46A",
@@ -20753,168 +20933,6 @@
       ],
       "data_verification_status": "VERIFIED_EXCHANGE_FILING",
       "duplicate_group_id": "DUP-20261226-FEC9A0BE",
-      "last_updated": "2026-12-26T23:28:44+05:30"
-    },
-    {
-      "event_id": "MITS-EVT-20261226-VIVOBIOT-ABB89367",
-      "is_demo": false,
-      "company_name": "Vivo Bio Tech Limited",
-      "symbol": "VIVOBIOT",
-      "bse_code": "511509",
-      "isin": "INE380K01017",
-      "mapping_status": "VERIFIED_NSE_MASTER",
-      "exchange": "BSE",
-      "sector": "Others",
-      "company_profile": {
-        "industry": "Insider Trading / SAST",
-        "market_cap_tier": "DATA NOT VERIFIED",
-        "listing_exchange": "BSE"
-      },
-      "headline": "Please find enclosed",
-      "original_announcement": "Vivo Bio Tech Ltd - 511509 - Closure of Trading Window | Please find enclosed",
-      "summary": "Vivo Bio Tech Limited — Other Important Announcements disclosure collected from BSE Corporate Announcements.",
-      "event_category": "Other Important Announcements",
-      "classification_confidence": "NEEDS_REVIEW",
-      "needs_review": true,
-      "priority": "LOW PRIORITY",
-      "priority_score": 28,
-      "impact_classification": "INFORMATIONAL",
-      "event_date": "2026-12-26",
-      "published_at": "2026-12-26T17:28:59+05:30",
-      "collected_at": "2026-12-26T23:28:35+05:30",
-      "source_name": "BSE Corporate Announcements",
-      "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/c920cec6-390b-4207-b00c-c869c91a5c63.pdf",
-      "alternate_sources": [
-        {
-          "exchange": "BSE",
-          "source_name": "BSE Corporate Announcements",
-          "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/c920cec6-390b-4207-b00c-c869c91a5c63.pdf",
-          "published_at": "2026-12-26T17:28:59+05:30"
-        }
-      ],
-      "facts": {
-        "deal_value": "DATA NOT VERIFIED",
-        "order_value": "DATA NOT VERIFIED",
-        "revenue_comparison": "DATA NOT VERIFIED",
-        "equity_dilution_pct": "DATA NOT VERIFIED",
-        "promoter_holding_change": "DATA NOT VERIFIED",
-        "financial_exposure": "DATA NOT VERIFIED",
-        "execution_timeline": "DATA NOT VERIFIED",
-        "counterparty": "DATA NOT VERIFIED",
-        "extracted_points": [
-          "Source: BSE Corporate Announcements (BSE)",
-          "Original disclosure category: Insider Trading / SAST / Closure of Trading Window"
-        ]
-      },
-      "high_priority_rationale": [
-        "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns."
-      ],
-      "interpretation": {
-        "methodology": "General Materiality Screen v1.0",
-        "rule_inputs": [
-          {
-            "label": "Classification Confidence",
-            "value": "NEEDS_REVIEW",
-            "status": "VERIFIED"
-          }
-        ],
-        "rule_notes": "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns.",
-        "what_to_monitor": [
-          "Verify attached filing PDF if further operational details are required."
-        ]
-      },
-      "positive_factors": [
-        "Formal exchange/regulator transparency preserved with direct source link."
-      ],
-      "risk_factors": [
-        "Full quantitative context should be verified directly in the attached source PDF."
-      ],
-      "unverified_fields": [
-        "Verified company-to-sector classification"
-      ],
-      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
-      "duplicate_group_id": "DUP-20261226-ABB89367",
-      "last_updated": "2026-12-26T23:28:44+05:30"
-    },
-    {
-      "event_id": "MITS-EVT-20261226-UNITEDTEA-67898601",
-      "is_demo": false,
-      "company_name": "The United Nilgiri Tea Estates Company Limited",
-      "symbol": "UNITEDTEA",
-      "bse_code": null,
-      "isin": "INE458F01011",
-      "mapping_status": "VERIFIED_NSE_MASTER",
-      "exchange": "NSE",
-      "sector": "Others",
-      "company_profile": {
-        "industry": "NSE RSS Disclosure",
-        "market_cap_tier": "DATA NOT VERIFIED",
-        "listing_exchange": "NSE"
-      },
-      "headline": "Regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015",
-      "original_announcement": "The United Nilgiri Tea Estates Company Limited has informed the Exchange regarding the Trading Window closure pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015 |SUBJECT: Trading Window",
-      "summary": "The United Nilgiri Tea Estates Company Limited — Other Important Announcements disclosure collected from NSE RSS Feeds.",
-      "event_category": "Other Important Announcements",
-      "classification_confidence": "NEEDS_REVIEW",
-      "needs_review": true,
-      "priority": "LOW PRIORITY",
-      "priority_score": 28,
-      "impact_classification": "INFORMATIONAL",
-      "event_date": "2026-12-26",
-      "published_at": "2026-12-26T17:28:49+05:30",
-      "collected_at": "2026-12-26T23:28:41+05:30",
-      "source_name": "NSE RSS Feeds",
-      "source_url": "https://nsearchives.nseindia.in/corporate/kpsarathy_26122026172739_TWCI.pdf",
-      "alternate_sources": [
-        {
-          "exchange": "NSE",
-          "source_name": "NSE RSS Feeds",
-          "source_url": "https://nsearchives.nseindia.in/corporate/kpsarathy_26122026172739_TWCI.pdf",
-          "published_at": "2026-12-26T17:28:49+05:30"
-        }
-      ],
-      "facts": {
-        "deal_value": "DATA NOT VERIFIED",
-        "order_value": "DATA NOT VERIFIED",
-        "revenue_comparison": "DATA NOT VERIFIED",
-        "equity_dilution_pct": "DATA NOT VERIFIED",
-        "promoter_holding_change": "DATA NOT VERIFIED",
-        "financial_exposure": "DATA NOT VERIFIED",
-        "execution_timeline": "DATA NOT VERIFIED",
-        "counterparty": "DATA NOT VERIFIED",
-        "extracted_points": [
-          "Source: NSE RSS Feeds (NSE)",
-          "Original disclosure category: NSE RSS Disclosure / Online Announcements"
-        ]
-      },
-      "high_priority_rationale": [
-        "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns."
-      ],
-      "interpretation": {
-        "methodology": "General Materiality Screen v1.0",
-        "rule_inputs": [
-          {
-            "label": "Classification Confidence",
-            "value": "NEEDS_REVIEW",
-            "status": "VERIFIED"
-          }
-        ],
-        "rule_notes": "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns.",
-        "what_to_monitor": [
-          "Verify attached filing PDF if further operational details are required."
-        ]
-      },
-      "positive_factors": [
-        "Formal exchange/regulator transparency preserved with direct source link."
-      ],
-      "risk_factors": [
-        "Full quantitative context should be verified directly in the attached source PDF."
-      ],
-      "unverified_fields": [
-        "Verified company-to-sector classification"
-      ],
-      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
-      "duplicate_group_id": "DUP-20261226-67898601",
       "last_updated": "2026-12-26T23:28:44+05:30"
     }
   ]
