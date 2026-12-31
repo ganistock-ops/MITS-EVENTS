@@ -1,0 +1,1151 @@
+{
+  "schema_version": "1.0.0",
+  "dataset_mode": "LIVE",
+  "notice": "LIVE PRODUCTION DATASET — Collected from verified official exchange/regulator feeds. Rule-based classifications are informational only and NOT investment advice.",
+  "generated_at": "2027-01-01T01:58:01+05:30",
+  "last_data_refresh_at": "2027-01-01T01:58:01+05:30",
+  "active_reference_date": "2027-01-01",
+  "events": [
+    {
+      "event_id": "MITS-EVT-20270101-AMBUJACEM-B64DCC2C",
+      "is_demo": false,
+      "company_name": "Ambuja Cements Limited",
+      "symbol": "AMBUJACEM",
+      "bse_code": "500425",
+      "isin": "INE079A01024",
+      "mapping_status": "VERIFIED_NSE_MASTER",
+      "exchange": "BSE",
+      "sector": "Others",
+      "company_profile": {
+        "industry": "Company Update",
+        "market_cap_tier": "DATA NOT VERIFIED",
+        "listing_exchange": "BSE"
+      },
+      "headline": "Amendment to the Memorandum of Association pursuant to the effectiveness of Amalgamation of ACC Limited and Orient Cement Limited with Ambuja Cements Limited",
+      "original_announcement": "Ambuja Cements Ltd - 500425 - Announcement under Regulation 30 (LODR)-Amendments to Memorandum & Articles of Association | Amendment to the Memorandum of Association pursuant to the effectiveness of Amalgamation of ACC Limited and Orient Cement Limited with Ambuja Cements Limited",
+      "summary": "Ambuja Cements Limited — Merger disclosure collected from BSE Corporate Announcements.",
+      "event_category": "Merger",
+      "classification_confidence": "HIGH",
+      "needs_review": false,
+      "priority": "HIGH ATTENTION",
+      "priority_score": 76,
+      "impact_classification": "MIXED IMPACT",
+      "event_date": "2027-01-01",
+      "published_at": "2027-01-01T01:52:16+05:30",
+      "collected_at": "2027-01-01T01:58:00+05:30",
+      "source_name": "BSE Corporate Announcements",
+      "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/fd5b72fc-2615-4626-9ce5-0e834e1e69a5.pdf",
+      "alternate_sources": [
+        {
+          "exchange": "BSE",
+          "source_name": "BSE Corporate Announcements",
+          "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/fd5b72fc-2615-4626-9ce5-0e834e1e69a5.pdf",
+          "published_at": "2027-01-01T01:52:16+05:30"
+        }
+      ],
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "DATA NOT VERIFIED",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "DATA NOT VERIFIED",
+        "promoter_holding_change": "DATA NOT VERIFIED",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "DATA NOT VERIFIED",
+        "counterparty": "DATA NOT VERIFIED",
+        "extracted_points": [
+          "Source: BSE Corporate Announcements (BSE)",
+          "Original disclosure category: Company Update / Amendments to Memorandum & Articles of Association"
+        ]
+      },
+      "high_priority_rationale": [
+        "Corporate restructuring / strategic transaction classified under Merger."
+      ],
+      "interpretation": {
+        "methodology": "M&A & Strategic Transaction Analysis v1.0",
+        "rule_inputs": [
+          {
+            "label": "Deal Consideration",
+            "value": "DATA NOT VERIFIED",
+            "status": "UNVERIFIED"
+          },
+          {
+            "label": "Ownership %",
+            "value": "DATA NOT VERIFIED",
+            "status": "UNVERIFIED"
+          }
+        ],
+        "rule_notes": "Corporate restructuring / strategic transaction classified under Merger.",
+        "what_to_monitor": [
+          "Definitive agreement conditions, regulatory approvals, and financial closure."
+        ]
+      },
+      "positive_factors": [
+        "Formal exchange/regulator transparency preserved with direct source link."
+      ],
+      "risk_factors": [
+        "Binding consideration, margin contribution, and timeline require full PDF verification."
+      ],
+      "unverified_fields": [
+        "Verified company-to-sector classification"
+      ],
+      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
+      "duplicate_group_id": "DUP-20270101-B64DCC2C",
+      "last_updated": "2027-01-01T01:58:01+05:30"
+    },
+    {
+      "event_id": "MITS-EVT-20270101-AMBUJACEM-A0BF598C",
+      "is_demo": false,
+      "company_name": "Ambuja Cements Limited",
+      "symbol": "AMBUJACEM",
+      "bse_code": "500425",
+      "isin": "INE079A01024",
+      "mapping_status": "VERIFIED_NSE_MASTER",
+      "exchange": "BSE",
+      "sector": "Others",
+      "company_profile": {
+        "industry": "Corp. Action",
+        "market_cap_tier": "DATA NOT VERIFIED",
+        "listing_exchange": "BSE"
+      },
+      "headline": "Intimation of record date in the matter of Scheme of Amalgamation of ACC Limited with Ambuja Cements Limited.",
+      "original_announcement": "Ambuja Cements Ltd - 500425 - Intimation Of Record Date In The Matter Of Scheme Of Amalgamation Of ACC Limited With Ambuja Cements Limited | Intimation of record date in the matter of Scheme of Amalgamation of ACC Limited with Ambuja Cements Limited.",
+      "summary": "Ambuja Cements Limited — Merger disclosure collected from BSE Corporate Announcements.",
+      "event_category": "Merger",
+      "classification_confidence": "HIGH",
+      "needs_review": false,
+      "priority": "HIGH ATTENTION",
+      "priority_score": 76,
+      "impact_classification": "MIXED IMPACT",
+      "event_date": "2027-01-01",
+      "published_at": "2027-01-01T01:46:30+05:30",
+      "collected_at": "2027-01-01T01:58:00+05:30",
+      "source_name": "BSE Corporate Announcements",
+      "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/b4a1bcc3-e480-4b56-a39f-63de32f3c6e4.pdf",
+      "alternate_sources": [
+        {
+          "exchange": "BSE",
+          "source_name": "BSE Corporate Announcements",
+          "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/b4a1bcc3-e480-4b56-a39f-63de32f3c6e4.pdf",
+          "published_at": "2027-01-01T01:46:30+05:30"
+        }
+      ],
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "DATA NOT VERIFIED",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "DATA NOT VERIFIED",
+        "promoter_holding_change": "DATA NOT VERIFIED",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "DATA NOT VERIFIED",
+        "counterparty": "DATA NOT VERIFIED",
+        "extracted_points": [
+          "Source: BSE Corporate Announcements (BSE)",
+          "Original disclosure category: Corp. Action / Record Date"
+        ]
+      },
+      "high_priority_rationale": [
+        "Corporate restructuring / strategic transaction classified under Merger."
+      ],
+      "interpretation": {
+        "methodology": "M&A & Strategic Transaction Analysis v1.0",
+        "rule_inputs": [
+          {
+            "label": "Deal Consideration",
+            "value": "DATA NOT VERIFIED",
+            "status": "UNVERIFIED"
+          },
+          {
+            "label": "Ownership %",
+            "value": "DATA NOT VERIFIED",
+            "status": "UNVERIFIED"
+          }
+        ],
+        "rule_notes": "Corporate restructuring / strategic transaction classified under Merger.",
+        "what_to_monitor": [
+          "Definitive agreement conditions, regulatory approvals, and financial closure."
+        ]
+      },
+      "positive_factors": [
+        "Formal exchange/regulator transparency preserved with direct source link."
+      ],
+      "risk_factors": [
+        "Binding consideration, margin contribution, and timeline require full PDF verification."
+      ],
+      "unverified_fields": [
+        "Verified company-to-sector classification"
+      ],
+      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
+      "duplicate_group_id": "DUP-20270101-A0BF598C",
+      "last_updated": "2027-01-01T01:58:01+05:30"
+    },
+    {
+      "event_id": "MITS-EVT-20270101-ACC-3269683D",
+      "is_demo": false,
+      "company_name": "ACC Limited",
+      "symbol": "ACC",
+      "bse_code": "500410",
+      "isin": "INE012A01025",
+      "mapping_status": "VERIFIED_NSE_MASTER",
+      "exchange": "NSE & BSE",
+      "sector": "Others",
+      "company_profile": {
+        "industry": "Company Update",
+        "market_cap_tier": "DATA NOT VERIFIED",
+        "listing_exchange": "NSE & BSE"
+      },
+      "headline": "Effectiveness of Scheme of Amalgamation of ACC Limited with Ambuja Cements Limited.",
+      "original_announcement": "ACC Ltd - 500410 - Announcement under Regulation 30 (LODR)-Scheme of Arrangement | Effectiveness of Scheme of Amalgamation of ACC Limited with Ambuja Cements Limited.",
+      "summary": "ACC Limited — Merger disclosure collected from BSE Corporate Announcements.",
+      "event_category": "Merger",
+      "classification_confidence": "HIGH",
+      "needs_review": false,
+      "priority": "HIGH ATTENTION",
+      "priority_score": 76,
+      "impact_classification": "MIXED IMPACT",
+      "event_date": "2027-01-01",
+      "published_at": "2027-01-01T01:33:41+05:30",
+      "collected_at": "2027-01-01T01:58:00+05:30",
+      "source_name": "BSE Corporate Announcements",
+      "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/f4467b05-81b3-44a7-815d-eccb9a7536b6.pdf",
+      "alternate_sources": [
+        {
+          "exchange": "BSE",
+          "source_name": "BSE Corporate Announcements",
+          "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/f4467b05-81b3-44a7-815d-eccb9a7536b6.pdf",
+          "published_at": "2027-01-01T01:33:41+05:30"
+        },
+        {
+          "exchange": "NSE",
+          "source_name": "NSE RSS Feeds",
+          "source_url": "https://nsearchives.nseindia.in/corporate/ACC_1_01012027013935_ACC_Effectiveness_of_Scheme.pdf",
+          "published_at": "2027-01-01T01:46:01+05:30"
+        },
+        {
+          "exchange": "NSE",
+          "source_name": "NSE RSS Feeds",
+          "source_url": "https://nsearchives.nseindia.in/corporate/ACC_1_01012027014858_ACC_Effectiveness_of_Scheme.pdf",
+          "published_at": "2027-01-01T01:49:24+05:30"
+        }
+      ],
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "DATA NOT VERIFIED",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "DATA NOT VERIFIED",
+        "promoter_holding_change": "DATA NOT VERIFIED",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "DATA NOT VERIFIED",
+        "counterparty": "DATA NOT VERIFIED",
+        "extracted_points": [
+          "Source: BSE Corporate Announcements (NSE & BSE)",
+          "Original disclosure category: Company Update / Scheme of Arrangement"
+        ]
+      },
+      "high_priority_rationale": [
+        "Corporate restructuring / strategic transaction classified under Merger."
+      ],
+      "interpretation": {
+        "methodology": "M&A & Strategic Transaction Analysis v1.0",
+        "rule_inputs": [
+          {
+            "label": "Deal Consideration",
+            "value": "DATA NOT VERIFIED",
+            "status": "UNVERIFIED"
+          },
+          {
+            "label": "Ownership %",
+            "value": "DATA NOT VERIFIED",
+            "status": "UNVERIFIED"
+          }
+        ],
+        "rule_notes": "Corporate restructuring / strategic transaction classified under Merger.",
+        "what_to_monitor": [
+          "Definitive agreement conditions, regulatory approvals, and financial closure."
+        ]
+      },
+      "positive_factors": [
+        "Formal exchange/regulator transparency preserved with direct source link."
+      ],
+      "risk_factors": [
+        "Binding consideration, margin contribution, and timeline require full PDF verification."
+      ],
+      "unverified_fields": [
+        "Verified company-to-sector classification"
+      ],
+      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
+      "duplicate_group_id": "DUP-20270101-3269683D",
+      "last_updated": "2027-01-01T01:58:01+05:30"
+    },
+    {
+      "event_id": "MITS-EVT-20270101-ACC-2070EEC6",
+      "is_demo": false,
+      "company_name": "ACC Limited",
+      "symbol": "ACC",
+      "bse_code": "500410",
+      "isin": "INE012A01025",
+      "mapping_status": "VERIFIED_NSE_MASTER",
+      "exchange": "BSE",
+      "sector": "Others",
+      "company_profile": {
+        "industry": "Corp. Action",
+        "market_cap_tier": "DATA NOT VERIFIED",
+        "listing_exchange": "BSE"
+      },
+      "headline": "Intimation of Record Date in the Matter of Scheme of Amalgamation of ACC Limited with Ambuja Cements Limited",
+      "original_announcement": "ACC Ltd - 500410 - Intimation Of Record Date In The Matter Of Scheme Of Amalgamation Of ACC Limited With Ambuja Cements Limited | Intimation of Record Date in the Matter of Scheme of Amalgamation of ACC Limited with Ambuja Cements Limited",
+      "summary": "ACC Limited — Merger disclosure collected from BSE Corporate Announcements.",
+      "event_category": "Merger",
+      "classification_confidence": "HIGH",
+      "needs_review": false,
+      "priority": "HIGH ATTENTION",
+      "priority_score": 76,
+      "impact_classification": "MIXED IMPACT",
+      "event_date": "2027-01-01",
+      "published_at": "2027-01-01T01:30:03+05:30",
+      "collected_at": "2027-01-01T01:58:00+05:30",
+      "source_name": "BSE Corporate Announcements",
+      "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/4452c003-cde6-439e-999d-56d6eeed2f58.pdf",
+      "alternate_sources": [
+        {
+          "exchange": "BSE",
+          "source_name": "BSE Corporate Announcements",
+          "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/4452c003-cde6-439e-999d-56d6eeed2f58.pdf",
+          "published_at": "2027-01-01T01:30:03+05:30"
+        }
+      ],
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "DATA NOT VERIFIED",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "DATA NOT VERIFIED",
+        "promoter_holding_change": "DATA NOT VERIFIED",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "DATA NOT VERIFIED",
+        "counterparty": "DATA NOT VERIFIED",
+        "extracted_points": [
+          "Source: BSE Corporate Announcements (BSE)",
+          "Original disclosure category: Corp. Action / Record Date"
+        ]
+      },
+      "high_priority_rationale": [
+        "Corporate restructuring / strategic transaction classified under Merger."
+      ],
+      "interpretation": {
+        "methodology": "M&A & Strategic Transaction Analysis v1.0",
+        "rule_inputs": [
+          {
+            "label": "Deal Consideration",
+            "value": "DATA NOT VERIFIED",
+            "status": "UNVERIFIED"
+          },
+          {
+            "label": "Ownership %",
+            "value": "DATA NOT VERIFIED",
+            "status": "UNVERIFIED"
+          }
+        ],
+        "rule_notes": "Corporate restructuring / strategic transaction classified under Merger.",
+        "what_to_monitor": [
+          "Definitive agreement conditions, regulatory approvals, and financial closure."
+        ]
+      },
+      "positive_factors": [
+        "Formal exchange/regulator transparency preserved with direct source link."
+      ],
+      "risk_factors": [
+        "Binding consideration, margin contribution, and timeline require full PDF verification."
+      ],
+      "unverified_fields": [
+        "Verified company-to-sector classification"
+      ],
+      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
+      "duplicate_group_id": "DUP-20270101-2070EEC6",
+      "last_updated": "2027-01-01T01:58:01+05:30"
+    },
+    {
+      "event_id": "MITS-EVT-20270101-AMBUJACEM-8838E7B1",
+      "is_demo": false,
+      "company_name": "Ambuja Cements Limited",
+      "symbol": "AMBUJACEM",
+      "bse_code": "500425",
+      "isin": "INE079A01024",
+      "mapping_status": "VERIFIED_NSE_MASTER",
+      "exchange": "NSE & BSE",
+      "sector": "Others",
+      "company_profile": {
+        "industry": "Company Update",
+        "market_cap_tier": "DATA NOT VERIFIED",
+        "listing_exchange": "NSE & BSE"
+      },
+      "headline": "Effectiveness of Scheme of Amalgamation of Orient Cement Limited with Ambuja Cements Limited",
+      "original_announcement": "Ambuja Cements Ltd - 500425 - Announcement under Regulation 30 (LODR)-Scheme of Arrangement | Effectiveness of Scheme of Amalgamation of Orient Cement Limited with Ambuja Cements Limited",
+      "summary": "Ambuja Cements Limited — Merger disclosure collected from BSE Corporate Announcements.",
+      "event_category": "Merger",
+      "classification_confidence": "HIGH",
+      "needs_review": false,
+      "priority": "HIGH ATTENTION",
+      "priority_score": 76,
+      "impact_classification": "MIXED IMPACT",
+      "event_date": "2027-01-01",
+      "published_at": "2027-01-01T01:28:44+05:30",
+      "collected_at": "2027-01-01T01:58:00+05:30",
+      "source_name": "BSE Corporate Announcements",
+      "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/6863ce6d-4604-42a7-a15e-8c6f6291706b.pdf",
+      "alternate_sources": [
+        {
+          "exchange": "BSE",
+          "source_name": "BSE Corporate Announcements",
+          "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/6863ce6d-4604-42a7-a15e-8c6f6291706b.pdf",
+          "published_at": "2027-01-01T01:28:44+05:30"
+        },
+        {
+          "exchange": "BSE",
+          "source_name": "BSE Corporate Announcements",
+          "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/0d598e17-68f3-49cf-9f6f-c7a1289c75af.pdf",
+          "published_at": "2027-01-01T01:49:16+05:30"
+        },
+        {
+          "exchange": "NSE",
+          "source_name": "NSE RSS Feeds",
+          "source_url": "https://nsearchives.nseindia.in/corporate/AMBUJACEM_01012027013658_ACL_EffectivenessofScheme.pdf",
+          "published_at": "2027-01-01T01:38:33+05:30"
+        },
+        {
+          "exchange": "NSE",
+          "source_name": "NSE RSS Feeds",
+          "source_url": "https://nsearchives.nseindia.in/corporate/AMBUJACEM_01012027013936_ACL_EffectivenessofScheme.pdf",
+          "published_at": "2027-01-01T01:40:04+05:30"
+        }
+      ],
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "DATA NOT VERIFIED",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "DATA NOT VERIFIED",
+        "promoter_holding_change": "DATA NOT VERIFIED",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "DATA NOT VERIFIED",
+        "counterparty": "DATA NOT VERIFIED",
+        "extracted_points": [
+          "Source: BSE Corporate Announcements (NSE & BSE)",
+          "Original disclosure category: Company Update / Scheme of Arrangement"
+        ]
+      },
+      "high_priority_rationale": [
+        "Corporate restructuring / strategic transaction classified under Merger."
+      ],
+      "interpretation": {
+        "methodology": "M&A & Strategic Transaction Analysis v1.0",
+        "rule_inputs": [
+          {
+            "label": "Deal Consideration",
+            "value": "DATA NOT VERIFIED",
+            "status": "UNVERIFIED"
+          },
+          {
+            "label": "Ownership %",
+            "value": "DATA NOT VERIFIED",
+            "status": "UNVERIFIED"
+          }
+        ],
+        "rule_notes": "Corporate restructuring / strategic transaction classified under Merger.",
+        "what_to_monitor": [
+          "Definitive agreement conditions, regulatory approvals, and financial closure."
+        ]
+      },
+      "positive_factors": [
+        "Formal exchange/regulator transparency preserved with direct source link."
+      ],
+      "risk_factors": [
+        "Binding consideration, margin contribution, and timeline require full PDF verification."
+      ],
+      "unverified_fields": [
+        "Verified company-to-sector classification"
+      ],
+      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
+      "duplicate_group_id": "DUP-20270101-8838E7B1",
+      "last_updated": "2027-01-01T01:58:01+05:30"
+    },
+    {
+      "event_id": "MITS-EVT-20270101-AMBUJACEM-9B74BDA7",
+      "is_demo": false,
+      "company_name": "Ambuja Cements Limited",
+      "symbol": "AMBUJACEM",
+      "bse_code": "500425",
+      "isin": "INE079A01024",
+      "mapping_status": "VERIFIED_NSE_MASTER",
+      "exchange": "BSE",
+      "sector": "Others",
+      "company_profile": {
+        "industry": "Corp. Action",
+        "market_cap_tier": "DATA NOT VERIFIED",
+        "listing_exchange": "BSE"
+      },
+      "headline": "Intimation of Record Date in the matter of Scheme of Amalgamation of Orient Cement Limited with Ambuja Cements Limited",
+      "original_announcement": "Ambuja Cements Ltd - 500425 - Intimation Of Record Date In The Matter Of Scheme Of Amalgamation Of Orient Cement Limited With Ambuja Cements Limited | Intimation of Record Date in the matter of Scheme of Amalgamation of Orient Cement Limited with Ambuja Cements Limited",
+      "summary": "Ambuja Cements Limited — Merger disclosure collected from BSE Corporate Announcements.",
+      "event_category": "Merger",
+      "classification_confidence": "HIGH",
+      "needs_review": false,
+      "priority": "HIGH ATTENTION",
+      "priority_score": 76,
+      "impact_classification": "MIXED IMPACT",
+      "event_date": "2027-01-01",
+      "published_at": "2027-01-01T01:27:04+05:30",
+      "collected_at": "2027-01-01T01:58:00+05:30",
+      "source_name": "BSE Corporate Announcements",
+      "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/e23eb4c7-55e4-4c0d-b7df-679d4e84fef7.pdf",
+      "alternate_sources": [
+        {
+          "exchange": "BSE",
+          "source_name": "BSE Corporate Announcements",
+          "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/e23eb4c7-55e4-4c0d-b7df-679d4e84fef7.pdf",
+          "published_at": "2027-01-01T01:27:04+05:30"
+        }
+      ],
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "DATA NOT VERIFIED",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "DATA NOT VERIFIED",
+        "promoter_holding_change": "DATA NOT VERIFIED",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "DATA NOT VERIFIED",
+        "counterparty": "DATA NOT VERIFIED",
+        "extracted_points": [
+          "Source: BSE Corporate Announcements (BSE)",
+          "Original disclosure category: Corp. Action / Record Date"
+        ]
+      },
+      "high_priority_rationale": [
+        "Corporate restructuring / strategic transaction classified under Merger."
+      ],
+      "interpretation": {
+        "methodology": "M&A & Strategic Transaction Analysis v1.0",
+        "rule_inputs": [
+          {
+            "label": "Deal Consideration",
+            "value": "DATA NOT VERIFIED",
+            "status": "UNVERIFIED"
+          },
+          {
+            "label": "Ownership %",
+            "value": "DATA NOT VERIFIED",
+            "status": "UNVERIFIED"
+          }
+        ],
+        "rule_notes": "Corporate restructuring / strategic transaction classified under Merger.",
+        "what_to_monitor": [
+          "Definitive agreement conditions, regulatory approvals, and financial closure."
+        ]
+      },
+      "positive_factors": [
+        "Formal exchange/regulator transparency preserved with direct source link."
+      ],
+      "risk_factors": [
+        "Binding consideration, margin contribution, and timeline require full PDF verification."
+      ],
+      "unverified_fields": [
+        "Verified company-to-sector classification"
+      ],
+      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
+      "duplicate_group_id": "DUP-20270101-9B74BDA7",
+      "last_updated": "2027-01-01T01:58:01+05:30"
+    },
+    {
+      "event_id": "MITS-EVT-20270101-ORIENTCEM-62874852",
+      "is_demo": false,
+      "company_name": "Orient Cement Limited",
+      "symbol": "ORIENTCEM",
+      "bse_code": "535754",
+      "isin": "INE876N01018",
+      "mapping_status": "VERIFIED_NSE_MASTER",
+      "exchange": "NSE & BSE",
+      "sector": "Others",
+      "company_profile": {
+        "industry": "Company Update",
+        "market_cap_tier": "DATA NOT VERIFIED",
+        "listing_exchange": "NSE & BSE"
+      },
+      "headline": "Effectiveness of Scheme of Amalgamation of Orient Cement Limited with Ambuja Cements Limited",
+      "original_announcement": "Orient Cement Ltd - 535754 - Announcement under Regulation 30 (LODR)-Scheme of Arrangement | Effectiveness of Scheme of Amalgamation of Orient Cement Limited with Ambuja Cements Limited",
+      "summary": "Orient Cement Limited — Merger disclosure collected from BSE Corporate Announcements.",
+      "event_category": "Merger",
+      "classification_confidence": "HIGH",
+      "needs_review": false,
+      "priority": "HIGH ATTENTION",
+      "priority_score": 76,
+      "impact_classification": "MIXED IMPACT",
+      "event_date": "2027-01-01",
+      "published_at": "2027-01-01T01:18:58+05:30",
+      "collected_at": "2027-01-01T01:58:00+05:30",
+      "source_name": "BSE Corporate Announcements",
+      "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/50691a70-d3e4-4e50-a3cf-295ff6d3e530.pdf",
+      "alternate_sources": [
+        {
+          "exchange": "BSE",
+          "source_name": "BSE Corporate Announcements",
+          "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/50691a70-d3e4-4e50-a3cf-295ff6d3e530.pdf",
+          "published_at": "2027-01-01T01:18:58+05:30"
+        },
+        {
+          "exchange": "NSE",
+          "source_name": "NSE RSS Feeds",
+          "source_url": "https://nsearchives.nseindia.in/corporate/ORIENTCEM_01012027011648_OCL_EffectivenessofScheme.pdf",
+          "published_at": "2027-01-01T01:25:29+05:30"
+        },
+        {
+          "exchange": "NSE",
+          "source_name": "NSE RSS Feeds",
+          "source_url": "https://nsearchives.nseindia.in/corporate/ORIENTCEM_01012027013505_OCL_EffectivenessofScheme.pdf",
+          "published_at": "2027-01-01T01:35:34+05:30"
+        }
+      ],
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "DATA NOT VERIFIED",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "DATA NOT VERIFIED",
+        "promoter_holding_change": "DATA NOT VERIFIED",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "DATA NOT VERIFIED",
+        "counterparty": "DATA NOT VERIFIED",
+        "extracted_points": [
+          "Source: BSE Corporate Announcements (NSE & BSE)",
+          "Original disclosure category: Company Update / Scheme of Arrangement"
+        ]
+      },
+      "high_priority_rationale": [
+        "Corporate restructuring / strategic transaction classified under Merger."
+      ],
+      "interpretation": {
+        "methodology": "M&A & Strategic Transaction Analysis v1.0",
+        "rule_inputs": [
+          {
+            "label": "Deal Consideration",
+            "value": "DATA NOT VERIFIED",
+            "status": "UNVERIFIED"
+          },
+          {
+            "label": "Ownership %",
+            "value": "DATA NOT VERIFIED",
+            "status": "UNVERIFIED"
+          }
+        ],
+        "rule_notes": "Corporate restructuring / strategic transaction classified under Merger.",
+        "what_to_monitor": [
+          "Definitive agreement conditions, regulatory approvals, and financial closure."
+        ]
+      },
+      "positive_factors": [
+        "Formal exchange/regulator transparency preserved with direct source link."
+      ],
+      "risk_factors": [
+        "Binding consideration, margin contribution, and timeline require full PDF verification."
+      ],
+      "unverified_fields": [
+        "Verified company-to-sector classification"
+      ],
+      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
+      "duplicate_group_id": "DUP-20270101-62874852",
+      "last_updated": "2027-01-01T01:58:01+05:30"
+    },
+    {
+      "event_id": "MITS-EVT-20270101-SETL-94E92054",
+      "is_demo": false,
+      "company_name": "Standard Engineering Technology Limited",
+      "symbol": "SETL",
+      "bse_code": "544333",
+      "isin": "INE0M4D01010",
+      "mapping_status": "VERIFIED_NSE_MASTER",
+      "exchange": "BSE",
+      "sector": "Others",
+      "company_profile": {
+        "industry": "Company Update",
+        "market_cap_tier": "DATA NOT VERIFIED",
+        "listing_exchange": "BSE"
+      },
+      "headline": "Please see annexed enclosure",
+      "original_announcement": "Standard Engineering Technology Ltd - 544333 - Announcement under Regulation 30 (LODR)-Credit Rating | Please see annexed enclosure",
+      "summary": "Standard Engineering Technology Limited — Credit Rating Changes disclosure collected from BSE Corporate Announcements.",
+      "event_category": "Credit Rating Changes",
+      "classification_confidence": "HIGH",
+      "needs_review": false,
+      "priority": "MODERATE",
+      "priority_score": 44,
+      "impact_classification": "INFORMATIONAL",
+      "event_date": "2027-01-01",
+      "published_at": "2027-01-01T01:18:45+05:30",
+      "collected_at": "2027-01-01T01:58:00+05:30",
+      "source_name": "BSE Corporate Announcements",
+      "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/0c4d87b1-2a11-4665-87f0-b0c077e6f3be.pdf",
+      "alternate_sources": [
+        {
+          "exchange": "BSE",
+          "source_name": "BSE Corporate Announcements",
+          "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/0c4d87b1-2a11-4665-87f0-b0c077e6f3be.pdf",
+          "published_at": "2027-01-01T01:18:45+05:30"
+        }
+      ],
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "DATA NOT VERIFIED",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "DATA NOT VERIFIED",
+        "promoter_holding_change": "DATA NOT VERIFIED",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "DATA NOT VERIFIED",
+        "counterparty": "DATA NOT VERIFIED",
+        "extracted_points": [
+          "Source: BSE Corporate Announcements (BSE)",
+          "Original disclosure category: Company Update / Credit Rating"
+        ]
+      },
+      "high_priority_rationale": [
+        "Credit rating reaffirmation disclosed."
+      ],
+      "interpretation": {
+        "methodology": "Credit & Rating Rule Set v1.0",
+        "rule_inputs": [
+          {
+            "label": "Rating Context",
+            "value": "INFORMATIONAL",
+            "status": "VERIFIED"
+          }
+        ],
+        "rule_notes": "Credit rating reaffirmation disclosed.",
+        "what_to_monitor": [
+          "Full rating rationale PDF covering debt quantum and liquidity."
+        ]
+      },
+      "positive_factors": [
+        "Formal exchange/regulator transparency preserved with direct source link."
+      ],
+      "risk_factors": [
+        "Full quantitative context should be verified directly in the attached source PDF."
+      ],
+      "unverified_fields": [
+        "Verified company-to-sector classification"
+      ],
+      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
+      "duplicate_group_id": "DUP-20270101-94E92054",
+      "last_updated": "2027-01-01T01:58:01+05:30"
+    },
+    {
+      "event_id": "MITS-EVT-20270101-SETL-BC96146A",
+      "is_demo": false,
+      "company_name": "Standard Engineering Technology Limited",
+      "symbol": "SETL",
+      "bse_code": null,
+      "isin": "INE0M4D01010",
+      "mapping_status": "VERIFIED_NSE_MASTER",
+      "exchange": "NSE",
+      "sector": "Others",
+      "company_profile": {
+        "industry": "NSE RSS Disclosure",
+        "market_cap_tier": "DATA NOT VERIFIED",
+        "listing_exchange": "NSE"
+      },
+      "headline": "About Credit Rating",
+      "original_announcement": "Standard Engineering Technology Limited has informed the Exchange about Credit Rating |SUBJECT: Credit Rating",
+      "summary": "Standard Engineering Technology Limited — Credit Rating Changes disclosure collected from NSE RSS Feeds.",
+      "event_category": "Credit Rating Changes",
+      "classification_confidence": "HIGH",
+      "needs_review": false,
+      "priority": "MODERATE",
+      "priority_score": 44,
+      "impact_classification": "INFORMATIONAL",
+      "event_date": "2027-01-01",
+      "published_at": "2027-01-01T01:15:52+05:30",
+      "collected_at": "2027-01-01T01:58:00+05:30",
+      "source_name": "NSE RSS Feeds",
+      "source_url": "https://nsearchives.nseindia.in/corporate/SGLTPL_01012027011523_SETLCrisilRatingIntimation01Jan2027final.pdf",
+      "alternate_sources": [
+        {
+          "exchange": "NSE",
+          "source_name": "NSE RSS Feeds",
+          "source_url": "https://nsearchives.nseindia.in/corporate/SGLTPL_01012027011523_SETLCrisilRatingIntimation01Jan2027final.pdf",
+          "published_at": "2027-01-01T01:15:52+05:30"
+        }
+      ],
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "DATA NOT VERIFIED",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "DATA NOT VERIFIED",
+        "promoter_holding_change": "DATA NOT VERIFIED",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "DATA NOT VERIFIED",
+        "counterparty": "DATA NOT VERIFIED",
+        "extracted_points": [
+          "Source: NSE RSS Feeds (NSE)",
+          "Original disclosure category: NSE RSS Disclosure / Online Announcements"
+        ]
+      },
+      "high_priority_rationale": [
+        "Credit rating reaffirmation disclosed."
+      ],
+      "interpretation": {
+        "methodology": "Credit & Rating Rule Set v1.0",
+        "rule_inputs": [
+          {
+            "label": "Rating Context",
+            "value": "INFORMATIONAL",
+            "status": "VERIFIED"
+          }
+        ],
+        "rule_notes": "Credit rating reaffirmation disclosed.",
+        "what_to_monitor": [
+          "Full rating rationale PDF covering debt quantum and liquidity."
+        ]
+      },
+      "positive_factors": [
+        "Formal exchange/regulator transparency preserved with direct source link."
+      ],
+      "risk_factors": [
+        "Full quantitative context should be verified directly in the attached source PDF."
+      ],
+      "unverified_fields": [
+        "Verified company-to-sector classification"
+      ],
+      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
+      "duplicate_group_id": "DUP-20270101-BC96146A",
+      "last_updated": "2027-01-01T01:58:01+05:30"
+    },
+    {
+      "event_id": "MITS-EVT-20270101-ORIENTCEM-BF83B881",
+      "is_demo": false,
+      "company_name": "Orient Cement Limited",
+      "symbol": "ORIENTCEM",
+      "bse_code": "535754",
+      "isin": "INE876N01018",
+      "mapping_status": "VERIFIED_NSE_MASTER",
+      "exchange": "BSE",
+      "sector": "Others",
+      "company_profile": {
+        "industry": "Corp. Action",
+        "market_cap_tier": "DATA NOT VERIFIED",
+        "listing_exchange": "BSE"
+      },
+      "headline": "Intimation of Record Date in the matter of Scheme of Amalgamation of Orient Cement Limited with Ambuja Cements Limited",
+      "original_announcement": "Orient Cement Ltd - 535754 - Intimation Of Record Date In The Matter Of Scheme Of Amalgamation Of Orient Cement Limited With Ambuja Cements Limited | Intimation of Record Date in the matter of Scheme of Amalgamation of Orient Cement Limited with Ambuja Cements Limited",
+      "summary": "Orient Cement Limited — Merger disclosure collected from BSE Corporate Announcements.",
+      "event_category": "Merger",
+      "classification_confidence": "HIGH",
+      "needs_review": false,
+      "priority": "HIGH ATTENTION",
+      "priority_score": 76,
+      "impact_classification": "MIXED IMPACT",
+      "event_date": "2027-01-01",
+      "published_at": "2027-01-01T01:12:12+05:30",
+      "collected_at": "2027-01-01T01:58:00+05:30",
+      "source_name": "BSE Corporate Announcements",
+      "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/9bcbd048-bf5e-4af2-9fa9-2aa0669041d5.pdf",
+      "alternate_sources": [
+        {
+          "exchange": "BSE",
+          "source_name": "BSE Corporate Announcements",
+          "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/9bcbd048-bf5e-4af2-9fa9-2aa0669041d5.pdf",
+          "published_at": "2027-01-01T01:12:12+05:30"
+        }
+      ],
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "DATA NOT VERIFIED",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "DATA NOT VERIFIED",
+        "promoter_holding_change": "DATA NOT VERIFIED",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "DATA NOT VERIFIED",
+        "counterparty": "DATA NOT VERIFIED",
+        "extracted_points": [
+          "Source: BSE Corporate Announcements (BSE)",
+          "Original disclosure category: Corp. Action / Record Date"
+        ]
+      },
+      "high_priority_rationale": [
+        "Corporate restructuring / strategic transaction classified under Merger."
+      ],
+      "interpretation": {
+        "methodology": "M&A & Strategic Transaction Analysis v1.0",
+        "rule_inputs": [
+          {
+            "label": "Deal Consideration",
+            "value": "DATA NOT VERIFIED",
+            "status": "UNVERIFIED"
+          },
+          {
+            "label": "Ownership %",
+            "value": "DATA NOT VERIFIED",
+            "status": "UNVERIFIED"
+          }
+        ],
+        "rule_notes": "Corporate restructuring / strategic transaction classified under Merger.",
+        "what_to_monitor": [
+          "Definitive agreement conditions, regulatory approvals, and financial closure."
+        ]
+      },
+      "positive_factors": [
+        "Formal exchange/regulator transparency preserved with direct source link."
+      ],
+      "risk_factors": [
+        "Binding consideration, margin contribution, and timeline require full PDF verification."
+      ],
+      "unverified_fields": [
+        "Verified company-to-sector classification"
+      ],
+      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
+      "duplicate_group_id": "DUP-20270101-BF83B881",
+      "last_updated": "2027-01-01T01:58:01+05:30"
+    },
+    {
+      "event_id": "MITS-EVT-20270101-KOTAKBANK-7168CFC2",
+      "is_demo": false,
+      "company_name": "Kotak Mahindra Bank Limited",
+      "symbol": "KOTAKBANK",
+      "bse_code": null,
+      "isin": "INE237A01036",
+      "mapping_status": "VERIFIED_NSE_MASTER",
+      "exchange": "NSE",
+      "sector": "Banking",
+      "company_profile": {
+        "industry": "NSE RSS Disclosure",
+        "market_cap_tier": "DATA NOT VERIFIED",
+        "listing_exchange": "NSE"
+      },
+      "headline": "Updates",
+      "original_announcement": "Updates |SUBJECT: Updates",
+      "summary": "Kotak Mahindra Bank Limited — Other Important Announcements disclosure collected from NSE RSS Feeds.",
+      "event_category": "Other Important Announcements",
+      "classification_confidence": "NEEDS_REVIEW",
+      "needs_review": true,
+      "priority": "LOW PRIORITY",
+      "priority_score": 28,
+      "impact_classification": "INFORMATIONAL",
+      "event_date": "2027-01-01",
+      "published_at": "2027-01-01T00:26:22+05:30",
+      "collected_at": "2027-01-01T01:58:00+05:30",
+      "source_name": "NSE RSS Feeds",
+      "source_url": "https://nsearchives.nseindia.in/content/debt/WDM/KMBLOMKAR_01012027002517_KMBLReg30_5_.pdf",
+      "alternate_sources": [
+        {
+          "exchange": "NSE",
+          "source_name": "NSE RSS Feeds",
+          "source_url": "https://nsearchives.nseindia.in/content/debt/WDM/KMBLOMKAR_01012027002517_KMBLReg30_5_.pdf",
+          "published_at": "2027-01-01T00:26:22+05:30"
+        },
+        {
+          "exchange": "NSE",
+          "source_name": "NSE RSS Feeds",
+          "source_url": "https://nsearchives.nseindia.in/content/debt/WDM/KMBLOMKAR_01012027002323_KMBLUpdateJan12027.pdf",
+          "published_at": "2027-01-01T00:23:53+05:30"
+        }
+      ],
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "DATA NOT VERIFIED",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "DATA NOT VERIFIED",
+        "promoter_holding_change": "DATA NOT VERIFIED",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "DATA NOT VERIFIED",
+        "counterparty": "DATA NOT VERIFIED",
+        "extracted_points": [
+          "Source: NSE RSS Feeds (NSE)",
+          "Original disclosure category: NSE RSS Disclosure / Online Announcements"
+        ]
+      },
+      "high_priority_rationale": [
+        "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns."
+      ],
+      "interpretation": {
+        "methodology": "General Materiality Screen v1.0",
+        "rule_inputs": [
+          {
+            "label": "Classification Confidence",
+            "value": "NEEDS_REVIEW",
+            "status": "VERIFIED"
+          }
+        ],
+        "rule_notes": "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns.",
+        "what_to_monitor": [
+          "Verify attached filing PDF if further operational details are required."
+        ]
+      },
+      "positive_factors": [
+        "Formal exchange/regulator transparency preserved with direct source link."
+      ],
+      "risk_factors": [
+        "Full quantitative context should be verified directly in the attached source PDF."
+      ],
+      "unverified_fields": [],
+      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
+      "duplicate_group_id": "DUP-20270101-7168CFC2",
+      "last_updated": "2027-01-01T01:58:01+05:30"
+    },
+    {
+      "event_id": "MITS-EVT-20270101-KOTAKBANK-74101384",
+      "is_demo": false,
+      "company_name": "Kotak Mahindra Bank Limited",
+      "symbol": "KOTAKBANK",
+      "bse_code": "500247",
+      "isin": "INE237A01036",
+      "mapping_status": "VERIFIED_NSE_MASTER",
+      "exchange": "NSE & BSE",
+      "sector": "Banking",
+      "company_profile": {
+        "industry": "Company Update",
+        "market_cap_tier": "DATA NOT VERIFIED",
+        "listing_exchange": "NSE & BSE"
+      },
+      "headline": "Intimation attached.",
+      "original_announcement": "Kotak Mahindra Bank Ltd - 500247 - Updated List Of Key Managerial Personnel For The Purpose Of Determining Materiality Of Events Or Information And For Making Disclosures To Stock Exchanges Under Regulation 30(5) Of The SEBI (Listing Obligations And Disclosure Requirements) Regulations, 2015 | Intimation attached.",
+      "summary": "Kotak Mahindra Bank Limited — Other Important Announcements disclosure collected from BSE Corporate Announcements.",
+      "event_category": "Other Important Announcements",
+      "classification_confidence": "NEEDS_REVIEW",
+      "needs_review": true,
+      "priority": "LOW PRIORITY",
+      "priority_score": 28,
+      "impact_classification": "INFORMATIONAL",
+      "event_date": "2027-01-01",
+      "published_at": "2027-01-01T00:19:52+05:30",
+      "collected_at": "2027-01-01T01:58:00+05:30",
+      "source_name": "BSE Corporate Announcements",
+      "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/fab832de-1028-401c-9f96-fd67d7a436d5.pdf",
+      "alternate_sources": [
+        {
+          "exchange": "BSE",
+          "source_name": "BSE Corporate Announcements",
+          "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/fab832de-1028-401c-9f96-fd67d7a436d5.pdf",
+          "published_at": "2027-01-01T00:19:52+05:30"
+        },
+        {
+          "exchange": "NSE",
+          "source_name": "NSE RSS Feeds",
+          "source_url": "https://nsearchives.nseindia.in/corporate/KMBLOMKAR_01012027001618_KMBLReg30_5_.pdf",
+          "published_at": "2027-01-01T00:17:14+05:30"
+        }
+      ],
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "DATA NOT VERIFIED",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "DATA NOT VERIFIED",
+        "promoter_holding_change": "DATA NOT VERIFIED",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "DATA NOT VERIFIED",
+        "counterparty": "DATA NOT VERIFIED",
+        "extracted_points": [
+          "Source: BSE Corporate Announcements (NSE & BSE)",
+          "Original disclosure category: Company Update / General"
+        ]
+      },
+      "high_priority_rationale": [
+        "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns."
+      ],
+      "interpretation": {
+        "methodology": "General Materiality Screen v1.0",
+        "rule_inputs": [
+          {
+            "label": "Classification Confidence",
+            "value": "NEEDS_REVIEW",
+            "status": "VERIFIED"
+          }
+        ],
+        "rule_notes": "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns.",
+        "what_to_monitor": [
+          "Verify attached filing PDF if further operational details are required."
+        ]
+      },
+      "positive_factors": [
+        "Formal exchange/regulator transparency preserved with direct source link."
+      ],
+      "risk_factors": [
+        "Full quantitative context should be verified directly in the attached source PDF."
+      ],
+      "unverified_fields": [],
+      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
+      "duplicate_group_id": "DUP-20270101-74101384",
+      "last_updated": "2027-01-01T01:58:01+05:30"
+    },
+    {
+      "event_id": "MITS-EVT-20270101-KOTAKBANK-D7765343",
+      "is_demo": false,
+      "company_name": "Kotak Mahindra Bank Limited",
+      "symbol": "KOTAKBANK",
+      "bse_code": null,
+      "isin": "INE237A01036",
+      "mapping_status": "VERIFIED_NSE_MASTER",
+      "exchange": "NSE",
+      "sector": "Banking",
+      "company_profile": {
+        "industry": "NSE RSS Disclosure",
+        "market_cap_tier": "DATA NOT VERIFIED",
+        "listing_exchange": "NSE"
+      },
+      "headline": "About General Updates.",
+      "original_announcement": "Kotak Mahindra Bank Limited has informed the Exchange about General Updates. |SUBJECT: General Updates",
+      "summary": "Kotak Mahindra Bank Limited — Other Important Announcements disclosure collected from NSE RSS Feeds.",
+      "event_category": "Other Important Announcements",
+      "classification_confidence": "NEEDS_REVIEW",
+      "needs_review": true,
+      "priority": "LOW PRIORITY",
+      "priority_score": 28,
+      "impact_classification": "INFORMATIONAL",
+      "event_date": "2027-01-01",
+      "published_at": "2027-01-01T00:09:12+05:30",
+      "collected_at": "2027-01-01T01:58:00+05:30",
+      "source_name": "NSE RSS Feeds",
+      "source_url": "https://nsearchives.nseindia.in/corporate/KMBLOMKAR_01012027000749_KMBLUpdateJan12027.pdf",
+      "alternate_sources": [
+        {
+          "exchange": "NSE",
+          "source_name": "NSE RSS Feeds",
+          "source_url": "https://nsearchives.nseindia.in/corporate/KMBLOMKAR_01012027000749_KMBLUpdateJan12027.pdf",
+          "published_at": "2027-01-01T00:09:12+05:30"
+        }
+      ],
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "DATA NOT VERIFIED",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "DATA NOT VERIFIED",
+        "promoter_holding_change": "DATA NOT VERIFIED",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "DATA NOT VERIFIED",
+        "counterparty": "DATA NOT VERIFIED",
+        "extracted_points": [
+          "Source: NSE RSS Feeds (NSE)",
+          "Original disclosure category: NSE RSS Disclosure / Online Announcements"
+        ]
+      },
+      "high_priority_rationale": [
+        "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns."
+      ],
+      "interpretation": {
+        "methodology": "General Materiality Screen v1.0",
+        "rule_inputs": [
+          {
+            "label": "Classification Confidence",
+            "value": "NEEDS_REVIEW",
+            "status": "VERIFIED"
+          }
+        ],
+        "rule_notes": "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns.",
+        "what_to_monitor": [
+          "Verify attached filing PDF if further operational details are required."
+        ]
+      },
+      "positive_factors": [
+        "Formal exchange/regulator transparency preserved with direct source link."
+      ],
+      "risk_factors": [
+        "Full quantitative context should be verified directly in the attached source PDF."
+      ],
+      "unverified_fields": [],
+      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
+      "duplicate_group_id": "DUP-20270101-D7765343",
+      "last_updated": "2027-01-01T01:58:01+05:30"
+    }
+  ]
+}

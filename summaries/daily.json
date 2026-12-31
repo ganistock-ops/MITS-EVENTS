@@ -1,11 +1,11 @@
 {
   "schema_version": "1.0.0",
   "dataset_mode": "LIVE",
-  "last_updated": "2026-12-31T05:25:27+05:30",
-  "active_reference_date": "2026-12-31",
+  "last_updated": "2027-01-01T01:58:01+05:30",
+  "active_reference_date": "2027-01-01",
   "rolling_window_totals": {
     "total_events": 250,
-    "high_attention": 7,
+    "high_attention": 15,
     "important": 9,
     "positive_candidates": 0,
     "negative_risks": 1,
@@ -13,37 +13,72 @@
     "governance_alerts": 2,
     "shareholder_events": 0,
     "by_priority": {
-      "LOW PRIORITY": 197,
-      "MODERATE": 37,
-      "IMPORTANT": 9,
-      "HIGH ATTENTION": 7
+      "HIGH ATTENTION": 15,
+      "MODERATE": 36,
+      "LOW PRIORITY": 190,
+      "IMPORTANT": 9
     },
     "by_impact": {
-      "INFORMATIONAL": 235,
-      "MIXED IMPACT": 7,
+      "MIXED IMPACT": 15,
+      "INFORMATIONAL": 227,
       "GOVERNANCE ALERT": 2,
       "DILUTION CHECK": 5,
       "NEGATIVE RISK": 1
     },
     "by_sector": {
-      "Others": 247,
-      "Banking": 1,
+      "Others": 244,
+      "Banking": 4,
       "Pharmaceuticals": 2
     },
     "top_important_event_ids": [
       "MITS-EVT-20261226-500357-362793CE",
-      "MITS-EVT-20261226-MAXESTATES-0B734E7E",
-      "MITS-EVT-20261226-530443-B549565B",
-      "MITS-EVT-20261226-530443-096F398D",
-      "MITS-EVT-20261226-GOODLUCK-FAEA066A",
-      "MITS-EVT-20261226-OMPOWER-02DC732A",
-      "MITS-EVT-20261226-OMPOWER-8731F993",
-      "MITS-EVT-20261227-KIRLPNU-FD957FBC",
-      "MITS-EVT-20261227-YESBANK-92216E08",
-      "MITS-EVT-20261226-532124-553738F7"
+      "MITS-EVT-20270101-AMBUJACEM-B64DCC2C",
+      "MITS-EVT-20270101-AMBUJACEM-A0BF598C",
+      "MITS-EVT-20270101-ACC-3269683D",
+      "MITS-EVT-20270101-ACC-2070EEC6",
+      "MITS-EVT-20270101-AMBUJACEM-8838E7B1",
+      "MITS-EVT-20270101-AMBUJACEM-9B74BDA7",
+      "MITS-EVT-20270101-ORIENTCEM-62874852",
+      "MITS-EVT-20270101-ORIENTCEM-BF83B881",
+      "MITS-EVT-20261226-MAXESTATES-0B734E7E"
     ]
   },
   "summaries_by_date": {
+    "2027-01-01": {
+      "total_events": 13,
+      "high_attention": 8,
+      "important": 0,
+      "positive_candidates": 0,
+      "negative_risks": 0,
+      "dilution_checks": 0,
+      "governance_alerts": 0,
+      "shareholder_events": 0,
+      "by_priority": {
+        "HIGH ATTENTION": 8,
+        "MODERATE": 2,
+        "LOW PRIORITY": 3
+      },
+      "by_impact": {
+        "MIXED IMPACT": 8,
+        "INFORMATIONAL": 5
+      },
+      "by_sector": {
+        "Others": 10,
+        "Banking": 3
+      },
+      "top_important_event_ids": [
+        "MITS-EVT-20270101-AMBUJACEM-B64DCC2C",
+        "MITS-EVT-20270101-AMBUJACEM-A0BF598C",
+        "MITS-EVT-20270101-ACC-3269683D",
+        "MITS-EVT-20270101-ACC-2070EEC6",
+        "MITS-EVT-20270101-AMBUJACEM-8838E7B1",
+        "MITS-EVT-20270101-AMBUJACEM-9B74BDA7",
+        "MITS-EVT-20270101-ORIENTCEM-62874852",
+        "MITS-EVT-20270101-ORIENTCEM-BF83B881",
+        "MITS-EVT-20270101-SETL-94E92054",
+        "MITS-EVT-20270101-SETL-BC96146A"
+      ]
+    },
     "2026-12-31": {
       "total_events": 6,
       "high_attention": 0,
