@@ -2,10 +2,173 @@
   "schema_version": "1.0.0",
   "dataset_mode": "LIVE",
   "notice": "LIVE PRODUCTION DATASET — Collected from verified official exchange/regulator feeds. Rule-based classifications are informational only and NOT investment advice.",
-  "generated_at": "2027-01-01T05:20:46+05:30",
-  "last_data_refresh_at": "2027-01-01T05:20:46+05:30",
-  "active_reference_date": "2027-01-01",
+  "generated_at": "2027-01-02T05:29:46+05:30",
+  "last_data_refresh_at": "2027-01-02T05:29:46+05:30",
+  "active_reference_date": "2027-01-02",
   "events": [
+    {
+      "event_id": "MITS-EVT-20270102-STYLEBAAZA-9227A392",
+      "is_demo": false,
+      "company_name": "Baazar Style Retail Limited",
+      "symbol": "STYLEBAAZA",
+      "bse_code": "544243",
+      "isin": "INE01FR01028",
+      "mapping_status": "VERIFIED_NSE_MASTER",
+      "exchange": "BSE",
+      "sector": "Others",
+      "company_profile": {
+        "industry": "Company Update",
+        "market_cap_tier": "DATA NOT VERIFIED",
+        "listing_exchange": "BSE"
+      },
+      "headline": "Pursuant to Regulation 30 read with Schedule III of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, we wish to inform you that the Board of Directors of the ....",
+      "original_announcement": "Baazar Style Retail Ltd - 544243 - Announcement under Regulation 30 (LODR)-Amendments to Memorandum & Articles of Association | Pursuant to Regulation 30 read with Schedule III of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, we wish to inform you that the Board of Directors of the .... | Pursuant to Regulation 30 read with Schedule III of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, we wish to inform you that the Board of Directors of the Company, at its meeting held today, i.e., Friday, January 1, 2027, has, inter alia, considered and approved the alteration of the Memorandum of Association and Articles of Association of the Company.",
+      "summary": "Baazar Style Retail Limited — Other Important Announcements disclosure collected from BSE Corporate Announcements.",
+      "event_category": "Other Important Announcements",
+      "classification_confidence": "NEEDS_REVIEW",
+      "needs_review": true,
+      "priority": "LOW PRIORITY",
+      "priority_score": 28,
+      "impact_classification": "INFORMATIONAL",
+      "event_date": "2027-01-02",
+      "published_at": "2027-01-02T00:24:16+05:30",
+      "collected_at": "2027-01-02T05:29:45+05:30",
+      "source_name": "BSE Corporate Announcements",
+      "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/ab78bc38-842b-4cad-b6d1-9b5d634de6ca.pdf",
+      "alternate_sources": [
+        {
+          "exchange": "BSE",
+          "source_name": "BSE Corporate Announcements",
+          "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/ab78bc38-842b-4cad-b6d1-9b5d634de6ca.pdf",
+          "published_at": "2027-01-02T00:24:16+05:30"
+        }
+      ],
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "DATA NOT VERIFIED",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "DATA NOT VERIFIED",
+        "promoter_holding_change": "DATA NOT VERIFIED",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "DATA NOT VERIFIED",
+        "counterparty": "DATA NOT VERIFIED",
+        "extracted_points": [
+          "Source: BSE Corporate Announcements (BSE)",
+          "Original disclosure category: Company Update / Amendments to Memorandum & Articles of Association"
+        ]
+      },
+      "high_priority_rationale": [
+        "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns."
+      ],
+      "interpretation": {
+        "methodology": "General Materiality Screen v1.0",
+        "rule_inputs": [
+          {
+            "label": "Classification Confidence",
+            "value": "NEEDS_REVIEW",
+            "status": "VERIFIED"
+          }
+        ],
+        "rule_notes": "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns.",
+        "what_to_monitor": [
+          "Verify attached filing PDF if further operational details are required."
+        ]
+      },
+      "positive_factors": [
+        "Formal exchange/regulator transparency preserved with direct source link."
+      ],
+      "risk_factors": [
+        "Full quantitative context should be verified directly in the attached source PDF."
+      ],
+      "unverified_fields": [
+        "Verified company-to-sector classification"
+      ],
+      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
+      "duplicate_group_id": "DUP-20270102-9227A392",
+      "last_updated": "2027-01-02T05:29:46+05:30"
+    },
+    {
+      "event_id": "MITS-EVT-20270102-543997-0D7DE8AA",
+      "is_demo": false,
+      "company_name": "Organic Recycling Systems Ltd",
+      "symbol": null,
+      "bse_code": "543997",
+      "isin": null,
+      "mapping_status": "BSE_SCRIP_ONLY",
+      "exchange": "BSE",
+      "sector": "Others",
+      "company_profile": {
+        "industry": "Company Update",
+        "market_cap_tier": "DATA NOT VERIFIED",
+        "listing_exchange": "BSE"
+      },
+      "headline": "Pursuant to regulation 30 and Reg 44 of SEBI (LODR), Enclosed is postall ballot result",
+      "original_announcement": "Organic Recycling Systems Ltd - 543997 - Announcement under Regulation 30 (LODR)-Meeting Updates | Pursuant to regulation 30 and Reg 44 of SEBI (LODR), Enclosed is postall ballot result",
+      "summary": "Organic Recycling Systems Ltd — Other Important Announcements disclosure collected from BSE Corporate Announcements.",
+      "event_category": "Other Important Announcements",
+      "classification_confidence": "NEEDS_REVIEW",
+      "needs_review": true,
+      "priority": "LOW PRIORITY",
+      "priority_score": 28,
+      "impact_classification": "INFORMATIONAL",
+      "event_date": "2027-01-02",
+      "published_at": "2027-01-02T00:01:11+05:30",
+      "collected_at": "2027-01-02T05:29:45+05:30",
+      "source_name": "BSE Corporate Announcements",
+      "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7aa8f7da-34da-48a1-9cff-f35d2787eaee.pdf",
+      "alternate_sources": [
+        {
+          "exchange": "BSE",
+          "source_name": "BSE Corporate Announcements",
+          "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7aa8f7da-34da-48a1-9cff-f35d2787eaee.pdf",
+          "published_at": "2027-01-02T00:01:11+05:30"
+        }
+      ],
+      "facts": {
+        "deal_value": "DATA NOT VERIFIED",
+        "order_value": "DATA NOT VERIFIED",
+        "revenue_comparison": "DATA NOT VERIFIED",
+        "equity_dilution_pct": "DATA NOT VERIFIED",
+        "promoter_holding_change": "DATA NOT VERIFIED",
+        "financial_exposure": "DATA NOT VERIFIED",
+        "execution_timeline": "DATA NOT VERIFIED",
+        "counterparty": "DATA NOT VERIFIED",
+        "extracted_points": [
+          "Source: BSE Corporate Announcements (BSE)",
+          "Original disclosure category: Company Update / Meeting Updates"
+        ]
+      },
+      "high_priority_rationale": [
+        "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns."
+      ],
+      "interpretation": {
+        "methodology": "General Materiality Screen v1.0",
+        "rule_inputs": [
+          {
+            "label": "Classification Confidence",
+            "value": "NEEDS_REVIEW",
+            "status": "VERIFIED"
+          }
+        ],
+        "rule_notes": "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns.",
+        "what_to_monitor": [
+          "Verify attached filing PDF if further operational details are required."
+        ]
+      },
+      "positive_factors": [
+        "Formal exchange/regulator transparency preserved with direct source link."
+      ],
+      "risk_factors": [
+        "Full quantitative context should be verified directly in the attached source PDF."
+      ],
+      "unverified_fields": [
+        "Verified NSE trading symbol (BSE code or unmapped entity only)",
+        "Verified company-to-sector classification"
+      ],
+      "data_verification_status": "PARTIAL_DATA_NOT_VERIFIED",
+      "duplicate_group_id": "DUP-20270102-0D7DE8AA",
+      "last_updated": "2027-01-02T05:29:46+05:30"
+    },
     {
       "event_id": "MITS-EVT-20270101-FORCEMOT-5A91F594",
       "is_demo": false,
@@ -20765,174 +20928,6 @@
       ],
       "data_verification_status": "VERIFIED_EXCHANGE_FILING",
       "duplicate_group_id": "DUP-20261226-012FE4D8",
-      "last_updated": "2026-12-26T23:28:44+05:30"
-    },
-    {
-      "event_id": "MITS-EVT-20261226-TCIEXP-B3F1302A",
-      "is_demo": false,
-      "company_name": "TCI Express Limited",
-      "symbol": "TCIEXP",
-      "bse_code": "540212",
-      "isin": "INE586V01016",
-      "mapping_status": "VERIFIED_NSE_MASTER",
-      "exchange": "NSE & BSE",
-      "sector": "Others",
-      "company_profile": {
-        "industry": "Company Update",
-        "market_cap_tier": "DATA NOT VERIFIED",
-        "listing_exchange": "NSE & BSE"
-      },
-      "headline": "The shareholders of the Company has approved the appointment of Ms. Ranjana Agarwal as Non-Executive Independent Director",
-      "original_announcement": "TCI Express Ltd - 540212 - Approval Of Appointment Of Ms. Ranjana Agarwal As Non-Executive Independent Director | The shareholders of the Company has approved the appointment of Ms. Ranjana Agarwal as Non-Executive Independent Director",
-      "summary": "TCI Express Limited — Other Important Announcements disclosure collected from BSE Corporate Announcements.",
-      "event_category": "Other Important Announcements",
-      "classification_confidence": "NEEDS_REVIEW",
-      "needs_review": true,
-      "priority": "LOW PRIORITY",
-      "priority_score": 28,
-      "impact_classification": "INFORMATIONAL",
-      "event_date": "2026-12-26",
-      "published_at": "2026-12-26T17:30:40+05:30",
-      "collected_at": "2026-12-26T23:28:35+05:30",
-      "source_name": "BSE Corporate Announcements",
-      "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/1279ba88-2bd4-4849-addc-ff4c04a1cb79.pdf",
-      "alternate_sources": [
-        {
-          "exchange": "BSE",
-          "source_name": "BSE Corporate Announcements",
-          "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/1279ba88-2bd4-4849-addc-ff4c04a1cb79.pdf",
-          "published_at": "2026-12-26T17:30:40+05:30"
-        },
-        {
-          "exchange": "NSE",
-          "source_name": "NSE RSS Feeds",
-          "source_url": "https://nsearchives.nseindia.in/corporate/TCIEXP_26122026173246_Appointment_Intimation-Ranjana_Agarwal.pdf",
-          "published_at": "2026-12-26T17:33:00+05:30"
-        }
-      ],
-      "facts": {
-        "deal_value": "DATA NOT VERIFIED",
-        "order_value": "DATA NOT VERIFIED",
-        "revenue_comparison": "DATA NOT VERIFIED",
-        "equity_dilution_pct": "DATA NOT VERIFIED",
-        "promoter_holding_change": "DATA NOT VERIFIED",
-        "financial_exposure": "DATA NOT VERIFIED",
-        "execution_timeline": "DATA NOT VERIFIED",
-        "counterparty": "DATA NOT VERIFIED",
-        "extracted_points": [
-          "Source: BSE Corporate Announcements (NSE & BSE)",
-          "Original disclosure category: Company Update / General"
-        ]
-      },
-      "high_priority_rationale": [
-        "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns."
-      ],
-      "interpretation": {
-        "methodology": "General Materiality Screen v1.0",
-        "rule_inputs": [
-          {
-            "label": "Classification Confidence",
-            "value": "NEEDS_REVIEW",
-            "status": "VERIFIED"
-          }
-        ],
-        "rule_notes": "Flagged OTHER / NEEDS REVIEW because disclosure did not match specialized rule patterns.",
-        "what_to_monitor": [
-          "Verify attached filing PDF if further operational details are required."
-        ]
-      },
-      "positive_factors": [
-        "Formal exchange/regulator transparency preserved with direct source link."
-      ],
-      "risk_factors": [
-        "Full quantitative context should be verified directly in the attached source PDF."
-      ],
-      "unverified_fields": [
-        "Verified company-to-sector classification"
-      ],
-      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
-      "duplicate_group_id": "DUP-20261226-B3F1302A",
-      "last_updated": "2026-12-26T23:28:44+05:30"
-    },
-    {
-      "event_id": "MITS-EVT-20261226-AARNAV-FEC9A0BE",
-      "is_demo": false,
-      "company_name": "Aarnav Fashions Limited",
-      "symbol": "AARNAV",
-      "bse_code": "539562",
-      "isin": "INE750R01016",
-      "mapping_status": "VERIFIED_NSE_MASTER",
-      "exchange": "BSE",
-      "sector": "Others",
-      "company_profile": {
-        "industry": "Insider Trading / SAST",
-        "market_cap_tier": "DATA NOT VERIFIED",
-        "listing_exchange": "BSE"
-      },
-      "headline": "In terms of the provisions of the SEBI (PIT) Regulations, 2015 and in compliance with the terms of Code of Conduct, the \"Trading Window\" for dealing in the securities of the Company will ....",
-      "original_announcement": "Aarnav Fashions Ltd - 539562 - Closure of Trading Window | In terms of the provisions of the SEBI (PIT) Regulations, 2015 and in compliance with the terms of Code of Conduct, the \"Trading Window\" for dealing in the securities of the Company will .... | In terms of the provisions of the SEBI (PIT) Regulations, 2015 and in compliance with the terms of Code of Conduct, the \"Trading Window\" for dealing in the securities of the Company will be closed for all the Designated Persons and their immediate relatives with effect from 1st January, 2027 and the same will remain closed till 48 hours after the submission of the unaudited Financial Results of the Company for the quarter and nine months ended on 31st December, 2026 to the Public. Accordingly, all the Designated Persons of the Company and their immediate relatives are advised not to trade in the securities of the Company during the aforesaid period of Closure of Trading Window. The date of Board Meeting to approve the unaudited Financial Results of the Company for the quarter and nine months ended on 31st December, 2026 will be intimated in due course. Kindly take the note of the same.",
-      "summary": "Aarnav Fashions Limited — Material Financial Results disclosure collected from BSE Corporate Announcements.",
-      "event_category": "Material Financial Results",
-      "classification_confidence": "HIGH",
-      "needs_review": false,
-      "priority": "LOW PRIORITY",
-      "priority_score": 28,
-      "impact_classification": "INFORMATIONAL",
-      "event_date": "2026-12-26",
-      "published_at": "2026-12-26T17:30:27+05:30",
-      "collected_at": "2026-12-26T23:28:35+05:30",
-      "source_name": "BSE Corporate Announcements",
-      "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/9f1100e6-9426-4d13-adcb-661e91384caf.pdf",
-      "alternate_sources": [
-        {
-          "exchange": "BSE",
-          "source_name": "BSE Corporate Announcements",
-          "source_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/9f1100e6-9426-4d13-adcb-661e91384caf.pdf",
-          "published_at": "2026-12-26T17:30:27+05:30"
-        }
-      ],
-      "facts": {
-        "deal_value": "DATA NOT VERIFIED",
-        "order_value": "DATA NOT VERIFIED",
-        "revenue_comparison": "DATA NOT VERIFIED",
-        "equity_dilution_pct": "DATA NOT VERIFIED",
-        "promoter_holding_change": "DATA NOT VERIFIED",
-        "financial_exposure": "DATA NOT VERIFIED",
-        "execution_timeline": "DATA NOT VERIFIED",
-        "counterparty": "DATA NOT VERIFIED",
-        "extracted_points": [
-          "Source: BSE Corporate Announcements (BSE)",
-          "Original disclosure category: Insider Trading / SAST / Closure of Trading Window"
-        ]
-      },
-      "high_priority_rationale": [
-        "Routine or non-quantified corporate disclosure retained for completeness."
-      ],
-      "interpretation": {
-        "methodology": "General Materiality Screen v1.0",
-        "rule_inputs": [
-          {
-            "label": "Classification Confidence",
-            "value": "HIGH",
-            "status": "VERIFIED"
-          }
-        ],
-        "rule_notes": "Routine or non-quantified corporate disclosure retained for completeness.",
-        "what_to_monitor": [
-          "Verify attached filing PDF if further operational details are required."
-        ]
-      },
-      "positive_factors": [
-        "Formal exchange/regulator transparency preserved with direct source link."
-      ],
-      "risk_factors": [
-        "Full quantitative context should be verified directly in the attached source PDF."
-      ],
-      "unverified_fields": [
-        "Verified company-to-sector classification"
-      ],
-      "data_verification_status": "VERIFIED_EXCHANGE_FILING",
-      "duplicate_group_id": "DUP-20261226-FEC9A0BE",
       "last_updated": "2026-12-26T23:28:44+05:30"
     }
   ]
